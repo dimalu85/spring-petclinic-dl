@@ -1,0 +1,26 @@
+2025-11-24T10:30:58.677Z [INFO] ----------------------invoke install_maven----------------------
+2025-11-24T10:30:58.678Z [INFO] [Tool.invoke]({name: install_maven, input: {
+  "version": "latest",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:30:58.678Z [INFO] [Task.start](): Starting task toolCall
+2025-11-24T10:30:58.678Z [INFO] [Task.start](): Started task toolCall
+2025-11-24T10:30:58.678Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-24T10:30:58.678Z [INFO] [Tool.invoke] do pre-invoke.
+2025-11-24T10:30:58.678Z [INFO] [Tool.invoke] do invoke.
+2025-11-24T10:30:59.951Z [INFO] [Tool.invoke]({result: {
+  "result": {
+    "name": "mvn",
+    "path": "/Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin",
+    "version": "3.9.11"
+  },
+  "message": "Maven latest is installed at /Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin",
+  "telemetry": {
+    "tool": "Maven",
+    "version": "latest"
+  }
+}}).
+2025-11-24T10:30:59.951Z [INFO] [Task.complete](): Completing task toolCall
+2025-11-24T10:30:59.951Z [INFO] [Task.complete](): Completed task toolCall
+2025-11-24T10:30:59.951Z [INFO] [Tool.invoke]({message: Maven latest is installed at /Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin}).
+2025-11-24T10:30:59.951Z [INFO] ----------------------invoked install_maven----------------------

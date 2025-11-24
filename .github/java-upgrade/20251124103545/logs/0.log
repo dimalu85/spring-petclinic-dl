@@ -1,0 +1,246 @@
+2025-11-24T10:35:45.343Z [INFO] ----------------------invoke build_java_project----------------------
+2025-11-24T10:35:45.343Z [INFO] [Tool.invoke]({name: build_java_project, input: {
+  "codeChangesDetails": "- Fixed XML syntax error in pom.xml\n  - Removed extra angle bracket from nohttp-checkstyle.version property",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Fix pom.xml syntax error",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:35:45.343Z [INFO] [Task.start](): Starting task toolCall
+2025-11-24T10:35:45.343Z [INFO] [Task.start](): Started task toolCall
+2025-11-24T10:35:45.343Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-24T10:35:45.343Z [INFO] [Tool.invoke] do pre-invoke.
+2025-11-24T10:35:45.343Z [INFO] Project /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl is a maven project, try to get java version from pom.xml
+2025-11-24T10:35:45.344Z [INFO] Project java version: 21
+2025-11-24T10:35:45.344Z [INFO] Maven project detected.
+2025-11-24T10:35:45.344Z [INFO] Build tool type: mvnw
+2025-11-24T10:35:45.344Z [INFO] [Environment] Running command (Java 21): java -version
+openjdk version "21.0.8" 2025-07-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)
+2025-11-24T10:35:45.379Z [INFO] [JdkEnvironment] Got real Java version: 21.0.8
+2025-11-24T10:35:45.379Z [INFO] JDK: {
+  "name": "java",
+  "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+  "version": "21"
+}
+2025-11-24T10:35:45.380Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:35:45.520Z [INFO] Real build tool version: 3.6.3
+2025-11-24T10:35:45.520Z [INFO] Build tool: {
+  "name": "mvnw",
+  "path": ".",
+  "version": "3.6.3"
+}
+2025-11-24T10:35:45.520Z [INFO] Project config: {
+  "buildTool": {
+    "path": ".",
+    "name": "mvnw",
+    "version": "3.6.3"
+  },
+  "jdk": {
+    "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+    "name": "java",
+    "version": "21"
+  },
+  "name": "spring-petclinic-dl",
+  "dir": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}
+2025-11-24T10:35:45.521Z [INFO] [Tool.invoke] do invoke.
+2025-11-24T10:35:45.521Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T10:35:45.521Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:35:45.643Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T10:35:45.643Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T10:35:45.643Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:35:45.643Z [INFO] [MavenBuildTool] Getting all module coordinates of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:35:45.643Z [INFO] [MavenBuildTool] Getting effective POMs of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:35:45.643Z [INFO] [Environment] Running command (Java 21): mvnw help:effective-pom -Doutput=effective-pom-4c6772cb-7426-4b9b-bbf9-aee5e3fd3b88.log
+[[1;34mINFO[m] Scanning for projects...
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[[1;33mWARNING[m] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.springframework.boot:spring-boot-starter-cache:jar -> duplicate declaration of version (?) @ line 86, column 17
+[[1;33mWARNING[m] 'build.plugins.plugin.version' for pl.project13.maven:git-commit-id-plugin is missing. @ line 216, column 15
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] It is highly recommended to fix these problems because they threaten the stability of your build.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] For this reason, future Maven versions might no longer support building such malformed projects.
+[[1;33mWARNING[m] 
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-checkstyle-plugin/3.3.1/maven-checkstyle-plugin-3.3.1.jar (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-enforcer-plugin/3.4.1/maven-enforcer-plugin-3.4.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-enforcer-plugin/3.4.1/maven-enforcer-plugin-3.4.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-enforcer-plugin/3.4.1/maven-enforcer-plugin-3.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-enforcer-plugin/3.4.1/maven-enforcer-plugin-3.4.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/enforcer/enforcer/3.4.1/enforcer-3.4.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/enforcer/enforcer/3.4.1/enforcer-3.4.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/enforcer/enforcer/3.4.1/enforcer-3.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/enforcer/enforcer/3.4.1/enforcer-3.4.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-enforcer-plugin/3.4.1/maven-enforcer-plugin-3.4.1.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-enforcer-plugin/3.4.1/maven-enforcer-plugin-3.4.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-enforcer-plugin/3.4.1/maven-enforcer-plugin-3.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-enforcer-plugin/3.4.1/maven-enforcer-plugin-3.4.1.jar (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-failsafe-plugin/3.1.2/maven-failsafe-plugin-3.1.2.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-failsafe-plugin/3.1.2/maven-failsafe-plugin-3.1.2.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-failsafe-plugin/3.1.2/maven-failsafe-plugin-3.1.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-failsafe-plugin/3.1.2/maven-failsafe-plugin-3.1.2.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-failsafe-plugin/3.1.2/maven-failsafe-plugin-3.1.2.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-failsafe-plugin/3.1.2/maven-failsafe-plugin-3.1.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-failsafe-plugin/3.1.2/maven-failsafe-plugin-3.1.2.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-failsafe-plugin/3.1.2/maven-failsafe-plugin-3.1.2.jar (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-help-plugin/3.4.1/maven-help-plugin-3.4.1.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-help-plugin/3.4.1/maven-help-plugin-3.4.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.4.1/maven-help-plugin-3.4.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.4.1/maven-help-plugin-3.4.1.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-help-plugin/3.4.1/maven-help-plugin-3.4.1.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-help-plugin/3.4.1/maven-help-plugin-3.4.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.4.1/maven-help-plugin-3.4.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.4.1/maven-help-plugin-3.4.1.jar (0 B at 0 B/s)
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------< [0;36morg.springframework.samples:spring-petclinic[0;1m >------------[m
+[[1;34mINFO[m] [1mBuilding petclinic 2.3.0.BUILD-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-help-plugin:3.4.1:effective-pom[m [1m(default-cli)[m @ [36mspring-petclinic[0;1m ---[m
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.12.0/maven-plugin-tools-generators-3.12.0.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.12.0/maven-plugin-tools-generators-3.12.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.12.0/maven-plugin-tools-generators-3.12.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.12.0/maven-plugin-tools-generators-3.12.0.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugin-tools/maven-plugin-tools/3.12.0/maven-plugin-tools-3.12.0.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugin-tools/maven-plugin-tools/3.12.0/maven-plugin-tools-3.12.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools/3.12.0/maven-plugin-tools-3.12.0.pom
+Progress (1): 4.1 kBProgress (1): 8.2 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 17 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools/3.12.0/maven-plugin-tools-3.12.0.pom (17 kB at 59 kB/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/plexus/plexus-interactivity/1.3/plexus-interactivity-1.3.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/plexus/plexus-interactivity/1.3/plexus-interactivity-1.3.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity/1.3/plexus-interactivity-1.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity/1.3/plexus-interactivity-1.3.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.pom
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/thoughtworks/xstream/xstream-parent/1.4.20/xstream-parent-1.4.20.pom
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/thoughtworks/xstream/xstream-parent/1.4.20/xstream-parent-1.4.20.pom
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream-parent/1.4.20/xstream-parent-1.4.20.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream-parent/1.4.20/xstream-parent-1.4.20.pom (0 B at 0 B/s)
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.12.0/maven-plugin-tools-generators-3.12.0.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar
+Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.12.0/maven-plugin-tools-generators-3.12.0.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar
+Downloading from spring-milestones: https://repo.spring.io/milestone/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.12.0/maven-plugin-tools-generators-3.12.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.jar (0 B at 0 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.jar (0 B at 0 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.12.0/maven-plugin-tools-generators-3.12.0.jar (0 B at 0 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar (0 B at 0 B/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.jar (0 B at 0 B/s)
+[[1;34mINFO[m] Effective-POM written to: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/effective-pom-4c6772cb-7426-4b9b-bbf9-aee5e3fd3b88.log
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  11.315 s
+[[1;34mINFO[m] Finished at: 2025-11-24T12:35:57+02:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+2025-11-24T10:35:57.396Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T10:35:57.397Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T10:35:57.397Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T10:35:57.397Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed.
+2025-11-24T10:35:57.397Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed to '21' || '21'
+2025-11-24T10:35:57.397Z [INFO] [Project spring-petclinic-dl]: build tool config of project spring-petclinic-dl is modified.
+2025-11-24T10:35:57.397Z [INFO] [Project spring-petclinic-dl]: dependencies of project spring-petclinic-dl may be changed, resetting promise.
+2025-11-24T10:35:57.397Z [INFO] [MavenBuildTool] Getting build errors of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:35:57.397Z [INFO] [Environment] Running command (Java 21): mvnw clean test-compile -q -B -fn
+[ERROR] Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.43:validate (default) on project spring-petclinic: Formatting violations found in the following files:
+[ERROR]  * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+[ERROR]  * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/vet/VetControllerTests.java
+[ERROR]  * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/PetControllerTests.java
+[ERROR]  * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+[ERROR]  * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/VisitControllerTests.java
+[ERROR]  * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/system/CrashControllerTests.java
+[ERROR] 
+[ERROR] Run `spring-javaformat:apply` to fix.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+2025-11-24T10:35:59.657Z [INFO] [MavenBuildTool] parsing compilation errors.
+2025-11-24T10:35:59.657Z [INFO] [BaseBuildTool] Found 1 modules: .
+2025-11-24T10:35:59.660Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2025-11-24T10:35:59.660Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:35:59.660Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T10:36:00.125Z [INFO] [Project spring-petclinic-dl]: Compilation errors of project spring-petclinic-dl is updated: 0 -> 1
+2025-11-24T10:36:00.126Z [INFO] [Tool.invoke]({result: {
+  "message": "Build failed with 1 errors using command: `mvnw clean test-compile -q -B -fn`.\n- === Config File error     The below errors can be due to missing dependencies. You may have to refer     to the config files provided earlier to solve it.     'errorMessage': Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.43:validate (default) on project spring-petclinic: Formatting violations found in the following files:    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/Owner.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/vet/VetControllerTests.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/PetControllerTests.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/VisitControllerTests.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/system/CrashControllerTests.java     Run \\`spring-javaformat:apply\\` to fix. \n  ```\n  Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.43:validate (default) on project spring-petclinic: Formatting violations found in the following files:    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/Owner.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/vet/VetControllerTests.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/PetControllerTests.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/VisitControllerTests.java    \\* /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/system/CrashControllerTests.java     Run \\`spring-javaformat:apply\\` to fix.\n  ```",
+  "result": {
+    "numOfJavaFiles": 36,
+    "numOfClassFiles": 0,
+    "modulesBuildResult": {
+      ".": {
+        "numOfJavaFiles": 36,
+        "numOfClassFiles": 0
+      }
+    },
+    "errors": [
+      {
+        "errorMessage": "\n    === Config File error\n    The below errors can be due to missing dependencies. You may have to refer\n    to the config files provided earlier to solve it.\n    'errorMessage': Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.43:validate (default) on project spring-petclinic: Formatting violations found in the following files:    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/Owner.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/vet/VetControllerTests.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/PetControllerTests.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/VisitControllerTests.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/system/CrashControllerTests.java     Run `spring-javaformat:apply` to fix.\n",
+        "raw": "Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.43:validate (default) on project spring-petclinic: Formatting violations found in the following files:    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/Owner.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/vet/VetControllerTests.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/PetControllerTests.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/VisitControllerTests.java    * /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/system/CrashControllerTests.java     Run `spring-javaformat:apply` to fix."
+      }
+    ],
+    "command": "mvnw clean test-compile -q -B -fn"
+  },
+  "telemetry": {
+    "result": "failed"
+  }
+}}).
+2025-11-24T10:36:00.126Z [INFO] [Task.complete](): Completing task toolCall
+2025-11-24T10:36:00.126Z [INFO] [Task.complete](): Completed task toolCall
+2025-11-24T10:36:00.126Z [INFO] [Tool.invoke]({message: Build failed with 1 errors using command: `mvnw clean test-compile -q -B -fn`.
+- === Config File error     The below errors can be due to missing dependencies. You may have to refer     to the config files provided earlier to solve it.     'errorMessage': Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.43:validate (default) on project spring-petclinic: Formatting violations found in the following files:    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/Owner.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/vet/VetControllerTests.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/PetControllerTests.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/VisitControllerTests.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/system/CrashControllerTests.java     Run \`spring-javaformat:apply\` to fix. 
+  ```
+  Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.43:validate (default) on project spring-petclinic: Formatting violations found in the following files:    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/Owner.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/vet/VetControllerTests.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/PetControllerTests.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/owner/VisitControllerTests.java    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/java/org/springframework/samples/petclinic/system/CrashControllerTests.java     Run \`spring-javaformat:apply\` to fix.
+  ```}).
+2025-11-24T10:36:00.126Z [INFO] ----------------------invoked build_java_project----------------------
+2025-11-24T10:36:35.920Z [INFO] ---------------------prepare build_java_project----------------------
+2025-11-24T10:36:35.920Z [INFO] [Tool.prepareInvocation]({name: build_java_project, input: {
+  "codeChangesDetails": "- Applied Spring Java formatting to fix violations\n  - Used spring-javaformat:apply goal to fix code formatting",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Apply Spring Java formatting",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:36:35.921Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2025-11-24T10:36:35.921Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Build project"
+}}).
+2025-11-24T10:36:35.921Z [INFO] ----------------------prepared build_java_project----------------------

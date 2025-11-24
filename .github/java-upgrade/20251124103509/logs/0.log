@@ -1,0 +1,51 @@
+2025-11-24T10:35:09.891Z [INFO] ----------------------invoke build_java_project----------------------
+2025-11-24T10:35:09.891Z [INFO] [Tool.invoke]({name: build_java_project, input: {
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl",
+  "codeChangesMessage": "Upgrade to Java 21 and Spring Boot 3.2",
+  "codeChangesDetails": "- Upgrade Spring Boot to 3.2.12\n  - Update parent version from 2.3.5.RELEASE to 3.2.12\n- Upgrade Java to version 21\n  - Update java.version from 1.8 to 21\n- Migrate from javax to Jakarta EE\n  - Replace javax.persistence.* with jakarta.persistence.*\n  - Replace javax.validation.* with jakarta.validation.*\n  - Update MySQL connector dependency name\n  - Update caching dependency configuration\n- Update plugin versions for compatibility\n  - Upgrade JaCoCo to 0.8.12\n  - Upgrade spring-format to 0.0.43\n  - Upgrade maven-checkstyle-plugin to 3.3.1\n  - Upgrade checkstyle to 10.12.4\n  - Upgrade nohttp-checkstyle to 0.0.10.RELEASE\n- Update Spring Boot configuration properties\n  - Replace spring.datasource.initialization-mode with spring.sql.init.mode",
+  "buildToolPath": "/Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin"
+}}).
+2025-11-24T10:35:09.892Z [INFO] [Task.start](): Starting task toolCall
+2025-11-24T10:35:09.892Z [INFO] [Task.start](): Started task toolCall
+2025-11-24T10:35:09.892Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-24T10:35:09.892Z [INFO] [Tool.invoke] do pre-invoke.
+2025-11-24T10:35:09.892Z [INFO] Project /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl is a maven project, try to get java version from pom.xml
+2025-11-24T10:35:09.893Z [INFO] Project java version: 21
+2025-11-24T10:35:09.893Z [INFO] Maven project detected.
+2025-11-24T10:35:09.893Z [INFO] Build tool type: mvnw
+2025-11-24T10:35:09.893Z [INFO] [Environment] Running command (Java 21): java -version
+openjdk version "21.0.8" 2025-07-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)
+2025-11-24T10:35:09.939Z [INFO] [JdkEnvironment] Got real Java version: 21.0.8
+2025-11-24T10:35:09.939Z [INFO] JDK: {
+  "name": "java",
+  "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+  "version": "21"
+}
+2025-11-24T10:35:09.940Z [INFO] [Environment] Running command (Java 21): mvnw --version
+/bin/sh: /Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin/mvnw: No such file or directory
+2025-11-24T10:35:09.947Z [ERROR] Failed to get the version of build tool at "/Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin" with error:
+Error: Failed to run command: "mvnw --version" with error code 127
+/bin/sh: /Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin/mvnw: No such file or directory.
+2025-11-24T10:35:09.947Z [ERROR] [Tool.invoke] error occurs when invoking tool build_java_project: ValidationError: Failed to get the version of build tool at "/Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin" with error:
+Error: Failed to run command: "mvnw --version" with error code 127
+/bin/sh: /Users/Dzmitry_Luhavy/.maven/maven-3.9.11/bin/mvnw: No such file or directory.
+
+Please ensure the project contains a valid Maven Wrapper (mvnw)/Gradle Wrapper (gradlew) or upgrade the Wrapper to a newer compatible version. Or otherwise switch to use a local Maven/Gradle installation instead..
+2025-11-24T10:35:09.947Z [INFO] [Task.complete](): Completing task toolCall
+2025-11-24T10:35:09.947Z [INFO] ----------------------invoked build_java_project----------------------
+2025-11-24T10:35:09.947Z [INFO] [Task.complete](): Completed task toolCall
+2025-11-24T10:35:17.874Z [INFO] ---------------------prepare build_java_project----------------------
+2025-11-24T10:35:17.875Z [INFO] [Tool.prepareInvocation]({name: build_java_project, input: {
+  "codeChangesDetails": "- Upgrade Spring Boot to 3.2.12\n  - Update parent version from 2.3.5.RELEASE to 3.2.12\n- Upgrade Java to version 21\n  - Update java.version from 1.8 to 21\n- Migrate from javax to Jakarta EE\n  - Replace javax.persistence.* with jakarta.persistence.*\n  - Replace javax.validation.* with jakarta.validation.*\n  - Update MySQL connector dependency name\n  - Update caching dependency configuration\n- Update plugin versions for compatibility\n  - Upgrade JaCoCo to 0.8.12\n  - Upgrade spring-format to 0.0.43\n  - Upgrade maven-checkstyle-plugin to 3.3.1\n  - Upgrade checkstyle to 10.12.4\n  - Upgrade nohttp-checkstyle to 0.0.10.RELEASE\n- Update Spring Boot configuration properties\n  - Replace spring.datasource.initialization-mode with spring.sql.init.mode",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Upgrade to Java 21 and Spring Boot 3.2",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:35:17.875Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2025-11-24T10:35:17.875Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Build project"
+}}).
+2025-11-24T10:35:17.875Z [INFO] ----------------------prepared build_java_project----------------------

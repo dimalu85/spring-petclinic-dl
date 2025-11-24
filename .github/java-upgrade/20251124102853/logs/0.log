@@ -1,0 +1,43 @@
+2025-11-24T10:28:53.816Z [INFO] ----------------------invoke list_jdks----------------------
+2025-11-24T10:28:53.816Z [INFO] [Tool.invoke]({name: list_jdks, input: {
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:28:53.816Z [INFO] [Task.start](): Starting task toolCall
+2025-11-24T10:28:53.816Z [INFO] [Task.start](): Started task toolCall
+2025-11-24T10:28:53.816Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-24T10:28:53.816Z [INFO] [Tool.invoke] do pre-invoke.
+2025-11-24T10:28:53.816Z [INFO] [Tool.invoke] do invoke.
+2025-11-24T10:28:53.962Z [INFO] [Tool.invoke]({result: {
+  "message": "We found following jdks in your system:\n\n1. Java 1.8.0_472\n   📁 Path: /Users/Dzmitry_Luhavy/.jdk/jdk-8/Contents/Home/bin\n   🏷️ Source: install\n\n2. Java 17.0.16\n   📁 Path: /Users/Dzmitry_Luhavy/.jdk/jdk-17.0.16/jdk-17.0.16+8/Contents/Home/bin\n   🏷️ Source: install\n\n3. Java 21.0.8\n   📁 Path: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin\n   🏷️ Source: others\n\n4. Java 25\n   📁 Path: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-25/Contents/Home/bin\n   🏷️ Source: JAVA_HOME\n\nTotal: 4 JDK installation(s) found"
+}}).
+2025-11-24T10:28:53.962Z [INFO] [Task.complete](): Completing task toolCall
+2025-11-24T10:28:53.962Z [INFO] [Task.complete](): Completed task toolCall
+2025-11-24T10:28:53.962Z [INFO] [Tool.invoke]({message: We found following jdks in your system:
+
+1. Java 1.8.0_472
+   📁 Path: /Users/Dzmitry_Luhavy/.jdk/jdk-8/Contents/Home/bin
+   🏷️ Source: install
+
+2. Java 17.0.16
+   📁 Path: /Users/Dzmitry_Luhavy/.jdk/jdk-17.0.16/jdk-17.0.16+8/Contents/Home/bin
+   🏷️ Source: install
+
+3. Java 21.0.8
+   📁 Path: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin
+   🏷️ Source: others
+
+4. Java 25
+   📁 Path: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-25/Contents/Home/bin
+   🏷️ Source: JAVA_HOME
+
+Total: 4 JDK installation(s) found}).
+2025-11-24T10:28:53.962Z [INFO] ----------------------invoked list_jdks----------------------
+2025-11-24T10:28:56.383Z [INFO] ---------------------prepare list_mavens----------------------
+2025-11-24T10:28:56.383Z [INFO] [Tool.prepareInvocation]({name: list_mavens, input: {
+  "includeVersion": true
+}}).
+2025-11-24T10:28:56.383Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2025-11-24T10:28:56.383Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "List mavens"
+}}).
+2025-11-24T10:28:56.383Z [INFO] ----------------------prepared list_mavens----------------------
