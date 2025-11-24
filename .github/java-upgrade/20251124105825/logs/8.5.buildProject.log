@@ -1,0 +1,29 @@
+2025-11-24T11:03:28.320Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T11:03:28.321Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T11:03:28.431Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T11:03:28.431Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T11:03:28.431Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T11:03:28.431Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T11:03:28.431Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T11:03:28.431Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T11:03:28.432Z [INFO] [MavenBuildTool] Getting build errors of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T11:03:28.432Z [INFO] [Environment] Running command (Java 21): mvnw clean test-compile -q -B -fn
+[ERROR] Failed to execute goal ro.isdc.wro4j:wro4j-maven-plugin:1.10.1:run (default) on project spring-petclinic: Execution default of goal ro.isdc.wro4j:wro4j-maven-plugin:1.10.1:run failed: Plugin ro.isdc.wro4j:wro4j-maven-plugin:1.10.1 or one of its dependencies could not be resolved: Failed to collect dependencies for ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 (): Could not resolve version conflict among [ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 -> ro.isdc.wro4j:wro4j-extensions:jar:1.10.1 -> org.webjars.npm:jshint:jar:2.11.0 -> org.webjars.npm:minimatch:jar:[3.0.2,3.1), ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 -> ro.isdc.wro4j:wro4j-extensions:jar:1.10.1 -> org.webjars.npm:jshint:jar:2.11.0 -> org.webjars.npm:cli:jar:[1.0.0,1.1) -> org.webjars.npm:glob:jar:[7.1.1,8) -> org.webjars.npm:minimatch:jar:[3.1.1,4)] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginResolutionException
+2025-11-24T11:03:44.202Z [INFO] [MavenBuildTool] parsing compilation errors.
+2025-11-24T11:03:44.202Z [INFO] [BaseBuildTool] Found 1 modules: .
+2025-11-24T11:03:44.204Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2025-11-24T11:03:44.204Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T11:03:44.204Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T11:03:44.684Z [INFO] Build project completed. Looking for next task...
+2025-11-24T11:03:44.684Z [INFO] Build project failed with 1 errors. The next task is to ask Agent to fix build errors.

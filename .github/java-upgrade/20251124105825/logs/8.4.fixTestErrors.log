@@ -1,1 +1,23 @@
 2025-11-24T11:03:28.211Z [INFO] [Task.commitChanges](8.4): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Fixed H2 schema syntax and updated wro4j plugin for Spring Boot 3.2 compatibility
+2025-11-24T11:03:28.285Z [INFO] [appmod/java-upgrade-20251124105825 1d1c884] Fixed H2 schema syntax and updated wro4j plugin for Spring Boot 3.2 compatibility
+ 10 files changed, 20499 insertions(+), 12 deletions(-)
+ create mode 100644 .github/java-upgrade/20251124105825/logs/7.5.buildProject.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.1.validateCves.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.2.validateBehaviorChanges.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.3.runTests.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.4.fixTestErrors.log
+
+2025-11-24T11:03:28.298Z [INFO] 1d1c88477b6003ce993cbefd9350b6bf20dfeec5
+
+2025-11-24T11:03:28.318Z [INFO] 2976	0	.github/java-upgrade/20251124105825/logs/0.log
+15	0	.github/java-upgrade/20251124105825/logs/7.4.fixBuildErrors.log
+22	0	.github/java-upgrade/20251124105825/logs/7.5.buildProject.log
+87	0	.github/java-upgrade/20251124105825/logs/8.1.validateCves.log
+12646	0	.github/java-upgrade/20251124105825/logs/8.2.validateBehaviorChanges.log
+4278	0	.github/java-upgrade/20251124105825/logs/8.3.runTests.log
+11	0	.github/java-upgrade/20251124105825/logs/8.4.fixTestErrors.log
+467	2	.github/java-upgrade/20251124105825/progress.md
+1	4	pom.xml
+6	6	src/main/resources/db/h2/schema.sql
+
+2025-11-24T11:03:28.319Z [INFO] [Task.commitChanges](8.4): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Fixed H2 schema syntax and updated wro4j plugin for Spring Boot 3.2 compatibility

@@ -673,4 +673,30 @@
       ```
     </details>
   
-    ### ⏳ Fix Test Errors/Failures ...Running
+    ### ✅ Fix Test Errors/Failures [View Log](logs/8.4.fixTestErrors.log)
+    10 files changed, 20509 insertions(+), 12 deletions(-)
+    <details>
+        <summary>[ click to toggle details ]</summary>
+    
+    #### Code changes
+    - Fixed H2 database schema SQL syntax by replacing IDENTITY with AUTO_INCREMENT for Spring Boot 3.2 compatibility
+      - Updated wro4j plugin version from 1.9.0 to 1.10.1 for Java 21 compatibility
+      - Re-enabled wro4j plugin after version update
+    </details>
+  
+    ### ❗ Build Project [View Log](logs/8.5.buildProject.log)
+    Build result: 0% Java files compiled
+    <details>
+        <summary>[ click to toggle details ]</summary>
+    
+    #### Command
+    `mvnw clean test-compile -q -B -fn`
+    
+    #### Errors
+    - === Config File error     The below errors can be due to missing dependencies. You may have to refer     to the config files provided earlier to solve it.     'errorMessage': Failed to execute goal ro.isdc.wro4j:wro4j-maven-plugin:1.10.1:run (default) on project spring-petclinic: Execution default of goal ro.isdc.wro4j:wro4j-maven-plugin:1.10.1:run failed: Plugin ro.isdc.wro4j:wro4j-maven-plugin:1.10.1 or one of its dependencies could not be resolved: Failed to collect dependencies for ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 (): Could not resolve version conflict among [ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 -\> ro.isdc.wro4j:wro4j-extensions:jar:1.10.1 -\> org.webjars.npm:jshint:jar:2.11.0 -\> org.webjars.npm:minimatch:jar:[3.0.2,3.1), ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 -\> ro.isdc.wro4j:wro4j-extensions:jar:1.10.1 -\> org.webjars.npm:jshint:jar:2.11.0 -\> org.webjars.npm:cli:jar:[1.0.0,1.1) -\> org.webjars.npm:glob:jar:[7.1.1,8) -\> org.webjars.npm:minimatch:jar:[3.1.1,4)] 
+      ```
+      Failed to execute goal ro.isdc.wro4j:wro4j-maven-plugin:1.10.1:run (default) on project spring-petclinic: Execution default of goal ro.isdc.wro4j:wro4j-maven-plugin:1.10.1:run failed: Plugin ro.isdc.wro4j:wro4j-maven-plugin:1.10.1 or one of its dependencies could not be resolved: Failed to collect dependencies for ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 (): Could not resolve version conflict among [ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 -\> ro.isdc.wro4j:wro4j-extensions:jar:1.10.1 -\> org.webjars.npm:jshint:jar:2.11.0 -\> org.webjars.npm:minimatch:jar:[3.0.2,3.1), ro.isdc.wro4j:wro4j-maven-plugin:jar:1.10.1 -\> ro.isdc.wro4j:wro4j-extensions:jar:1.10.1 -\> org.webjars.npm:jshint:jar:2.11.0 -\> org.webjars.npm:cli:jar:[1.0.0,1.1) -\> org.webjars.npm:glob:jar:[7.1.1,8) -\> org.webjars.npm:minimatch:jar:[3.1.1,4)]
+      ```
+    </details>
+  
+    ### ⏳ Fix Build Errors ...Running
