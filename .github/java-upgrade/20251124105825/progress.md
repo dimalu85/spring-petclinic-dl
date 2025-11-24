@@ -170,15 +170,14 @@
   ### ⏳ Upgrade project to use `Spring Boot 3.2.x`, `Java 21` ...Running
   
   - ###
-    ### ⏳ Upgrade using OpenRewrite ...Running [View Log](logs/7.1.upgradeProjectUsingOpenRewrite.log)
+    ### ✅ Upgrade using OpenRewrite [View Log](logs/7.1.upgradeProjectUsingOpenRewrite.log)
+    37 files changed, 4779 insertions(+), 75 deletions(-)
+    <details>
+        <summary>[ click to toggle details ]</summary>
     
     #### Recipes
     - [org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2](https://docs.openrewrite.org/recipes/java/spring/boot3/upgradespringboot_3_2)
     - [org.openrewrite.java.migrate.UpgradeToJava21](https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava21)
-    
-    
-    ```
-    Applying recipes...
-    	org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
-    	org.openrewrite.java.migrate.UpgradeToJava21
-    ```
+    </details>
+  
+    ### ⏳ Upgrade using Agent ...Running

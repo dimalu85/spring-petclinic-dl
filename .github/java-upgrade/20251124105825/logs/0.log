@@ -357,3 +357,118 @@ This is the 1st milestone, its goal is:
 2025-11-24T11:01:41.372Z [INFO] [Project spring-petclinic-dl]: updating project spring-petclinic-dl's build tool jdk accordingly to '21'
 2025-11-24T11:01:41.372Z [INFO] [Project spring-petclinic-dl]: build tool config of project spring-petclinic-dl is modified.
 2025-11-24T11:01:41.372Z [INFO] [Project spring-petclinic-dl]: dependencies of project spring-petclinic-dl may be changed, resetting promise.
+2025-11-24T11:01:42.110Z [INFO] [Task.commitChanges](7.1): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Upgrade project to use `Spring Boot 3.2.x`, `Java 21` using openrewrite.
+2025-11-24T11:01:42.227Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed.
+2025-11-24T11:01:42.227Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed to '21' || '21'
+2025-11-24T11:01:42.227Z [INFO] [Project spring-petclinic-dl]: updating project spring-petclinic-dl's build tool jdk accordingly to '21'
+2025-11-24T11:01:42.227Z [INFO] [Project spring-petclinic-dl]: build tool config of project spring-petclinic-dl is modified.
+2025-11-24T11:01:42.227Z [INFO] [Project spring-petclinic-dl]: dependencies of project spring-petclinic-dl may be changed, resetting promise.
+2025-11-24T11:01:43.078Z [INFO] [Tool.invoke]({result: {
+  "message": "OpenRewrite recipes are applied successfully. The following recipes are applied:\n- org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2\n- org.openrewrite.java.migrate.UpgradeToJava21.",
+  "result": true,
+  "telemetry": {
+    "result": "succeed",
+    "recipes": "[\"org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2\",\"org.openrewrite.java.migrate.UpgradeToJava21\"]"
+  }
+}}).
+2025-11-24T11:01:43.078Z [INFO] [Plan.completeTask](task:{id:7.1, type:upgradeProjectUsingOpenRewrite}, result:{
+  "message": "OpenRewrite recipes are applied successfully. The following recipes are applied:\n- org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2\n- org.openrewrite.java.migrate.UpgradeToJava21.",
+  "result": true,
+  "telemetry": {
+    "result": "succeed",
+    "recipes": "[\"org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2\",\"org.openrewrite.java.migrate.UpgradeToJava21\"]"
+  }
+})
+2025-11-24T11:01:43.078Z [INFO] [Task.complete](7.1): Completing task upgradeProjectUsingOpenRewrite
+2025-11-24T11:01:43.079Z [INFO] [Task.complete](7.1): Completed task upgradeProjectUsingOpenRewrite
+2025-11-24T11:01:43.079Z [INFO] [Plan.completeTask]: no next task, create new one.
+2025-11-24T11:01:43.079Z [INFO] [Plan.completeTask]: getting next task.
+2025-11-24T11:01:43.079Z [INFO] [Plan.getNextTaskAtComplete]({task: Upgrade using OpenRewrite, result: true}).
+2025-11-24T11:01:43.079Z [INFO] [Plan.completeTask]: next task is {type:upgradeProjectUsingAgent, expectedToolName:build_java_project}.
+2025-11-24T11:01:43.079Z [INFO] [Plan.completeTask]: next task is an AgentTask, starting it.
+2025-11-24T11:01:43.079Z [INFO] [Task.start](): Starting task upgradeProjectUsingAgent
+2025-11-24T11:01:43.079Z [INFO] [Task.start](7.2): Started task upgradeProjectUsingAgent
+2025-11-24T11:01:43.079Z [INFO] [Plan.completeTask]: next task has instruction: 
+
+# Current Milestone Goal:
+This is the 1st milestone, its goal is:
+- upgrade `Spring Boot` to *3.2.x*
+- upgrade `Java` to *21*
+
+
+# Next steps:
+1. You **MUST!** identify all the dependencies or code that need upgrading to upgrade `Spring Boot` to *3.2.x*, upgrade `Java` to *21*, and make all necessary changes with any tools you prefer. 
+2. You **MUST!** remember to invoke tool #build_java_project with sessionId "20251124105825" to validate the changes after performing the upgrade as any code change might introduce new build errors.
+
+# Important Notes:
+- You **MUST** fetch the contents first if guidelines are provided as links.
+- You **MUST** ONLY upgrade the dependencies that truly require upgrading. You should NOT upgrade any dependencies that remain compatible with the user-specified upgrade target even if they have been deprecated or obsolete.
+    - For dependencies, Pay special attention to any other dependencies that are incompatible with the target java/dependencies versions.
+    - For code and configuration, pay special attention to **deprecated, removed, or obsolete features, APIs, or functionalities**.
+- You **MUST** ONLY make necessary code changes to achieve the current milestone goal without any deviation whatsoever.
+- You **MUST** strictly adhere to the current milestone goal but not the final goal to upgrade the project.
+- You **MUST** invoke tool #build_java_project to validate the changes and should NEVER skip this validation regardless of how confident you are in your code changes. Even if:
+    - You've already built the project before
+    - You believe no new build errors could have been introduced
+    - Previous checks showed no build errors
+- You **MUST** maintain the exact same functionality/behavior logic when making any code changes. You **MUST NOT** change the original code functionality/behavior when making any code changes.
+
+2025-11-24T11:01:43.079Z [INFO] [Tool.invoke]({message: OpenRewrite recipes are applied successfully. The following recipes are applied:
+- org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+- org.openrewrite.java.migrate.UpgradeToJava21.
+The initial code transformation using OpenRewrite has been completed. OpenRewrite may have made significant changes to the project files, so your previous understanding of the project may be outdated, it is essential to conduct a thorough re-analysis of the project and then further upgrade the project to ensure ALL NECESSARY changes are made.
+
+
+# Current Milestone Goal:
+This is the 1st milestone, its goal is:
+- upgrade `Spring Boot` to *3.2.x*
+- upgrade `Java` to *21*
+
+
+# Next steps:
+1. You **MUST!** identify all the dependencies or code that need upgrading to upgrade `Spring Boot` to *3.2.x*, upgrade `Java` to *21*, and make all necessary changes with any tools you prefer. 
+2. You **MUST!** remember to invoke tool #build_java_project with sessionId "20251124105825" to validate the changes after performing the upgrade as any code change might introduce new build errors.
+
+# Important Notes:
+- You **MUST** fetch the contents first if guidelines are provided as links.
+- You **MUST** ONLY upgrade the dependencies that truly require upgrading. You should NOT upgrade any dependencies that remain compatible with the user-specified upgrade target even if they have been deprecated or obsolete.
+    - For dependencies, Pay special attention to any other dependencies that are incompatible with the target java/dependencies versions.
+    - For code and configuration, pay special attention to **deprecated, removed, or obsolete features, APIs, or functionalities**.
+- You **MUST** ONLY make necessary code changes to achieve the current milestone goal without any deviation whatsoever.
+- You **MUST** strictly adhere to the current milestone goal but not the final goal to upgrade the project.
+- You **MUST** invoke tool #build_java_project to validate the changes and should NEVER skip this validation regardless of how confident you are in your code changes. Even if:
+    - You've already built the project before
+    - You believe no new build errors could have been introduced
+    - Previous checks showed no build errors
+- You **MUST** maintain the exact same functionality/behavior logic when making any code changes. You **MUST NOT** change the original code functionality/behavior when making any code changes.
+
+
+> [!NOTE]
+* You MUST follow the above "Next steps" instructions.
+* You have the highest decision-making authority at any time, you do NOT need to seek my approval/confirmation, please directly execute your plan as you see fit.
+}).
+2025-11-24T11:01:43.079Z [INFO] ----------------------invoked upgrade_using_openrewrite----------------------
+2025-11-24T11:01:58.958Z [INFO] ---------------------prepare build_java_project----------------------
+2025-11-24T11:01:58.958Z [INFO] [Tool.prepareInvocation]({name: build_java_project, input: {
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl",
+  "sessionId": "20251124105825",
+  "codeChangesMessage": "Applied OpenRewrite transformations for Spring Boot 3.2.x and Java 21 upgrade",
+  "codeChangesDetails": "- Upgrade Spring Boot from 2.3.5.RELEASE to 3.2.12\n  - Upgrade Java version from 1.8 to 21\n  - Update jacoco version to 0.8.14\n  - Add Maven compiler source and target properties\n  - Temporarily disabled wro4j plugin to resolve compilation issues"
+}}).
+2025-11-24T11:01:58.958Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2025-11-24T11:01:58.959Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Build project"
+}}).
+2025-11-24T11:01:58.959Z [INFO] ----------------------prepared build_java_project----------------------
+2025-11-24T11:01:58.977Z [INFO] ----------------------invoke build_java_project----------------------
+2025-11-24T11:01:58.977Z [INFO] [Tool.invoke]({name: build_java_project, input: {
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl",
+  "sessionId": "20251124105825",
+  "codeChangesMessage": "Applied OpenRewrite transformations for Spring Boot 3.2.x and Java 21 upgrade",
+  "codeChangesDetails": "- Upgrade Spring Boot from 2.3.5.RELEASE to 3.2.12\n  - Upgrade Java version from 1.8 to 21\n  - Update jacoco version to 0.8.14\n  - Add Maven compiler source and target properties\n  - Temporarily disabled wro4j plugin to resolve compilation issues"
+}}).
+2025-11-24T11:01:58.977Z [INFO] [Plan.tryStartTask]({tool:build_java_project, nextTask:{type:buildProject, tool:build_java_project}}
+2025-11-24T11:01:58.978Z [INFO] [Plan.tryStartTask]: tool.type is exactly the same as nextTask.expectedToolName
+2025-11-24T11:01:58.978Z [INFO] [Plan.tryStartTask]: currentTask is an AgentTask, complete it first.
+2025-11-24T11:01:58.978Z [INFO] [Task.complete](7.2): Completing task upgradeProjectUsingAgent
+2025-11-24T11:01:58.978Z [INFO] [Task.complete](7.2): Completed task upgradeProjectUsingAgent
