@@ -1,0 +1,153 @@
+2025-11-24T10:36:35.940Z [INFO] ----------------------invoke build_java_project----------------------
+2025-11-24T10:36:35.940Z [INFO] [Tool.invoke]({name: build_java_project, input: {
+  "codeChangesDetails": "- Applied Spring Java formatting to fix violations\n  - Used spring-javaformat:apply goal to fix code formatting",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Apply Spring Java formatting",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:36:35.940Z [INFO] [Task.start](): Starting task toolCall
+2025-11-24T10:36:35.940Z [INFO] [Task.start](): Started task toolCall
+2025-11-24T10:36:35.940Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-24T10:36:35.940Z [INFO] [Tool.invoke] do pre-invoke.
+2025-11-24T10:36:35.940Z [INFO] Project /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl is a maven project, try to get java version from pom.xml
+2025-11-24T10:36:35.941Z [INFO] Project java version: 21
+2025-11-24T10:36:35.941Z [INFO] Maven project detected.
+2025-11-24T10:36:35.941Z [INFO] Build tool type: mvnw
+2025-11-24T10:36:35.941Z [INFO] [Environment] Running command (Java 21): java -version
+openjdk version "21.0.8" 2025-07-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)
+2025-11-24T10:36:36.009Z [INFO] [JdkEnvironment] Got real Java version: 21.0.8
+2025-11-24T10:36:36.010Z [INFO] JDK: {
+  "name": "java",
+  "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+  "version": "21"
+}
+2025-11-24T10:36:36.010Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:36:36.129Z [INFO] Real build tool version: 3.6.3
+2025-11-24T10:36:36.129Z [INFO] Build tool: {
+  "name": "mvnw",
+  "path": ".",
+  "version": "3.6.3"
+}
+2025-11-24T10:36:36.129Z [INFO] Project config: {
+  "buildTool": {
+    "path": ".",
+    "name": "mvnw",
+    "version": "3.6.3"
+  },
+  "jdk": {
+    "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+    "name": "java",
+    "version": "21"
+  },
+  "name": "spring-petclinic-dl",
+  "dir": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}
+2025-11-24T10:36:36.130Z [INFO] [Tool.invoke] do invoke.
+2025-11-24T10:36:36.130Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T10:36:36.130Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:36:36.257Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T10:36:36.258Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T10:36:36.258Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:36:36.258Z [INFO] [MavenBuildTool] Getting all module coordinates of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:36:36.258Z [INFO] [MavenBuildTool] Getting effective POMs of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:36:36.258Z [INFO] [Environment] Running command (Java 21): mvnw help:effective-pom -Doutput=effective-pom-f1bf18f3-32f9-42f5-82bc-98ef4ce9e0d7.log
+[[1;34mINFO[m] Scanning for projects...
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[[1;33mWARNING[m] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.springframework.boot:spring-boot-starter-cache:jar -> duplicate declaration of version (?) @ line 86, column 17
+[[1;33mWARNING[m] 'build.plugins.plugin.version' for pl.project13.maven:git-commit-id-plugin is missing. @ line 216, column 15
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] It is highly recommended to fix these problems because they threaten the stability of your build.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] For this reason, future Maven versions might no longer support building such malformed projects.
+[[1;33mWARNING[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------< [0;36morg.springframework.samples:spring-petclinic[0;1m >------------[m
+[[1;34mINFO[m] [1mBuilding petclinic 2.3.0.BUILD-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-help-plugin:3.4.1:effective-pom[m [1m(default-cli)[m @ [36mspring-petclinic[0;1m ---[m
+[[1;34mINFO[m] Effective-POM written to: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/effective-pom-f1bf18f3-32f9-42f5-82bc-98ef4ce9e0d7.log
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  0.295 s
+[[1;34mINFO[m] Finished at: 2025-11-24T12:36:36+02:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+2025-11-24T10:36:37.004Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T10:36:37.004Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T10:36:37.004Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T10:36:37.004Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed.
+2025-11-24T10:36:37.004Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed to '21' || '21'
+2025-11-24T10:36:37.004Z [INFO] [Project spring-petclinic-dl]: build tool config of project spring-petclinic-dl is modified.
+2025-11-24T10:36:37.004Z [INFO] [Project spring-petclinic-dl]: dependencies of project spring-petclinic-dl may be changed, resetting promise.
+2025-11-24T10:36:37.004Z [INFO] [MavenBuildTool] Getting build errors of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:36:37.004Z [INFO] [Environment] Running command (Java 21): mvnw clean test-compile -q -B -fn
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) on project spring-petclinic: Execution nohttp-checkstyle-validation of goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check failed: Plugin org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1 or one of its dependencies could not be resolved: Could not find artifact io.spring.nohttp:nohttp-checkstyle:jar:0.0.10.RELEASE in spring-snapshots (https://repo.spring.io/snapshot) -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginResolutionException
+2025-11-24T10:36:54.680Z [INFO] [MavenBuildTool] parsing compilation errors.
+2025-11-24T10:36:54.680Z [INFO] [BaseBuildTool] Found 1 modules: .
+2025-11-24T10:36:54.684Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2025-11-24T10:36:54.684Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:36:54.684Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T10:36:55.173Z [INFO] [Project spring-petclinic-dl]: Compilation errors of project spring-petclinic-dl is updated: 0 -> 1
+2025-11-24T10:36:55.173Z [INFO] [Tool.invoke]({result: {
+  "message": "Build failed with 1 errors using command: `mvnw clean test-compile -q -B -fn`.\n- === Config File error     The below errors can be due to missing dependencies. You may have to refer     to the config files provided earlier to solve it.     'errorMessage': Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) on project spring-petclinic: Execution nohttp-checkstyle-validation of goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check failed: Plugin org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1 or one of its dependencies could not be resolved: Could not find artifact io.spring.nohttp:nohttp-checkstyle:jar:0.0.10.RELEASE in spring-snapshots (https://repo.spring.io/snapshot) \n  ```\n  Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) on project spring-petclinic: Execution nohttp-checkstyle-validation of goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check failed: Plugin org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1 or one of its dependencies could not be resolved: Could not find artifact io.spring.nohttp:nohttp-checkstyle:jar:0.0.10.RELEASE in spring-snapshots (https://repo.spring.io/snapshot)\n  ```",
+  "result": {
+    "numOfJavaFiles": 36,
+    "numOfClassFiles": 0,
+    "modulesBuildResult": {
+      ".": {
+        "numOfJavaFiles": 36,
+        "numOfClassFiles": 0
+      }
+    },
+    "errors": [
+      {
+        "errorMessage": "\n    === Config File error\n    The below errors can be due to missing dependencies. You may have to refer\n    to the config files provided earlier to solve it.\n    'errorMessage': Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) on project spring-petclinic: Execution nohttp-checkstyle-validation of goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check failed: Plugin org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1 or one of its dependencies could not be resolved: Could not find artifact io.spring.nohttp:nohttp-checkstyle:jar:0.0.10.RELEASE in spring-snapshots (https://repo.spring.io/snapshot)\n",
+        "raw": "Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) on project spring-petclinic: Execution nohttp-checkstyle-validation of goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check failed: Plugin org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1 or one of its dependencies could not be resolved: Could not find artifact io.spring.nohttp:nohttp-checkstyle:jar:0.0.10.RELEASE in spring-snapshots (https://repo.spring.io/snapshot)"
+      }
+    ],
+    "command": "mvnw clean test-compile -q -B -fn"
+  },
+  "telemetry": {
+    "result": "failed"
+  }
+}}).
+2025-11-24T10:36:55.173Z [INFO] [Task.complete](): Completing task toolCall
+2025-11-24T10:36:55.174Z [INFO] [Task.complete](): Completed task toolCall
+2025-11-24T10:36:55.174Z [INFO] [Tool.invoke]({message: Build failed with 1 errors using command: `mvnw clean test-compile -q -B -fn`.
+- === Config File error     The below errors can be due to missing dependencies. You may have to refer     to the config files provided earlier to solve it.     'errorMessage': Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) on project spring-petclinic: Execution nohttp-checkstyle-validation of goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check failed: Plugin org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1 or one of its dependencies could not be resolved: Could not find artifact io.spring.nohttp:nohttp-checkstyle:jar:0.0.10.RELEASE in spring-snapshots (https://repo.spring.io/snapshot) 
+  ```
+  Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check (nohttp-checkstyle-validation) on project spring-petclinic: Execution nohttp-checkstyle-validation of goal org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1:check failed: Plugin org.apache.maven.plugins:maven-checkstyle-plugin:3.3.1 or one of its dependencies could not be resolved: Could not find artifact io.spring.nohttp:nohttp-checkstyle:jar:0.0.10.RELEASE in spring-snapshots (https://repo.spring.io/snapshot)
+  ```}).
+2025-11-24T10:36:55.174Z [INFO] ----------------------invoked build_java_project----------------------
+2025-11-24T10:37:05.133Z [INFO] ---------------------prepare build_java_project----------------------
+2025-11-24T10:37:05.133Z [INFO] [Tool.prepareInvocation]({name: build_java_project, input: {
+  "codeChangesDetails": "- Fixed nohttp-checkstyle version compatibility issue\n  - Reverted to working version 0.0.7.RELEASE",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Fix nohttp-checkstyle version",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:37:05.134Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2025-11-24T10:37:05.134Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Build project"
+}}).
+2025-11-24T10:37:05.134Z [INFO] ----------------------prepared build_java_project----------------------

@@ -1,0 +1,245 @@
+2025-11-24T10:37:49.941Z [INFO] ----------------------invoke build_java_project----------------------
+2025-11-24T10:37:49.941Z [INFO] [Tool.invoke]({name: build_java_project, input: {
+  "codeChangesDetails": "- Fixed Spring Boot Maven plugin configuration\n  - Replaced maven.compiler.source/target with java.version property for Spring Boot 3.x compatibility",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Fix Spring Boot Maven plugin configuration",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:37:49.942Z [INFO] [Task.start](): Starting task toolCall
+2025-11-24T10:37:49.942Z [INFO] [Task.start](): Started task toolCall
+2025-11-24T10:37:49.942Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-24T10:37:49.942Z [INFO] [Tool.invoke] do pre-invoke.
+2025-11-24T10:37:49.942Z [INFO] Project /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl is a maven project, try to get java version from pom.xml
+2025-11-24T10:37:49.942Z [INFO] Project java version: 21
+2025-11-24T10:37:49.942Z [INFO] Maven project detected.
+2025-11-24T10:37:49.942Z [INFO] Build tool type: mvnw
+2025-11-24T10:37:49.942Z [INFO] [Environment] Running command (Java 21): java -version
+openjdk version "21.0.8" 2025-07-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)
+2025-11-24T10:37:49.979Z [INFO] [JdkEnvironment] Got real Java version: 21.0.8
+2025-11-24T10:37:49.979Z [INFO] JDK: {
+  "name": "java",
+  "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+  "version": "21"
+}
+2025-11-24T10:37:49.979Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:37:50.106Z [INFO] Real build tool version: 3.6.3
+2025-11-24T10:37:50.106Z [INFO] Build tool: {
+  "name": "mvnw",
+  "path": ".",
+  "version": "3.6.3"
+}
+2025-11-24T10:37:50.106Z [INFO] Project config: {
+  "buildTool": {
+    "path": ".",
+    "name": "mvnw",
+    "version": "3.6.3"
+  },
+  "jdk": {
+    "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+    "name": "java",
+    "version": "21"
+  },
+  "name": "spring-petclinic-dl",
+  "dir": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}
+2025-11-24T10:37:50.107Z [INFO] [Tool.invoke] do invoke.
+2025-11-24T10:37:50.107Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T10:37:50.107Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:37:50.239Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T10:37:50.239Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T10:37:50.239Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:37:50.239Z [INFO] [MavenBuildTool] Getting all module coordinates of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:37:50.239Z [INFO] [MavenBuildTool] Getting effective POMs of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:37:50.239Z [INFO] [Environment] Running command (Java 21): mvnw help:effective-pom -Doutput=effective-pom-42bf1ad5-8873-42b3-b62c-3c3dbe95710e.log
+[[1;34mINFO[m] Scanning for projects...
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[[1;33mWARNING[m] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.springframework.boot:spring-boot-starter-cache:jar -> duplicate declaration of version (?) @ line 86, column 17
+[[1;33mWARNING[m] 'build.plugins.plugin.version' for pl.project13.maven:git-commit-id-plugin is missing. @ line 215, column 15
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] It is highly recommended to fix these problems because they threaten the stability of your build.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] For this reason, future Maven versions might no longer support building such malformed projects.
+[[1;33mWARNING[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------< [0;36morg.springframework.samples:spring-petclinic[0;1m >------------[m
+[[1;34mINFO[m] [1mBuilding petclinic 2.3.0.BUILD-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-help-plugin:3.4.1:effective-pom[m [1m(default-cli)[m @ [36mspring-petclinic[0;1m ---[m
+[[1;34mINFO[m] Effective-POM written to: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/effective-pom-42bf1ad5-8873-42b3-b62c-3c3dbe95710e.log
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  0.283 s
+[[1;34mINFO[m] Finished at: 2025-11-24T12:37:50+02:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+2025-11-24T10:37:50.970Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T10:37:50.971Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T10:37:50.971Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T10:37:50.971Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed.
+2025-11-24T10:37:50.971Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed to '21' || '21'
+2025-11-24T10:37:50.971Z [INFO] [Project spring-petclinic-dl]: build tool config of project spring-petclinic-dl is modified.
+2025-11-24T10:37:50.971Z [INFO] [Project spring-petclinic-dl]: dependencies of project spring-petclinic-dl may be changed, resetting promise.
+2025-11-24T10:37:50.971Z [INFO] [MavenBuildTool] Getting build errors of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:37:50.971Z [INFO] [Environment] Running command (Java 21): mvnw clean test-compile -q -B -fn
+WARNING: A Java agent has been loaded dynamically (/Users/Dzmitry_Luhavy/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.9/byte-buddy-agent-1.14.9.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[ERROR] COMPILATION ERROR : 
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[30,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[21,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[22,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[30,2] cannot find symbol
+  symbol: class XmlRootElement
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[64,10] cannot find symbol
+  symbol:   class XmlElement
+  location: class org.springframework.samples.petclinic.vet.Vet
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[35,10] cannot find symbol
+  symbol:   class XmlElement
+  location: class org.springframework.samples.petclinic.vet.Vets
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project spring-petclinic: Compilation failure: Compilation failure: 
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[30,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[21,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[22,33] package javax.xml.bind.annotation does not exist
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[30,2] cannot find symbol
+[ERROR]   symbol: class XmlRootElement
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[64,10] cannot find symbol
+[ERROR]   symbol:   class XmlElement
+[ERROR]   location: class org.springframework.samples.petclinic.vet.Vet
+[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[35,10] cannot find symbol
+[ERROR]   symbol:   class XmlElement
+[ERROR]   location: class org.springframework.samples.petclinic.vet.Vets
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+2025-11-24T10:37:59.737Z [INFO] [MavenBuildTool] parsing compilation errors.
+2025-11-24T10:37:59.737Z [INFO] [BaseBuildTool] Found 1 modules: .
+2025-11-24T10:37:59.740Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2025-11-24T10:37:59.740Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:37:59.740Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T10:38:00.232Z [INFO] [Project spring-petclinic-dl]: Compilation errors of project spring-petclinic-dl is updated: 0 -> 6
+2025-11-24T10:38:00.233Z [INFO] [Tool.invoke]({result: {
+  "message": "Build failed with 6 errors using command: `mvnw clean test-compile -q -B -fn`.\n- package javax.xml.bind.annotation does not exist\n  ```\n  [ERROR] /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[30,33] package javax.xml.bind.annotation does not exist\n  ```\n- package javax.xml.bind.annotation does not exist\n  ```\n  [ERROR] /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[21,33] package javax.xml.bind.annotation does not exist\n  ```\n- package javax.xml.bind.annotation does not exist\n  ```\n  [ERROR] /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[22,33] package javax.xml.bind.annotation does not exist\n  ```\n- cannot find symbol symbol: class XmlRootElement\n  ```\n  [ERROR] /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[30,2] cannot find symbol\n  [ERROR]   symbol: class XmlRootElement\n  ```\n- cannot find symbol symbol:   class XmlElement location: class org.springframework.samples.petclinic.vet.Vet\n  ```\n  [ERROR] /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[64,10] cannot find symbol\n  [ERROR]   symbol:   class XmlElement\n  [ERROR]   location: class org.springframework.samples.petclinic.vet.Vet\n  ```\n- cannot find symbol symbol:   class XmlElement location: class org.springframework.samples.petclinic.vet.Vets\n  ```\n  [ERROR] /Users/Dzmitry\\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[35,10] cannot find symbol\n  [ERROR]   symbol:   class XmlElement\n  [ERROR]   location: class org.springframework.samples.petclinic.vet.Vets\n  ```",
+  "result": {
+    "numOfJavaFiles": 36,
+    "numOfClassFiles": 0,
+    "modulesBuildResult": {
+      ".": {
+        "numOfJavaFiles": 36,
+        "numOfClassFiles": 0
+      }
+    },
+    "errors": [
+      {
+        "filepath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+        "lineNumber": "30",
+        "colNumber": "33",
+        "errorMessage": "package javax.xml.bind.annotation does not exist",
+        "raw": "[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[30,33] package javax.xml.bind.annotation does not exist"
+      },
+      {
+        "filepath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+        "lineNumber": "21",
+        "colNumber": "33",
+        "errorMessage": "package javax.xml.bind.annotation does not exist",
+        "raw": "[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[21,33] package javax.xml.bind.annotation does not exist"
+      },
+      {
+        "filepath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+        "lineNumber": "22",
+        "colNumber": "33",
+        "errorMessage": "package javax.xml.bind.annotation does not exist",
+        "raw": "[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[22,33] package javax.xml.bind.annotation does not exist"
+      },
+      {
+        "filepath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+        "lineNumber": "30",
+        "colNumber": "2",
+        "errorMessage": "cannot find symbol symbol: class XmlRootElement",
+        "raw": "[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[30,2] cannot find symbol\n[ERROR]   symbol: class XmlRootElement"
+      },
+      {
+        "filepath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+        "lineNumber": "64",
+        "colNumber": "10",
+        "errorMessage": "cannot find symbol symbol:   class XmlElement location: class org.springframework.samples.petclinic.vet.Vet",
+        "raw": "[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[64,10] cannot find symbol\n[ERROR]   symbol:   class XmlElement\n[ERROR]   location: class org.springframework.samples.petclinic.vet.Vet"
+      },
+      {
+        "filepath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+        "lineNumber": "35",
+        "colNumber": "10",
+        "errorMessage": "cannot find symbol symbol:   class XmlElement location: class org.springframework.samples.petclinic.vet.Vets",
+        "raw": "[ERROR] /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[35,10] cannot find symbol\n[ERROR]   symbol:   class XmlElement\n[ERROR]   location: class org.springframework.samples.petclinic.vet.Vets"
+      }
+    ],
+    "command": "mvnw clean test-compile -q -B -fn"
+  },
+  "telemetry": {
+    "result": "failed"
+  }
+}}).
+2025-11-24T10:38:00.233Z [INFO] [Task.complete](): Completing task toolCall
+2025-11-24T10:38:00.233Z [INFO] [Task.complete](): Completed task toolCall
+2025-11-24T10:38:00.233Z [INFO] [Tool.invoke]({message: Build failed with 6 errors using command: `mvnw clean test-compile -q -B -fn`.
+- package javax.xml.bind.annotation does not exist
+  ```
+  [ERROR] /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[30,33] package javax.xml.bind.annotation does not exist
+  ```
+- package javax.xml.bind.annotation does not exist
+  ```
+  [ERROR] /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[21,33] package javax.xml.bind.annotation does not exist
+  ```
+- package javax.xml.bind.annotation does not exist
+  ```
+  [ERROR] /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[22,33] package javax.xml.bind.annotation does not exist
+  ```
+- cannot find symbol symbol: class XmlRootElement
+  ```
+  [ERROR] /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[30,2] cannot find symbol
+  [ERROR]   symbol: class XmlRootElement
+  ```
+- cannot find symbol symbol:   class XmlElement location: class org.springframework.samples.petclinic.vet.Vet
+  ```
+  [ERROR] /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vet.java:[64,10] cannot find symbol
+  [ERROR]   symbol:   class XmlElement
+  [ERROR]   location: class org.springframework.samples.petclinic.vet.Vet
+  ```
+- cannot find symbol symbol:   class XmlElement location: class org.springframework.samples.petclinic.vet.Vets
+  ```
+  [ERROR] /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/vet/Vets.java:[35,10] cannot find symbol
+  [ERROR]   symbol:   class XmlElement
+  [ERROR]   location: class org.springframework.samples.petclinic.vet.Vets
+  ```}).
+2025-11-24T10:38:00.233Z [INFO] ----------------------invoked build_java_project----------------------
+2025-11-24T10:38:21.940Z [INFO] ---------------------prepare build_java_project----------------------
+2025-11-24T10:38:21.940Z [INFO] [Tool.prepareInvocation]({name: build_java_project, input: {
+  "codeChangesDetails": "- Added JAXB dependency for Spring Boot 3.x and Java 21 compatibility\n  - Added org.glassfish.jaxb:jaxb-runtime dependency\n- Migrated JAXB annotations from javax to Jakarta\n  - Replaced javax.xml.bind.annotation with jakarta.xml.bind.annotation",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Add JAXB dependency and migrate to Jakarta XML binding",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:38:21.940Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2025-11-24T10:38:21.941Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Build project"
+}}).
+2025-11-24T10:38:21.941Z [INFO] ----------------------prepared build_java_project----------------------

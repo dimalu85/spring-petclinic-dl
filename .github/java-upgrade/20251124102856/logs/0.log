@@ -1,0 +1,30 @@
+2025-11-24T10:28:56.393Z [INFO] ----------------------invoke list_mavens----------------------
+2025-11-24T10:28:56.393Z [INFO] [Tool.invoke]({name: list_mavens, input: {
+  "includeVersion": true,
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:28:56.393Z [INFO] [Task.start](): Starting task toolCall
+2025-11-24T10:28:56.393Z [INFO] [Task.start](): Started task toolCall
+2025-11-24T10:28:56.393Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-24T10:28:56.393Z [INFO] [Tool.invoke] do pre-invoke.
+2025-11-24T10:28:56.393Z [INFO] [Tool.invoke] do invoke.
+2025-11-24T10:28:56.394Z [INFO] [Tool.invoke]({result: {
+  "message": "No Maven installations found."
+}}).
+2025-11-24T10:28:56.394Z [INFO] [Task.complete](): Completing task toolCall
+2025-11-24T10:28:56.394Z [INFO] [Task.complete](): Completed task toolCall
+2025-11-24T10:28:56.394Z [INFO] [Tool.invoke]({message: No Maven installations found.}).
+2025-11-24T10:28:56.394Z [INFO] ----------------------invoked list_mavens----------------------
+2025-11-24T10:28:59.490Z [INFO] ---------------------prepare install_maven----------------------
+2025-11-24T10:28:59.490Z [INFO] [Tool.prepareInvocation]({name: install_maven, input: {
+  "version": "latest"
+}}).
+2025-11-24T10:28:59.491Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2025-11-24T10:28:59.983Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Download and install Maven",
+  "confirmationMessages": {
+    "title": "Download and install Maven",
+    "message": "\nThis tool will download and install Maven latest from Apache with below settings.\n- **Version**: latest\n- **Vendor**: Apache\n- **Url**: https://dlcdn.apache.org/maven/maven-3/3.9.11/binaries/apache-maven-3.9.11-bin.tar.gz\n- **Destination**: `/Users/Dzmitry_Luhavy/.maven`\n- **Checksum**: SHA512: bcfe4fe305c962ace56ac7b5fc7a08b87d5abd8b7e89027ab251069faebee516b0ded8961445d6d91ec1985dfe30f8153268843c89aa392733d1a3ec956c9978\n- **Signature**: https://dlcdn.apache.org/maven/maven-3/3.9.11/binaries/apache-maven-3.9.11-bin.tar.gz.asc\n- **Public Key**: https://downloads.apache.org/maven/KEYS\n"
+  }
+}}).
+2025-11-24T10:28:59.984Z [INFO] ----------------------prepared install_maven----------------------

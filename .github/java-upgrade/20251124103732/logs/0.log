@@ -1,0 +1,153 @@
+2025-11-24T10:37:32.557Z [INFO] ----------------------invoke build_java_project----------------------
+2025-11-24T10:37:32.557Z [INFO] [Tool.invoke]({name: build_java_project, input: {
+  "codeChangesDetails": "- Reverted plugin versions for compatibility\n  - Reverted nohttp-checkstyle.version to 0.0.4.RELEASE\n  - Reverted maven-checkstyle-plugin to 3.1.1\n  - Reverted checkstyle to 8.32",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Revert plugin versions for compatibility",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:37:32.557Z [INFO] [Task.start](): Starting task toolCall
+2025-11-24T10:37:32.557Z [INFO] [Task.start](): Started task toolCall
+2025-11-24T10:37:32.557Z [INFO] [Tool.invoke] validate GitHub Copilot license.
+2025-11-24T10:37:32.558Z [INFO] [Tool.invoke] do pre-invoke.
+2025-11-24T10:37:32.558Z [INFO] Project /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl is a maven project, try to get java version from pom.xml
+2025-11-24T10:37:32.558Z [INFO] Project java version: 21
+2025-11-24T10:37:32.558Z [INFO] Maven project detected.
+2025-11-24T10:37:32.558Z [INFO] Build tool type: mvnw
+2025-11-24T10:37:32.558Z [INFO] [Environment] Running command (Java 21): java -version
+openjdk version "21.0.8" 2025-07-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)
+2025-11-24T10:37:32.595Z [INFO] [JdkEnvironment] Got real Java version: 21.0.8
+2025-11-24T10:37:32.595Z [INFO] JDK: {
+  "name": "java",
+  "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+  "version": "21"
+}
+2025-11-24T10:37:32.596Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:37:32.720Z [INFO] Real build tool version: 3.6.3
+2025-11-24T10:37:32.720Z [INFO] Build tool: {
+  "name": "mvnw",
+  "path": ".",
+  "version": "3.6.3"
+}
+2025-11-24T10:37:32.720Z [INFO] Project config: {
+  "buildTool": {
+    "path": ".",
+    "name": "mvnw",
+    "version": "3.6.3"
+  },
+  "jdk": {
+    "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+    "name": "java",
+    "version": "21"
+  },
+  "name": "spring-petclinic-dl",
+  "dir": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}
+2025-11-24T10:37:32.721Z [INFO] [Tool.invoke] do invoke.
+2025-11-24T10:37:32.721Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T10:37:32.721Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:37:32.854Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T10:37:32.854Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T10:37:32.854Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:37:32.854Z [INFO] [MavenBuildTool] Getting all module coordinates of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:37:32.854Z [INFO] [MavenBuildTool] Getting effective POMs of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:37:32.854Z [INFO] [Environment] Running command (Java 21): mvnw help:effective-pom -Doutput=effective-pom-7096b59a-891e-4b2a-8557-3febfea4e47c.log
+[[1;34mINFO[m] Scanning for projects...
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] Some problems were encountered while building the effective model for org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[[1;33mWARNING[m] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.springframework.boot:spring-boot-starter-cache:jar -> duplicate declaration of version (?) @ line 86, column 17
+[[1;33mWARNING[m] 'build.plugins.plugin.version' for pl.project13.maven:git-commit-id-plugin is missing. @ line 216, column 15
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] It is highly recommended to fix these problems because they threaten the stability of your build.
+[[1;33mWARNING[m] 
+[[1;33mWARNING[m] For this reason, future Maven versions might no longer support building such malformed projects.
+[[1;33mWARNING[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------< [0;36morg.springframework.samples:spring-petclinic[0;1m >------------[m
+[[1;34mINFO[m] [1mBuilding petclinic 2.3.0.BUILD-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-help-plugin:3.4.1:effective-pom[m [1m(default-cli)[m @ [36mspring-petclinic[0;1m ---[m
+[[1;34mINFO[m] Effective-POM written to: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/effective-pom-7096b59a-891e-4b2a-8557-3febfea4e47c.log
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  0.283 s
+[[1;34mINFO[m] Finished at: 2025-11-24T12:37:33+02:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+2025-11-24T10:37:33.586Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T10:37:33.587Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T10:37:33.587Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T10:37:33.587Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed.
+2025-11-24T10:37:33.587Z [INFO] [Project spring-petclinic-dl]: Java version of project spring-petclinic-dl is changed to '21' || '21'
+2025-11-24T10:37:33.587Z [INFO] [Project spring-petclinic-dl]: build tool config of project spring-petclinic-dl is modified.
+2025-11-24T10:37:33.587Z [INFO] [Project spring-petclinic-dl]: dependencies of project spring-petclinic-dl may be changed, resetting promise.
+2025-11-24T10:37:33.587Z [INFO] [MavenBuildTool] Getting build errors of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:37:33.587Z [INFO] [Environment] Running command (Java 21): mvnw clean test-compile -q -B -fn
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.12:build-info (default) on project spring-petclinic: Failed to generate build-info.properties. Additional property 'java.source' is illegal as its value is null -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+2025-11-24T10:37:35.491Z [INFO] [MavenBuildTool] parsing compilation errors.
+2025-11-24T10:37:35.491Z [INFO] [BaseBuildTool] Found 1 modules: .
+2025-11-24T10:37:35.494Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2025-11-24T10:37:35.495Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:37:35.495Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T10:37:35.959Z [INFO] [Project spring-petclinic-dl]: Compilation errors of project spring-petclinic-dl is updated: 0 -> 1
+2025-11-24T10:37:35.959Z [INFO] [Tool.invoke]({result: {
+  "message": "Build failed with 1 errors using command: `mvnw clean test-compile -q -B -fn`.\n- === Config File error     The below errors can be due to missing dependencies. You may have to refer     to the config files provided earlier to solve it.     'errorMessage': Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.12:build-info (default) on project spring-petclinic: Failed to generate build-info.properties. Additional property 'java.source' is illegal as its value is null \n  ```\n  Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.12:build-info (default) on project spring-petclinic: Failed to generate build-info.properties. Additional property 'java.source' is illegal as its value is null\n  ```",
+  "result": {
+    "numOfJavaFiles": 36,
+    "numOfClassFiles": 0,
+    "modulesBuildResult": {
+      ".": {
+        "numOfJavaFiles": 36,
+        "numOfClassFiles": 0
+      }
+    },
+    "errors": [
+      {
+        "errorMessage": "\n    === Config File error\n    The below errors can be due to missing dependencies. You may have to refer\n    to the config files provided earlier to solve it.\n    'errorMessage': Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.12:build-info (default) on project spring-petclinic: Failed to generate build-info.properties. Additional property 'java.source' is illegal as its value is null\n",
+        "raw": "Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.12:build-info (default) on project spring-petclinic: Failed to generate build-info.properties. Additional property 'java.source' is illegal as its value is null"
+      }
+    ],
+    "command": "mvnw clean test-compile -q -B -fn"
+  },
+  "telemetry": {
+    "result": "failed"
+  }
+}}).
+2025-11-24T10:37:35.960Z [INFO] [Task.complete](): Completing task toolCall
+2025-11-24T10:37:35.960Z [INFO] [Task.complete](): Completed task toolCall
+2025-11-24T10:37:35.960Z [INFO] [Tool.invoke]({message: Build failed with 1 errors using command: `mvnw clean test-compile -q -B -fn`.
+- === Config File error     The below errors can be due to missing dependencies. You may have to refer     to the config files provided earlier to solve it.     'errorMessage': Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.12:build-info (default) on project spring-petclinic: Failed to generate build-info.properties. Additional property 'java.source' is illegal as its value is null 
+  ```
+  Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.12:build-info (default) on project spring-petclinic: Failed to generate build-info.properties. Additional property 'java.source' is illegal as its value is null
+  ```}).
+2025-11-24T10:37:35.960Z [INFO] ----------------------invoked build_java_project----------------------
+2025-11-24T10:37:49.919Z [INFO] ---------------------prepare build_java_project----------------------
+2025-11-24T10:37:49.919Z [INFO] [Tool.prepareInvocation]({name: build_java_project, input: {
+  "codeChangesDetails": "- Fixed Spring Boot Maven plugin configuration\n  - Replaced maven.compiler.source/target with java.version property for Spring Boot 3.x compatibility",
+  "jdkPath": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home",
+  "codeChangesMessage": "Fix Spring Boot Maven plugin configuration",
+  "projectPath": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl"
+}}).
+2025-11-24T10:37:49.920Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2025-11-24T10:37:49.920Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Build project"
+}}).
+2025-11-24T10:37:49.920Z [INFO] ----------------------prepared build_java_project----------------------
