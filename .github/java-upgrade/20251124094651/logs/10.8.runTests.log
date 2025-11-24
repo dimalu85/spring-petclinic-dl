@@ -1,0 +1,599 @@
+2025-11-24T10:01:18.846Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T10:01:18.847Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:01:18.978Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T10:01:18.978Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T10:01:18.978Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:01:18.978Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T10:01:18.978Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T10:01:18.978Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T10:01:18.978Z [INFO] Running tests...
+2025-11-24T10:01:18.978Z [INFO] [MavenBuildTool] Running test cases of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:01:18.979Z [INFO] [Environment] Running command (Java 21): mvnw clean test -q -B -fn
+12:01:22.088 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.springframework.samples.petclinic.vet.VetControllerTests]: VetControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:01:22.157 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.vet.VetControllerTests
+12:01:22.197 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:01:22.357+02:00  INFO 32732 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : Starting VetControllerTests using Java 21.0.8 with PID 32732 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:01:22.359+02:00  INFO 32732 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : No active profile set, falling back to 1 default profile: "default"
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/Users/Dzmitry_Luhavy/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2025-11-24T12:01:23.609+02:00  INFO 32732 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-24T12:01:23.609+02:00  INFO 32732 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-24T12:01:23.610+02:00  INFO 32732 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-11-24T12:01:23.620+02:00  INFO 32732 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : Started VetControllerTests in 1.428 seconds (process running for 1.978)
+2025-11-24T12:01:23.839+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:23.864+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:23.865+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:23.866+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:23.866+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:23.975+02:00  INFO 32732 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.OwnerControllerTests]: OwnerControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:01:23.982+02:00  INFO 32732 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.OwnerControllerTests
+2025-11-24T12:01:23.984+02:00  INFO 32732 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:01:23.994+02:00  INFO 32732 --- [           main] o.s.s.p.owner.OwnerControllerTests       : Starting OwnerControllerTests using Java 21.0.8 with PID 32732 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:01:23.994+02:00  INFO 32732 --- [           main] o.s.s.p.owner.OwnerControllerTests       : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:01:24.230+02:00  INFO 32732 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-24T12:01:24.231+02:00  INFO 32732 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-24T12:01:24.231+02:00  INFO 32732 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-11-24T12:01:24.234+02:00  INFO 32732 --- [           main] o.s.s.p.owner.OwnerControllerTests       : Started OwnerControllerTests in 0.249 seconds (process running for 2.591)
+2025-11-24T12:01:24.287+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.289+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.290+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.290+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.291+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.317+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.318+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.318+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.319+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.319+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.328+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.328+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.329+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.329+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.330+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.348+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.348+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.349+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.349+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.349+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.355+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.355+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.356+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.356+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.356+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.364+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.364+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.365+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.365+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.365+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.372+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.372+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.372+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.373+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.373+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.380+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.381+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.381+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.381+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.382+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.388+02:00  INFO 32732 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.PetControllerTests]: PetControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:01:24.391+02:00  INFO 32732 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.PetControllerTests
+2025-11-24T12:01:24.392+02:00  INFO 32732 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:01:24.401+02:00  INFO 32732 --- [           main] o.s.s.p.owner.PetControllerTests         : Starting PetControllerTests using Java 21.0.8 with PID 32732 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:01:24.401+02:00  INFO 32732 --- [           main] o.s.s.p.owner.PetControllerTests         : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:01:24.558+02:00  INFO 32732 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-24T12:01:24.558+02:00  INFO 32732 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-24T12:01:24.558+02:00  INFO 32732 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-11-24T12:01:24.561+02:00  INFO 32732 --- [           main] o.s.s.p.owner.PetControllerTests         : Started PetControllerTests in 0.169 seconds (process running for 2.918)
+2025-11-24T12:01:24.582+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.583+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.584+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.584+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.584+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.592+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.592+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.592+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.593+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.593+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.598+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.598+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.599+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.599+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.599+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.608+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.608+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.609+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.609+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.610+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.613+02:00  INFO 32732 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.VisitControllerTests]: VisitControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:01:24.615+02:00  INFO 32732 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.VisitControllerTests
+2025-11-24T12:01:24.616+02:00  INFO 32732 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:01:24.621+02:00  INFO 32732 --- [           main] o.s.s.p.owner.VisitControllerTests       : Starting VisitControllerTests using Java 21.0.8 with PID 32732 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:01:24.621+02:00  INFO 32732 --- [           main] o.s.s.p.owner.VisitControllerTests       : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:01:24.741+02:00  INFO 32732 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-24T12:01:24.742+02:00  INFO 32732 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-24T12:01:24.742+02:00  INFO 32732 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-11-24T12:01:24.744+02:00  INFO 32732 --- [           main] o.s.s.p.owner.VisitControllerTests       : Started VisitControllerTests in 0.128 seconds (process running for 3.101)
+2025-11-24T12:01:24.756+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.757+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.758+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.758+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.758+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.768+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.768+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.768+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.768+02:00  WARN 32732 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.769+02:00  WARN 32732 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:01:24.792+02:00  INFO 32732 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.ClinicServiceTests]: ClinicServiceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:01:24.799+02:00  INFO 32732 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.ClinicServiceTests
+2025-11-24T12:01:24.800+02:00  INFO 32732 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:01:24.807+02:00  INFO 32732 --- [           main] o.s.s.p.service.ClinicServiceTests       : Starting ClinicServiceTests using Java 21.0.8 with PID 32732 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:01:24.807+02:00  INFO 32732 --- [           main] o.s.s.p.service.ClinicServiceTests       : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:01:24.867+02:00  INFO 32732 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-24T12:01:24.886+02:00  INFO 32732 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 4 JPA repository interfaces.
+2025-11-24T12:01:24.902+02:00  INFO 32732 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2025-11-24T12:01:24.923+02:00  INFO 32732 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:9351675b-f3c0-4634-be39-66d3550f4054;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2025-11-24T12:01:25.131+02:00  INFO 32732 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-24T12:01:25.160+02:00  INFO 32732 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.10.Final
+2025-11-24T12:01:25.176+02:00  INFO 32732 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-24T12:01:25.220+02:00  INFO 32732 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-24T12:01:25.648+02:00  INFO 32732 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-24T12:01:25.649+02:00  INFO 32732 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-24T12:01:25.756+02:00  INFO 32732 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-24T12:01:26.022+02:00  INFO 32732 --- [           main] o.s.s.p.service.ClinicServiceTests       : Started ClinicServiceTests in 1.222 seconds (process running for 4.38)
+Hibernate: select v1_0.id,v1_0.first_name,v1_0.last_name from vets v1_0
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: select p1_0.id,p1_0.birth_date,p1_0.name,o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone,t1_0.id,t1_0.name from pets p1_0 left join owners o1_0 on o1_0.id=p1_0.owner_id left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.id=?
+Hibernate: insert into visits (visit_date,description,pet_id,id) values (?,?,?,default)
+2025-11-24T12:01:26.124+02:00  WARN 32732 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23505, SQLState: 23505
+2025-11-24T12:01:26.124+02:00 ERROR 32732 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.VISITS(ID) ( /* key:1 */ 1, 7, DATE '2013-01-01', 'rabies shot')"; SQL statement:
+insert into visits (visit_date,description,pet_id,id) values (?,?,?,default) [23505-224]
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: update owners set address=?,city=?,first_name=?,last_name=?,telephone=? where id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select v1_0.id,v1_0.visit_date,v1_0.description,v1_0.pet_id from visits v1_0 where v1_0.pet_id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 order by pt1_0.name
+Hibernate: insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default)
+2025-11-24T12:01:26.155+02:00  WARN 32732 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23505, SQLState: 23505
+2025-11-24T12:01:26.155+02:00 ERROR 32732 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.PETS(ID) ( /* key:1 */ 1, 'Leo', DATE '2010-09-07', 1, 1)"; SQL statement:
+insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default) [23505-224]
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)
+2025-11-24T12:01:26.159+02:00  WARN 32732 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23505, SQLState: 23505
+2025-11-24T12:01:26.159+02:00 ERROR 32732 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.OWNERS(ID) ( /* key:1 */ 1, 'George', CAST('Franklin' AS VARCHAR_IGNORECASE(8)), '110 W. Liberty St.', 'Madison', '6085551023')"; SQL statement:
+insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default) [23505-224]
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select p1_0.id,p1_0.birth_date,p1_0.name,o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone,t1_0.id,t1_0.name from pets p1_0 left join owners o1_0 on o1_0.id=p1_0.owner_id left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 order by pt1_0.name
+Hibernate: select p1_0.id,p1_0.birth_date,p1_0.name,o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone,t1_0.id,t1_0.name from pets p1_0 left join owners o1_0 on o1_0.id=p1_0.owner_id left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.id=?
+[ERROR] Tests run: 11, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 1.391 s <<< FAILURE! -- in org.springframework.samples.petclinic.service.ClinicServiceTests
+[ERROR] org.springframework.samples.petclinic.service.ClinicServiceTests.shouldAddNewVisitForPet -- Time elapsed: 0.018 s <<< ERROR!
+org.springframework.dao.DataIntegrityViolationException: 
+could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.VISITS(ID) ( /* key:1 */ 1, 7, DATE '2013-01-01', 'rabies shot')"; SQL statement:
+insert into visits (visit_date,description,pet_id,id) values (?,?,?,default) [23505-224]] [insert into visits (visit_date,description,pet_id,id) values (?,?,?,default)]; SQL [insert into visits (visit_date,description,pet_id,id) values (?,?,?,default)]; constraint ["PRIMARY KEY ON PUBLIC.VISITS(ID) ( /* key:1 */ 1, 7, DATE '2013-01-01', 'rabies shot')"; SQL statement:
+insert into visits (visit_date,description,pet_id,id) values (?,?,?,default) [23505-224]]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:290)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:550)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:335)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:160)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:164)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy2/jdk.proxy2.$Proxy188.save(Unknown Source)
+	at org.springframework.samples.petclinic.service.ClinicServiceTests.shouldAddNewVisitForPet(ClinicServiceTests.java:210)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.hibernate.exception.ConstraintViolationException: could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.VISITS(ID) ( /* key:1 */ 1, 7, DATE '2013-01-01', 'rabies shot')"; SQL statement:
+insert into visits (visit_date,description,pet_id,id) values (?,?,?,default) [23505-224]] [insert into visits (visit_date,description,pet_id,id) values (?,?,?,default)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performInsert(GetGeneratedKeysDelegate.java:107)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorPostInsertSingleTable.execute(MutationExecutorPostInsertSingleTable.java:100)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113)
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2862)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:670)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:272)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:388)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:302)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:221)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:135)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:175)
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:93)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:77)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:54)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:758)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:742)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:319)
+	at jdk.proxy2/jdk.proxy2.$Proxy181.persist(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:622)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:277)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:516)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:285)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:628)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:173)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:148)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:379)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	... 11 more
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.VISITS(ID) ( /* key:1 */ 1, 7, DATE '2013-01-01', 'rabies shot')"; SQL statement:
+insert into visits (visit_date,description,pet_id,id) values (?,?,?,default) [23505-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.mvstore.db.MVPrimaryIndex.add(MVPrimaryIndex.java:120)
+	at org.h2.mvstore.db.MVTable.addRow(MVTable.java:519)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:174)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:242)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:163)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 54 more
+
+[ERROR] org.springframework.samples.petclinic.service.ClinicServiceTests.shouldInsertPetIntoDatabaseAndGenerateId -- Time elapsed: 0.007 s <<< ERROR!
+org.springframework.dao.DataIntegrityViolationException: 
+could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.PETS(ID) ( /* key:1 */ 1, 'Leo', DATE '2010-09-07', 1, 1)"; SQL statement:
+insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default) [23505-224]] [insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default)]; SQL [insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default)]; constraint ["PRIMARY KEY ON PUBLIC.PETS(ID) ( /* key:1 */ 1, 'Leo', DATE '2010-09-07', 1, 1)"; SQL statement:
+insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default) [23505-224]]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:290)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:550)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:335)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:160)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:164)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy2/jdk.proxy2.$Proxy187.save(Unknown Source)
+	at org.springframework.samples.petclinic.service.ClinicServiceTests.shouldInsertPetIntoDatabaseAndGenerateId(ClinicServiceTests.java:168)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.hibernate.exception.ConstraintViolationException: could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.PETS(ID) ( /* key:1 */ 1, 'Leo', DATE '2010-09-07', 1, 1)"; SQL statement:
+insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default) [23505-224]] [insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performInsert(GetGeneratedKeysDelegate.java:107)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorPostInsertSingleTable.execute(MutationExecutorPostInsertSingleTable.java:100)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113)
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2862)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:670)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:272)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:388)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:302)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:221)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:135)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:175)
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:93)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:77)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:54)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:758)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:742)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:319)
+	at jdk.proxy2/jdk.proxy2.$Proxy181.persist(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:622)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:277)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:516)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:285)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:628)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:173)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:148)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:379)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	... 11 more
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.PETS(ID) ( /* key:1 */ 1, 'Leo', DATE '2010-09-07', 1, 1)"; SQL statement:
+insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default) [23505-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.mvstore.db.MVPrimaryIndex.add(MVPrimaryIndex.java:120)
+	at org.h2.mvstore.db.MVTable.addRow(MVTable.java:519)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:174)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:242)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:163)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 54 more
+
+[ERROR] org.springframework.samples.petclinic.service.ClinicServiceTests.shouldInsertOwner -- Time elapsed: 0.003 s <<< ERROR!
+org.springframework.dao.DataIntegrityViolationException: 
+could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.OWNERS(ID) ( /* key:1 */ 1, 'George', CAST('Franklin' AS VARCHAR_IGNORECASE(8)), '110 W. Liberty St.', 'Madison', '6085551023')"; SQL statement:
+insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default) [23505-224]] [insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)]; SQL [insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)]; constraint ["PRIMARY KEY ON PUBLIC.OWNERS(ID) ( /* key:1 */ 1, 'George', CAST('Franklin' AS VARCHAR_IGNORECASE(8)), '110 W. Liberty St.', 'Madison', '6085551023')"; SQL statement:
+insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default) [23505-224]]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:290)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:550)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:335)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:160)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:164)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy2/jdk.proxy2.$Proxy186.save(Unknown Source)
+	at org.springframework.samples.petclinic.service.ClinicServiceTests.shouldInsertOwner(ClinicServiceTests.java:114)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+Caused by: org.hibernate.exception.ConstraintViolationException: could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.OWNERS(ID) ( /* key:1 */ 1, 'George', CAST('Franklin' AS VARCHAR_IGNORECASE(8)), '110 W. Liberty St.', 'Madison', '6085551023')"; SQL statement:
+insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default) [23505-224]] [insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)]
+	at org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:62)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performInsert(GetGeneratedKeysDelegate.java:107)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorPostInsertSingleTable.execute(MutationExecutorPostInsertSingleTable.java:100)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113)
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2862)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:670)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:272)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:388)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:302)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:221)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:135)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:175)
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:93)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:77)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:54)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:758)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:742)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:319)
+	at jdk.proxy2/jdk.proxy2.$Proxy181.persist(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:622)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:355)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:277)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:516)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:285)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:628)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:173)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:148)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:379)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	... 11 more
+Caused by: org.h2.jdbc.JdbcSQLIntegrityConstraintViolationException: Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.OWNERS(ID) ( /* key:1 */ 1, 'George', CAST('Franklin' AS VARCHAR_IGNORECASE(8)), '110 W. Liberty St.', 'Madison', '6085551023')"; SQL statement:
+insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default) [23505-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:520)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.mvstore.db.MVPrimaryIndex.add(MVPrimaryIndex.java:120)
+	at org.h2.mvstore.db.MVTable.addRow(MVTable.java:519)
+	at org.h2.command.dml.Insert.insertRows(Insert.java:174)
+	at org.h2.command.dml.Insert.update(Insert.java:135)
+	at org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:242)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:163)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 54 more
+
+2025-11-24T12:01:26.183+02:00  INFO 32732 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.PetclinicIntegrationTests]: PetclinicIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:01:26.186+02:00  INFO 32732 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.PetclinicIntegrationTests
+2025-11-24T12:01:26.188+02:00  INFO 32732 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:01:26.195+02:00  INFO 32732 --- [           main] o.s.s.p.PetclinicIntegrationTests        : Starting PetclinicIntegrationTests using Java 21.0.8 with PID 32732 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:01:26.195+02:00  INFO 32732 --- [           main] o.s.s.p.PetclinicIntegrationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:01:26.333+02:00  INFO 32732 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-24T12:01:26.336+02:00  INFO 32732 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 4 JPA repository interfaces.
+2025-11-24T12:01:26.571+02:00  INFO 32732 --- [           main] org.ehcache.core.EhcacheManager          : Cache 'vets' created in EhcacheManager.
+2025-11-24T12:01:26.575+02:00  INFO 32732 --- [           main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=urn.X-ehcache.jsr107-default-config,Cache=vets
+2025-11-24T12:01:26.597+02:00  INFO 32732 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-24T12:01:26.604+02:00  INFO 32732 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn17: url=jdbc:h2:mem:07c27049-6ef2-4e8d-abc8-d7fe4ca62a14 user=SA
+2025-11-24T12:01:26.604+02:00  INFO 32732 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-24T12:01:26.637+02:00  INFO 32732 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-24T12:01:26.638+02:00  INFO 32732 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-24T12:01:26.640+02:00  INFO 32732 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-24T12:01:26.683+02:00  INFO 32732 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-24T12:01:26.683+02:00  INFO 32732 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-24T12:01:27.100+02:00  INFO 32732 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoint(s) beneath base path '/actuator'
+2025-11-24T12:01:27.130+02:00  INFO 32732 --- [           main] o.s.s.p.PetclinicIntegrationTests        : Started PetclinicIntegrationTests in 0.942 seconds (process running for 5.487)
+[ERROR] Errors: 
+[ERROR]   ClinicServiceTests.shouldAddNewVisitForPet:210 » DataIntegrityViolation could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.VISITS(ID) ( /* key:1 */ 1, 7, DATE '2013-01-01', 'rabies shot')"; SQL statement:
+insert into visits (visit_date,description,pet_id,id) values (?,?,?,default) [23505-224]] [insert into visits (visit_date,description,pet_id,id) values (?,?,?,default)]; SQL [insert into visits (visit_date,description,pet_id,id) values (?,?,?,default)]; constraint ["PRIMARY KEY ON PUBLIC.VISITS(ID) ( /* key:1 */ 1, 7, DATE '2013-01-01', 'rabies shot')"; SQL statement:
+insert into visits (visit_date,description,pet_id,id) values (?,?,?,default) [23505-224]]
+[ERROR]   ClinicServiceTests.shouldInsertOwner:114 » DataIntegrityViolation could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.OWNERS(ID) ( /* key:1 */ 1, 'George', CAST('Franklin' AS VARCHAR_IGNORECASE(8)), '110 W. Liberty St.', 'Madison', '6085551023')"; SQL statement:
+insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default) [23505-224]] [insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)]; SQL [insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)]; constraint ["PRIMARY KEY ON PUBLIC.OWNERS(ID) ( /* key:1 */ 1, 'George', CAST('Franklin' AS VARCHAR_IGNORECASE(8)), '110 W. Liberty St.', 'Madison', '6085551023')"; SQL statement:
+insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default) [23505-224]]
+[ERROR]   ClinicServiceTests.shouldInsertPetIntoDatabaseAndGenerateId:168 » DataIntegrityViolation could not execute statement [Unique index or primary key violation: "PRIMARY KEY ON PUBLIC.PETS(ID) ( /* key:1 */ 1, 'Leo', DATE '2010-09-07', 1, 1)"; SQL statement:
+insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default) [23505-224]] [insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default)]; SQL [insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default)]; constraint ["PRIMARY KEY ON PUBLIC.PETS(ID) ( /* key:1 */ 1, 'Leo', DATE '2010-09-07', 1, 1)"; SQL statement:
+insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default) [23505-224]]
+[ERROR] Tests run: 40, Failures: 0, Errors: 3, Skipped: 1
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.1.2:test (default-test) on project spring-petclinic: 
+[ERROR] 
+[ERROR] Please refer to /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+2025-11-24T10:01:27.287Z [INFO] [MavenBuildTool] loading surefire reports.
+2025-11-24T10:01:27.303Z [INFO] [MavenBuildTool] summarizing surefire reports.
+2025-11-24T10:01:27.303Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:01:27.303Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn

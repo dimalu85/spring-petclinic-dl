@@ -1,0 +1,1183 @@
+2025-11-24T10:04:14.866Z [INFO] [Project spring-petclinic-dl]: getting Java version.
+2025-11-24T10:04:14.866Z [INFO] [Project spring-petclinic-dl]: got Java version: 21
+2025-11-24T10:04:14.866Z [INFO] [Project spring-petclinic-dl]: getting project state.
+2025-11-24T10:04:14.866Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T10:04:14.866Z [INFO] [Environment] Running command (Java 21): mvnw --version
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T10:04:14.995Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T10:04:14.995Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T10:04:14.995Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:04:14.995Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T10:04:14.995Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T10:04:14.995Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T10:04:14.995Z [INFO] [Project spring-petclinic-dl]: getting Java version.
+2025-11-24T10:04:14.995Z [INFO] [Project spring-petclinic-dl]: got Java version: 21
+2025-11-24T10:04:14.995Z [INFO] [Project spring-petclinic-dl]: getting dependencies promise.
+2025-11-24T10:04:14.995Z [INFO] [Project spring-petclinic-dl]: reset dependencies promise.
+2025-11-24T10:04:14.995Z [INFO] [Environment] Running command (Java 21): mvnw dependency:tree -B
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for pl.project13.maven:git-commit-id-plugin is missing. @ line 221, column 15
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building petclinic 2.3.0.BUILD-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ spring-petclinic ---
+[INFO] org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[INFO] +- org.springframework.boot:spring-boot-starter-actuator:jar:3.2.12:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:3.2.12:compile
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.4.14:compile
+[INFO] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.4.14:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.21.1:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:2.0.16:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:2.2:compile
+[INFO] |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-actuator:jar:3.2.12:compile
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile
+[INFO] |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile
+[INFO] |  +- io.micrometer:micrometer-observation:jar:1.12.13:compile
+[INFO] |  |  \- io.micrometer:micrometer-commons:jar:1.12.13:compile
+[INFO] |  \- io.micrometer:micrometer-jakarta9:jar:1.12.13:compile
+[INFO] |     \- io.micrometer:micrometer-core:jar:1.12.13:compile
+[INFO] |        +- org.hdrhistogram:HdrHistogram:jar:2.1.12:runtime
+[INFO] |        \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[INFO] +- org.springframework.boot:spring-boot-starter-cache:jar:3.2.12:compile
+[INFO] |  \- org.springframework:spring-context-support:jar:6.1.15:compile
+[INFO] |     +- org.springframework:spring-beans:jar:6.1.15:compile
+[INFO] |     \- org.springframework:spring-context:jar:6.1.15:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.12:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-aop:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework:spring-aop:jar:6.1.15:compile
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.22.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.12:compile
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:5.0.1:compile
+[INFO] |  |  \- org.springframework:spring-jdbc:jar:6.1.15:compile
+[INFO] |  +- org.hibernate.orm:hibernate-core:jar:6.4.10.Final:compile
+[INFO] |  |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] |  |  +- jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile
+[INFO] |  |  +- org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile
+[INFO] |  |  +- org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime
+[INFO] |  |  +- io.smallrye:jandex:jar:3.1.2:runtime
+[INFO] |  |  +- com.fasterxml:classmate:jar:1.6.0:compile
+[INFO] |  |  +- net.bytebuddy:byte-buddy:jar:1.14.19:runtime
+[INFO] |  |  +- jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime
+[INFO] |  |  \- org.antlr:antlr4-runtime:jar:4.13.0:compile
+[INFO] |  +- org.springframework.data:spring-data-jpa:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework.data:spring-data-commons:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework:spring-orm:jar:6.1.15:compile
+[INFO] |  |  \- org.springframework:spring-tx:jar:6.1.15:compile
+[INFO] |  \- org.springframework:spring-aspects:jar:6.1.15:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:3.2.12:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:3.2.12:compile
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile
+[INFO] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.12:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.33:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.33:compile
+[INFO] |  +- org.springframework:spring-web:jar:6.1.15:compile
+[INFO] |  \- org.springframework:spring-webmvc:jar:6.1.15:compile
+[INFO] |     \- org.springframework:spring-expression:jar:6.1.15:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-validation:jar:3.2.12:compile
+[INFO] |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.33:compile
+[INFO] |  \- org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:3.2.12:compile
+[INFO] |  \- org.thymeleaf:thymeleaf-spring6:jar:3.1.2.RELEASE:compile
+[INFO] |     \- org.thymeleaf:thymeleaf:jar:3.1.2.RELEASE:compile
+[INFO] |        +- org.attoparser:attoparser:jar:2.0.7.RELEASE:compile
+[INFO] |        \- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-test:jar:3.2.12:test
+[INFO] |  +- org.springframework.boot:spring-boot-test:jar:3.2.12:test
+[INFO] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.12:test
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.9.0:test
+[INFO] |  +- net.minidev:json-smart:jar:2.5.1:test
+[INFO] |  |  \- net.minidev:accessors-smart:jar:2.5.1:test
+[INFO] |  |     \- org.ow2.asm:asm:jar:9.6:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.24.2:test
+[INFO] |  +- org.awaitility:awaitility:jar:4.2.2:test
+[INFO] |  +- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter:jar:5.10.5:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.5:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.5:test
+[INFO] |  |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.5:test
+[INFO] |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.5:test
+[INFO] |  |     \- org.junit.platform:junit-platform-engine:jar:1.10.5:test
+[INFO] |  +- org.mockito:mockito-core:jar:5.7.0:test
+[INFO] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.14.19:test
+[INFO] |  |  \- org.objenesis:objenesis:jar:3.3:test
+[INFO] |  +- org.mockito:mockito-junit-jupiter:jar:5.7.0:test
+[INFO] |  +- org.skyscreamer:jsonassert:jar:1.5.3:test
+[INFO] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[INFO] |  +- org.springframework:spring-core:jar:6.1.15:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:6.1.15:compile
+[INFO] |  +- org.springframework:spring-test:jar:6.1.15:test
+[INFO] |  \- org.xmlunit:xmlunit-core:jar:2.9.1:test
+[INFO] +- com.h2database:h2:jar:2.2.224:runtime
+[INFO] +- com.mysql:mysql-connector-j:jar:8.3.0:runtime
+[INFO] +- javax.cache:cache-api:jar:1.1.1:compile
+[INFO] +- jakarta.validation:jakarta.validation-api:jar:3.0.2:compile
+[INFO] +- jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.2:compile
+[INFO] |  \- jakarta.activation:jakarta.activation-api:jar:2.1.3:compile
+[INFO] +- org.ehcache:ehcache:jar:jakarta:3.10.8:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] |  \- org.glassfish.jaxb:jaxb-runtime:jar:4.0.5:runtime
+[INFO] |     \- org.glassfish.jaxb:jaxb-core:jar:4.0.5:runtime
+[INFO] |        +- org.eclipse.angus:angus-activation:jar:2.0.2:runtime
+[INFO] |        +- org.glassfish.jaxb:txw2:jar:4.0.5:runtime
+[INFO] |        \- com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime
+[INFO] +- org.webjars:webjars-locator-core:jar:0.55:compile
+[INFO] |  +- io.github.classgraph:classgraph:jar:4.8.149:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile
+[INFO] +- org.webjars:jquery:jar:2.2.4:compile
+[INFO] +- org.webjars:jquery-ui:jar:1.11.4:compile
+[INFO] +- org.webjars:bootstrap:jar:3.3.6:compile
+[INFO] \- org.springframework.boot:spring-boot-devtools:jar:3.2.12:compile
+[INFO]    +- org.springframework.boot:spring-boot:jar:3.2.12:compile
+[INFO]    \- org.springframework.boot:spring-boot-autoconfigure:jar:3.2.12:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.431 s
+[INFO] Finished at: 2025-11-24T12:04:15+02:00
+[INFO] ------------------------------------------------------------------------
+2025-11-24T10:04:15.823Z [INFO] [MavenBuildTool] Successfully got dependency tree of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:04:15.823Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T10:04:15.823Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T10:04:15.823Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T10:04:15.824Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T10:04:15.825Z [INFO] [MavenBuildTool] Getting build errors of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:04:15.825Z [INFO] [Environment] Running command (Java 21): mvnw clean test-compile -q -B -fn
+2025-11-24T10:04:18.494Z [INFO] [MavenBuildTool] parsing compilation errors.
+2025-11-24T10:04:18.494Z [INFO] [BaseBuildTool] Found 1 modules: .
+2025-11-24T10:04:18.524Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2025-11-24T10:04:18.524Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:04:18.524Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T10:04:19.020Z [INFO] [MavenBuildTool] Running test cases of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:04:19.021Z [INFO] [Environment] Running command (Java 21): mvnw clean test -q -B -fn
+12:04:22.137 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [org.springframework.samples.petclinic.vet.VetControllerTests]: VetControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:04:22.203 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.vet.VetControllerTests
+12:04:22.244 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:04:22.402+02:00  INFO 33664 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : Starting VetControllerTests using Java 21.0.8 with PID 33664 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:04:22.404+02:00  INFO 33664 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : No active profile set, falling back to 1 default profile: "default"
+WARNING: A Java agent has been loaded dynamically (/Users/Dzmitry_Luhavy/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.19/byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2025-11-24T12:04:23.683+02:00  INFO 33664 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-24T12:04:23.684+02:00  INFO 33664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-24T12:04:23.684+02:00  INFO 33664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-11-24T12:04:23.695+02:00  INFO 33664 --- [           main] o.s.s.petclinic.vet.VetControllerTests   : Started VetControllerTests in 1.457 seconds (process running for 1.987)
+2025-11-24T12:04:23.910+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:23.934+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:23.935+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:23.936+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:23.937+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.045+02:00  INFO 33664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.OwnerControllerTests]: OwnerControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:04:24.053+02:00  INFO 33664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.OwnerControllerTests
+2025-11-24T12:04:24.055+02:00  INFO 33664 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:04:24.064+02:00  INFO 33664 --- [           main] o.s.s.p.owner.OwnerControllerTests       : Starting OwnerControllerTests using Java 21.0.8 with PID 33664 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:04:24.064+02:00  INFO 33664 --- [           main] o.s.s.p.owner.OwnerControllerTests       : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:04:24.295+02:00  INFO 33664 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-24T12:04:24.296+02:00  INFO 33664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-24T12:04:24.296+02:00  INFO 33664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-11-24T12:04:24.299+02:00  INFO 33664 --- [           main] o.s.s.p.owner.OwnerControllerTests       : Started OwnerControllerTests in 0.245 seconds (process running for 2.59)
+2025-11-24T12:04:24.352+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.354+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.355+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.356+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.356+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.381+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.382+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.382+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.383+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.384+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.392+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.393+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.393+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.394+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.394+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.412+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.412+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.412+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.413+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.413+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.419+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.419+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.420+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.420+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.421+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.429+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.429+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.430+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.430+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.431+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.437+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.437+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.438+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.438+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.438+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.446+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.446+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.446+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.447+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.447+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.452+02:00  INFO 33664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.PetControllerTests]: PetControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:04:24.454+02:00  INFO 33664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.PetControllerTests
+2025-11-24T12:04:24.455+02:00  INFO 33664 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:04:24.461+02:00  INFO 33664 --- [           main] o.s.s.p.owner.PetControllerTests         : Starting PetControllerTests using Java 21.0.8 with PID 33664 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:04:24.461+02:00  INFO 33664 --- [           main] o.s.s.p.owner.PetControllerTests         : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:04:24.623+02:00  INFO 33664 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-24T12:04:24.623+02:00  INFO 33664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-24T12:04:24.624+02:00  INFO 33664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-11-24T12:04:24.626+02:00  INFO 33664 --- [           main] o.s.s.p.owner.PetControllerTests         : Started PetControllerTests in 0.171 seconds (process running for 2.918)
+2025-11-24T12:04:24.644+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.645+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.645+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.646+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.646+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.655+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.655+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.655+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.656+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.656+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.661+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.661+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.661+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.662+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.662+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.670+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.671+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.671+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.671+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.672+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.675+02:00  INFO 33664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.owner.VisitControllerTests]: VisitControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:04:24.677+02:00  INFO 33664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.owner.VisitControllerTests
+2025-11-24T12:04:24.678+02:00  INFO 33664 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:04:24.684+02:00  INFO 33664 --- [           main] o.s.s.p.owner.VisitControllerTests       : Starting VisitControllerTests using Java 21.0.8 with PID 33664 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:04:24.684+02:00  INFO 33664 --- [           main] o.s.s.p.owner.VisitControllerTests       : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:04:24.789+02:00  INFO 33664 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-11-24T12:04:24.790+02:00  INFO 33664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-11-24T12:04:24.790+02:00  INFO 33664 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2025-11-24T12:04:24.792+02:00  INFO 33664 --- [           main] o.s.s.p.owner.VisitControllerTests       : Started VisitControllerTests in 0.114 seconds (process running for 3.084)
+2025-11-24T12:04:24.804+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.805+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.806+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.806+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.806+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.814+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/','home','home page','home','Home')" found in template fragments/layout, line 56, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/','home','home page','home','Home')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.814+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/owners/find','owners','find owners','search','Find owners')" found in template fragments/layout, line 61, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/owners/find','owners','find owners','search','Find owners')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.814+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')" found in template fragments/layout, line 66, col 15. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/vets.html','vets','veterinarians','th-list','Veterinarians')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.815+02:00  WARN 33664 --- [           main] actStandardFragmentInsertionTagProcessor : [THYMELEAF][main][fragments/layout] Deprecated unwrapped fragment expression "::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')" found in template fragments/layout, line 72, col 13. Please use the complete syntax of fragment expressions instead ("~{::menuItem ('/oups','error','trigger a RuntimeException to see how it is handled','warning-sign','Error')}"). The old, unwrapped syntax for fragment expressions will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.815+02:00  WARN 33664 --- [           main] o.t.s.p.StandardIncludeTagProcessor      : [THYMELEAF][main][fragments/layout] Deprecated attribute {th:include,data-th-include} found in template fragments/layout, line 84, col 17. Please use {th:insert,data-th-insert} instead, this deprecated attribute will be removed in future versions of Thymeleaf.
+2025-11-24T12:04:24.838+02:00  INFO 33664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.service.ClinicServiceTests]: ClinicServiceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:04:24.843+02:00  INFO 33664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.service.ClinicServiceTests
+2025-11-24T12:04:24.844+02:00  INFO 33664 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:04:24.850+02:00  INFO 33664 --- [           main] o.s.s.p.service.ClinicServiceTests       : Starting ClinicServiceTests using Java 21.0.8 with PID 33664 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:04:24.850+02:00  INFO 33664 --- [           main] o.s.s.p.service.ClinicServiceTests       : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:04:24.909+02:00  INFO 33664 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-24T12:04:24.928+02:00  INFO 33664 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 4 JPA repository interfaces.
+2025-11-24T12:04:24.944+02:00  INFO 33664 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2025-11-24T12:04:24.963+02:00  INFO 33664 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:fdfc3317-c08d-4f52-8f44-57eb2fc0817a;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2025-11-24T12:04:25.186+02:00  INFO 33664 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-24T12:04:25.214+02:00  INFO 33664 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.10.Final
+2025-11-24T12:04:25.228+02:00  INFO 33664 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-24T12:04:25.276+02:00  INFO 33664 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-24T12:04:25.690+02:00  INFO 33664 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-24T12:04:25.691+02:00  INFO 33664 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-24T12:04:25.798+02:00  INFO 33664 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-24T12:04:26.068+02:00  INFO 33664 --- [           main] o.s.s.p.service.ClinicServiceTests       : Started ClinicServiceTests in 1.224 seconds (process running for 4.359)
+Hibernate: select v1_0.id,v1_0.first_name,v1_0.last_name from vets v1_0
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select s1_0.vet_id,s1_1.id,s1_1.name from vet_specialties s1_0 join specialties s1_1 on s1_1.id=s1_0.specialty_id where s1_0.vet_id=?
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: select p1_0.id,p1_0.birth_date,p1_0.name,o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone,t1_0.id,t1_0.name from pets p1_0 left join owners o1_0 on o1_0.id=p1_0.owner_id left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.id=?
+Hibernate: insert into visits (visit_date,description,pet_id,id) values (?,?,?,default)
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: update owners set address=?,city=?,first_name=?,last_name=?,telephone=? where id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select v1_0.id,v1_0.visit_date,v1_0.description,v1_0.pet_id from visits v1_0 where v1_0.pet_id=?
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 order by pt1_0.name
+Hibernate: insert into pets (birth_date,name,owner_id,type_id,id) values (?,?,?,?,default)
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: insert into owners (address,city,first_name,last_name,telephone,id) values (?,?,?,?,?,default)
+Hibernate: select distinct o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.last_name like ? escape ''
+Hibernate: select o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,p1_0.owner_id,p1_0.id,p1_0.birth_date,p1_0.name,p1_0.type_id,o1_0.telephone from owners o1_0 left join pets p1_0 on o1_0.id=p1_0.owner_id where o1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 where pt1_0.id=?
+Hibernate: select p1_0.id,p1_0.birth_date,p1_0.name,o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone,t1_0.id,t1_0.name from pets p1_0 left join owners o1_0 on o1_0.id=p1_0.owner_id left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.id=?
+Hibernate: select pt1_0.id,pt1_0.name from types pt1_0 order by pt1_0.name
+Hibernate: select p1_0.id,p1_0.birth_date,p1_0.name,o1_0.id,o1_0.address,o1_0.city,o1_0.first_name,o1_0.last_name,o1_0.telephone,t1_0.id,t1_0.name from pets p1_0 left join owners o1_0 on o1_0.id=p1_0.owner_id left join types t1_0 on t1_0.id=p1_0.type_id where p1_0.id=?
+2025-11-24T12:04:26.228+02:00  INFO 33664 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [org.springframework.samples.petclinic.PetclinicIntegrationTests]: PetclinicIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-11-24T12:04:26.230+02:00  INFO 33664 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration org.springframework.samples.petclinic.PetClinicApplication for test class org.springframework.samples.petclinic.PetclinicIntegrationTests
+2025-11-24T12:04:26.232+02:00  INFO 33664 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+
+              |\      _,,,--,,_
+             /,`.-'`'   ._  \-;;,_
+  _______ __|,4-  ) )_   .;.(__`'-'__     ___ __    _ ___ _______
+ |       | '---''(_/._)-'(_\_)   |   |   |   |  |  | |   |       |
+ |    _  |    ___|_     _|       |   |   |   |   |_| |   |       | __ _ _
+ |   |_| |   |___  |   | |       |   |   |   |       |   |       | \ \ \ \
+ |    ___|    ___| |   | |      _|   |___|   |  _    |   |      _|  \ \ \ \
+ |   |   |   |___  |   | |     |_|       |   | | |   |   |     |_    ) ) ) )
+ |___|   |_______| |___| |_______|_______|___|_|  |__|___|_______|  / / / /
+ ==================================================================/_/_/_/
+
+:: Built with Spring Boot :: 3.2.12
+
+
+2025-11-24T12:04:26.237+02:00  INFO 33664 --- [           main] o.s.s.p.PetclinicIntegrationTests        : Starting PetclinicIntegrationTests using Java 21.0.8 with PID 33664 (started by Dzmitry_Luhavy in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl)
+2025-11-24T12:04:26.237+02:00  INFO 33664 --- [           main] o.s.s.p.PetclinicIntegrationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-11-24T12:04:26.378+02:00  INFO 33664 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-24T12:04:26.382+02:00  INFO 33664 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 4 JPA repository interfaces.
+2025-11-24T12:04:26.621+02:00  INFO 33664 --- [           main] org.ehcache.core.EhcacheManager          : Cache 'vets' created in EhcacheManager.
+2025-11-24T12:04:26.624+02:00  INFO 33664 --- [           main] org.ehcache.jsr107.Eh107CacheManager     : Registering Ehcache MBean javax.cache:type=CacheStatistics,CacheManager=urn.X-ehcache.jsr107-default-config,Cache=vets
+2025-11-24T12:04:26.644+02:00  INFO 33664 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-24T12:04:26.651+02:00  INFO 33664 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn17: url=jdbc:h2:mem:d3db2aad-4910-4d02-89a5-9bef393f14c7 user=SA
+2025-11-24T12:04:26.651+02:00  INFO 33664 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-24T12:04:26.680+02:00  INFO 33664 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-24T12:04:26.681+02:00  INFO 33664 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-24T12:04:26.682+02:00  INFO 33664 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-24T12:04:26.726+02:00  INFO 33664 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-24T12:04:26.726+02:00  INFO 33664 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-24T12:04:27.140+02:00  INFO 33664 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoint(s) beneath base path '/actuator'
+2025-11-24T12:04:27.168+02:00  INFO 33664 --- [           main] o.s.s.p.PetclinicIntegrationTests        : Started PetclinicIntegrationTests in 0.936 seconds (process running for 5.46)
+2025-11-24T10:04:27.329Z [INFO] [MavenBuildTool] loading surefire reports.
+2025-11-24T10:04:27.341Z [INFO] [MavenBuildTool] summarizing surefire reports.
+2025-11-24T10:04:27.342Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:04:27.342Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T10:04:27.834Z [INFO] Add test changes to summary...
+2025-11-24T10:04:27.852Z [WARN] No code changes detected.
+2025-11-24T10:04:27.852Z [INFO] Add test errors to summary...
+2025-11-24T10:04:27.852Z [INFO] getting CVEs for dependencies:
+ - org.springframework.boot:spring-boot-starter-actuator:3.2.12
+  - org.springframework.boot:spring-boot-starter-cache:3.2.12
+  - org.springframework.boot:spring-boot-starter-data-jpa:3.2.12
+  - org.springframework.boot:spring-boot-starter-web:3.2.12
+  - org.springframework.boot:spring-boot-starter-validation:3.2.12
+  - org.springframework.boot:spring-boot-starter-thymeleaf:3.2.12
+  - org.springframework.boot:spring-boot-starter-test:3.2.12
+  - com.h2database:h2:2.2.224
+  - com.mysql:mysql-connector-j:8.3.0
+  - javax.cache:cache-api:1.1.1
+  - jakarta.validation:jakarta.validation-api:3.0.2
+  - jakarta.xml.bind:jakarta.xml.bind-api:4.0.2
+  - org.ehcache:ehcache:3.10.8
+  - org.webjars:webjars-locator-core:0.55
+  - org.webjars:jquery:2.2.4
+  - org.webjars:jquery-ui:1.11.4
+  - org.webjars:bootstrap:3.3.6
+  - org.springframework.boot:spring-boot-devtools:3.2.12
+  - java:*:21...
+2025-11-24T10:04:27.852Z [INFO] getting gitHub access token...
+2025-11-24T10:04:27.853Z [INFO] Processing batch 1/1, size: 19
+2025-11-24T10:04:27.853Z [INFO] listing CVEs from GithHub for dependencies [
+  {
+    "name": "org.springframework.boot:spring-boot-starter-actuator",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-cache",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-data-jpa",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-web",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-validation",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-thymeleaf",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-test",
+    "version": "3.2.12"
+  },
+  {
+    "name": "com.h2database:h2",
+    "version": "2.2.224"
+  },
+  {
+    "name": "com.mysql:mysql-connector-j",
+    "version": "8.3.0"
+  },
+  {
+    "name": "javax.cache:cache-api",
+    "version": "1.1.1"
+  },
+  {
+    "name": "jakarta.validation:jakarta.validation-api",
+    "version": "3.0.2"
+  },
+  {
+    "name": "jakarta.xml.bind:jakarta.xml.bind-api",
+    "version": "4.0.2"
+  },
+  {
+    "name": "org.ehcache:ehcache",
+    "version": "3.10.8"
+  },
+  {
+    "name": "org.webjars:webjars-locator-core",
+    "version": "0.55"
+  },
+  {
+    "name": "org.webjars:jquery",
+    "version": "2.2.4"
+  },
+  {
+    "name": "org.webjars:jquery-ui",
+    "version": "1.11.4"
+  },
+  {
+    "name": "org.webjars:bootstrap",
+    "version": "3.3.6"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-devtools",
+    "version": "3.2.12"
+  },
+  {
+    "name": "java:*",
+    "version": "21"
+  }
+]
+2025-11-24T10:04:28.315Z [INFO] found 6 CVEs for dependencies
+2025-11-24T10:04:28.315Z [INFO] grouping CVEs and finding min patched version by dep...
+2025-11-24T10:04:28.316Z [INFO] new patchedVersion 4.1.2, maxPatchedVersion undefined.
+2025-11-24T10:04:28.317Z [INFO] new patchedVersion 3.4.0, maxPatchedVersion 4.1.2.
+2025-11-24T10:04:28.317Z [INFO] new patchedVersion 3.4.0, maxPatchedVersion 4.1.2.
+2025-11-24T10:04:28.317Z [INFO] new patchedVersion 3.4.0, maxPatchedVersion 4.1.2.
+2025-11-24T10:04:28.317Z [INFO] new patchedVersion 3.4.1, maxPatchedVersion 4.1.2.
+2025-11-24T10:04:28.317Z [INFO] new patchedVersion 4.1.2, maxPatchedVersion 4.1.2.
+2025-11-24T10:04:28.317Z [INFO] done getting 1 CVEs for 19 dependencies
+2025-11-24T10:04:28.350Z [INFO] diff --git a/.mvn/wrapper/MavenWrapperDownloader.java b/.mvn/wrapper/MavenWrapperDownloader.java
+index 89964d1..f955aa2 100644
+--- a/.mvn/wrapper/MavenWrapperDownloader.java
++++ b/.mvn/wrapper/MavenWrapperDownloader.java
+@@ -105,7 +105,7 @@ public class MavenWrapperDownloader {
+                 }
+             });
+         }
+-        URL website = new URL(urlString);
++        URL website = URI.create(urlString).toURL();
+         ReadableByteChannel rbc;
+         rbc = Channels.newChannel(website.openStream());
+         FileOutputStream fos = new FileOutputStream(destination);
+diff --git a/pom.xml b/pom.xml
+index 16c314d..a609d70 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -10,14 +10,16 @@
+   <parent>
+     <groupId>org.springframework.boot</groupId>
+     <artifactId>spring-boot-starter-parent</artifactId>
+-    <version>2.3.5.RELEASE</version>
++    <version>3.2.12</version>
+   </parent>
+   <name>petclinic</name>
+ 
+   <properties>
++    <maven.compiler.source>${java.version}</maven.compiler.source>
++    <maven.compiler.target>${java.version}</maven.compiler.target>
+ 
+     <!-- Generic properties -->
+-    <java.version>1.8</java.version>
++    <java.version>21</java.version>
+     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+ 
+@@ -27,7 +29,7 @@
+     <webjars-jquery.version>2.2.4</webjars-jquery.version>
+     <wro4j.version>1.9.0</wro4j.version>
+ 
+-    <jacoco.version>0.8.5</jacoco.version>
++    <jacoco.version>0.8.14</jacoco.version>
+     <nohttp-checkstyle.version>0.0.4.RELEASE</nohttp-checkstyle.version>
+     <spring-format.version>0.0.25</spring-format.version>
+   </properties>
+@@ -62,12 +64,6 @@
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter-test</artifactId>
+       <scope>test</scope>
+-        <exclusions>
+-            <exclusion>
+-                <groupId>org.junit.vintage</groupId>
+-                <artifactId>junit-vintage-engine</artifactId>
+-            </exclusion>
+-        </exclusions>
+     </dependency>
+ 
+     <!-- Databases - Uses H2 by default -->
+@@ -77,8 +73,8 @@
+       <scope>runtime</scope>
+     </dependency>
+     <dependency>
+-      <groupId>mysql</groupId>
+-      <artifactId>mysql-connector-java</artifactId>
++      <groupId>com.mysql</groupId>
++      <artifactId>mysql-connector-j</artifactId>
+       <scope>runtime</scope>
+     </dependency>
+ 
+@@ -87,9 +83,18 @@
+       <groupId>javax.cache</groupId>
+       <artifactId>cache-api</artifactId>
+     </dependency>
++    <dependency>
++      <groupId>jakarta.validation</groupId>
++      <artifactId>jakarta.validation-api</artifactId>
++    </dependency>
++    <dependency>
++      <groupId>jakarta.xml.bind</groupId>
++      <artifactId>jakarta.xml.bind-api</artifactId>
++    </dependency>
+     <dependency>
+       <groupId>org.ehcache</groupId>
+       <artifactId>ehcache</artifactId>
++      <classifier>jakarta</classifier>
+     </dependency>
+ 
+     <!-- webjars -->
+@@ -139,7 +144,7 @@
+       <plugin>
+         <groupId>org.apache.maven.plugins</groupId>
+         <artifactId>maven-checkstyle-plugin</artifactId>
+-        <version>3.1.1</version>
++        <version>3.6.0</version>
+         <dependencies>
+           <dependency>
+             <groupId>com.puppycrawl.tools</groupId>
+@@ -233,6 +238,8 @@
+         </configuration>
+       </plugin>
+ 
++      <!-- wro4j plugin temporarily removed for Java 8 -> Java 21 upgrade -->
++      <!--
+       <plugin>
+         <groupId>ro.isdc.wro4j</groupId>
+         <artifactId>wro4j-maven-plugin</artifactId>
+@@ -246,6 +253,7 @@
+           </execution>
+         </executions>
+         <configuration>
++          <skip>true</skip>
+           <wroManagerFactory>ro.isdc.wro.maven.plugin.manager.factory.ConfigurableWroManagerFactory</wroManagerFactory>
+           <cssDestinationFolder>${project.build.directory}/classes/static/resources/css</cssDestinationFolder>
+           <wroFile>${basedir}/src/main/wro/wro.xml</wroFile>
+@@ -265,6 +273,7 @@
+           </dependency>
+         </dependencies>
+       </plugin>
++      -->
+     </plugins>
+   </build>
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+index 4cb9ffc..3038bce 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+@@ -17,10 +17,10 @@ package org.springframework.samples.petclinic.model;
+ 
+ import java.io.Serializable;
+ 
+-import javax.persistence.GeneratedValue;
+-import javax.persistence.GenerationType;
+-import javax.persistence.Id;
+-import javax.persistence.MappedSuperclass;
++import jakarta.persistence.GeneratedValue;
++import jakarta.persistence.GenerationType;
++import jakarta.persistence.Id;
++import jakarta.persistence.MappedSuperclass;
+ 
+ /**
+  * Simple JavaBean domain object with an id property. Used as a base class for objects
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java b/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+index 088e52e..7c2ccb2 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+@@ -15,8 +15,8 @@
+  */
+ package org.springframework.samples.petclinic.model;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.MappedSuperclass;
++import jakarta.persistence.Column;
++import jakarta.persistence.MappedSuperclass;
+ 
+ /**
+  * Simple JavaBean domain object adds a name property to <code>BaseEntity</code>. Used as
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/Person.java b/src/main/java/org/springframework/samples/petclinic/model/Person.java
+index 15fabac..e41b6ba 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/Person.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/Person.java
+@@ -15,9 +15,9 @@
+  */
+ package org.springframework.samples.petclinic.model;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.MappedSuperclass;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.Column;
++import jakarta.persistence.MappedSuperclass;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ /**
+  * Simple JavaBean domain object representing an person.
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/Owner.java b/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+index 61083bc..e5d4bfa 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+@@ -21,13 +21,13 @@ import java.util.HashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.CascadeType;
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.OneToMany;
+-import javax.persistence.Table;
+-import javax.validation.constraints.Digits;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.CascadeType;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.OneToMany;
++import jakarta.persistence.Table;
++import jakarta.validation.constraints.Digits;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java b/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+index 79aa4cd..a36387d 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+@@ -26,7 +26,7 @@ import org.springframework.web.bind.annotation.PathVariable;
+ import org.springframework.web.bind.annotation.PostMapping;
+ import org.springframework.web.servlet.ModelAndView;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ import java.util.Collection;
+ import java.util.Map;
+ 
+@@ -107,15 +107,14 @@ class OwnerController {
+ 	}
+ 
+ 	@GetMapping("/owners/{ownerId}/edit")
+-	public String initUpdateOwnerForm(@PathVariable("ownerId") int ownerId, Model model) {
++	public String initUpdateOwnerForm(@PathVariable int ownerId, Model model) {
+ 		Owner owner = this.owners.findById(ownerId);
+ 		model.addAttribute(owner);
+ 		return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;
+ 	}
+ 
+ 	@PostMapping("/owners/{ownerId}/edit")
+-	public String processUpdateOwnerForm(@Valid Owner owner, BindingResult result,
+-			@PathVariable("ownerId") int ownerId) {
++	public String processUpdateOwnerForm(@Valid Owner owner, BindingResult result, @PathVariable int ownerId) {
+ 		if (result.hasErrors()) {
+ 			return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;
+ 		}
+@@ -132,7 +131,7 @@ class OwnerController {
+ 	 * @return a ModelMap with the model attributes for the view
+ 	 */
+ 	@GetMapping("/owners/{ownerId}")
+-	public ModelAndView showOwner(@PathVariable("ownerId") int ownerId) {
++	public ModelAndView showOwner(@PathVariable int ownerId) {
+ 		ModelAndView mav = new ModelAndView("owners/ownerDetails");
+ 		Owner owner = this.owners.findById(ownerId);
+ 		for (Pet pet : owner.getPets()) {
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/Pet.java b/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+index 2b68005..4042030 100755
+--- a/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+@@ -24,12 +24,12 @@ import java.util.LinkedHashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.JoinColumn;
+-import javax.persistence.ManyToOne;
+-import javax.persistence.Table;
+-import javax.persistence.Transient;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.JoinColumn;
++import jakarta.persistence.ManyToOne;
++import jakarta.persistence.Table;
++import jakarta.persistence.Transient;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetController.java b/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+index a55e599..2eebf02 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+@@ -22,7 +22,7 @@ import org.springframework.validation.BindingResult;
+ import org.springframework.web.bind.WebDataBinder;
+ import org.springframework.web.bind.annotation.*;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ import java.util.Collection;
+ 
+ /**
+@@ -51,7 +51,7 @@ class PetController {
+ 	}
+ 
+ 	@ModelAttribute("owner")
+-	public Owner findOwner(@PathVariable("ownerId") int ownerId) {
++	public Owner findOwner(@PathVariable int ownerId) {
+ 		return this.owners.findById(ownerId);
+ 	}
+ 
+@@ -90,7 +90,7 @@ class PetController {
+ 	}
+ 
+ 	@GetMapping("/pets/{petId}/edit")
+-	public String initUpdateForm(@PathVariable("petId") int petId, ModelMap model) {
++	public String initUpdateForm(@PathVariable int petId, ModelMap model) {
+ 		Pet pet = this.pets.findById(petId);
+ 		model.put("pet", pet);
+ 		return VIEWS_PETS_CREATE_OR_UPDATE_FORM;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetType.java b/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+index 6f0aa58..6a58a99 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+@@ -15,8 +15,8 @@
+  */
+ package org.springframework.samples.petclinic.owner;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
+ 
+ import org.springframework.samples.petclinic.model.NamedEntity;
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java b/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+index 4940bcb..65a1b16 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+@@ -19,7 +19,6 @@ import java.text.ParseException;
+ import java.util.Collection;
+ import java.util.Locale;
+ 
+-import org.springframework.beans.factory.annotation.Autowired;
+ import org.springframework.format.Formatter;
+ import org.springframework.stereotype.Component;
+ 
+@@ -38,7 +37,6 @@ public class PetTypeFormatter implements Formatter<PetType> {
+ 
+ 	private final PetRepository pets;
+ 
+-	@Autowired
+ 	public PetTypeFormatter(PetRepository pets) {
+ 		this.pets = pets;
+ 	}
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java b/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+index 3759803..7db9b8d 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+@@ -17,7 +17,7 @@ package org.springframework.samples.petclinic.owner;
+ 
+ import java.util.Map;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ 
+ import org.springframework.samples.petclinic.visit.Visit;
+ import org.springframework.samples.petclinic.visit.VisitRepository;
+@@ -62,7 +62,7 @@ class VisitController {
+ 	 * @return Pet
+ 	 */
+ 	@ModelAttribute("visit")
+-	public Visit loadPetWithVisit(@PathVariable("petId") int petId, Map<String, Object> model) {
++	public Visit loadPetWithVisit(@PathVariable int petId, Map<String, Object> model) {
+ 		Pet pet = this.pets.findById(petId);
+ 		pet.setVisitsInternal(this.visits.findByPetId(petId));
+ 		model.put("pet", pet);
+@@ -73,7 +73,7 @@ class VisitController {
+ 
+ 	// Spring MVC calls method loadPetWithVisit(...) before initNewVisitForm is called
+ 	@GetMapping("/owners/*/pets/{petId}/visits/new")
+-	public String initNewVisitForm(@PathVariable("petId") int petId, Map<String, Object> model) {
++	public String initNewVisitForm(@PathVariable int petId, Map<String, Object> model) {
+ 		return "pets/createOrUpdateVisitForm";
+ 	}
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java b/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+index 0a96582..43c6ab5 100755
+--- a/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
++++ b/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+@@ -33,7 +33,7 @@ import org.springframework.context.annotation.Configuration;
+ class CacheConfiguration {
+ 
+ 	@Bean
+-	public JCacheManagerCustomizer petclinicCacheConfigurationCustomizer() {
++	JCacheManagerCustomizer petclinicCacheConfigurationCustomizer() {
+ 		return cm -> {
+ 			cm.createCache("vets", cacheConfiguration());
+ 		};
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java b/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+index ea8ec6d..713cf87 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+@@ -17,8 +17,8 @@ package org.springframework.samples.petclinic.vet;
+ 
+ import java.io.Serializable;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
+ 
+ import org.springframework.samples.petclinic.model.NamedEntity;
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+index 014becf..b07ff87 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+@@ -21,13 +21,13 @@ import java.util.HashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.FetchType;
+-import javax.persistence.JoinColumn;
+-import javax.persistence.JoinTable;
+-import javax.persistence.ManyToMany;
+-import javax.persistence.Table;
+-import javax.xml.bind.annotation.XmlElement;
++import jakarta.persistence.Entity;
++import jakarta.persistence.FetchType;
++import jakarta.persistence.JoinColumn;
++import jakarta.persistence.JoinTable;
++import jakarta.persistence.ManyToMany;
++import jakarta.persistence.Table;
++import jakarta.xml.bind.annotation.XmlElement;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vets.java b/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+index cea6656..9b672d2 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+@@ -18,8 +18,8 @@ package org.springframework.samples.petclinic.vet;
+ import java.util.ArrayList;
+ import java.util.List;
+ 
+-import javax.xml.bind.annotation.XmlElement;
+-import javax.xml.bind.annotation.XmlRootElement;
++import jakarta.xml.bind.annotation.XmlElement;
++import jakarta.xml.bind.annotation.XmlRootElement;
+ 
+ /**
+  * Simple domain object representing a list of veterinarians. Mostly here to be used for
+diff --git a/src/main/java/org/springframework/samples/petclinic/visit/Visit.java b/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+index df9f25f..f19ea8d 100755
+--- a/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
++++ b/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+@@ -17,10 +17,10 @@ package org.springframework.samples.petclinic.visit;
+ 
+ import java.time.LocalDate;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ import org.springframework.format.annotation.DateTimeFormat;
+ import org.springframework.samples.petclinic.model.BaseEntity;
+diff --git a/src/main/resources/application-mysql.properties b/src/main/resources/application-mysql.properties
+index d388c9e..e23dfa6 100644
+--- a/src/main/resources/application-mysql.properties
++++ b/src/main/resources/application-mysql.properties
+@@ -4,4 +4,4 @@ spring.datasource.url=${MYSQL_URL:jdbc:mysql://localhost/petclinic}
+ spring.datasource.username=${MYSQL_USER:petclinic}
+ spring.datasource.password=${MYSQL_PASS:petclinic}
+ # SQL is written to be idempotent so this is safe
+-spring.datasource.initialization-mode=always
++spring.sql.init.mode=always
+diff --git a/src/main/resources/application.properties b/src/main/resources/application.properties
+index 4d4784e..6ed9856 100644
+--- a/src/main/resources/application.properties
++++ b/src/main/resources/application.properties
+@@ -1,7 +1,7 @@
+ # database init, supports mysql too
+ database=h2
+-spring.datasource.schema=classpath*:db/${database}/schema.sql
+-spring.datasource.data=classpath*:db/${database}/data.sql
++spring.sql.init.schema-locations=classpath*:db/${database}/schema.sql
++spring.sql.init.data-locations=classpath*:db/${database}/data.sql
+ 
+ # Web
+ spring.thymeleaf.mode=HTML
+@@ -22,4 +22,4 @@ logging.level.org.springframework=INFO
+ # logging.level.org.springframework.context.annotation=TRACE
+ 
+ # Maximum time static resources should be cached
+-spring.resources.cache.cachecontrol.max-age=12h
++spring.web.resources.cache.cachecontrol.max-age=12h
+diff --git a/src/main/resources/db/h2/data.sql b/src/main/resources/db/h2/data.sql
+index 16dda3e..d4cd49e 100644
+--- a/src/main/resources/db/h2/data.sql
++++ b/src/main/resources/db/h2/data.sql
+@@ -51,3 +51,11 @@ INSERT INTO visits VALUES (1, 7, '2013-01-01', 'rabies shot');
+ INSERT INTO visits VALUES (2, 8, '2013-01-02', 'rabies shot');
+ INSERT INTO visits VALUES (3, 8, '2013-01-03', 'neutered');
+ INSERT INTO visits VALUES (4, 7, '2013-01-04', 'spayed');
++
++-- Restart identity sequences to continue from the last inserted ID
++ALTER TABLE vets ALTER COLUMN id RESTART WITH 7;
++ALTER TABLE specialties ALTER COLUMN id RESTART WITH 4;
++ALTER TABLE types ALTER COLUMN id RESTART WITH 7;
++ALTER TABLE owners ALTER COLUMN id RESTART WITH 11;
++ALTER TABLE pets ALTER COLUMN id RESTART WITH 14;
++ALTER TABLE visits ALTER COLUMN id RESTART WITH 5;
+diff --git a/src/main/resources/db/h2/schema.sql b/src/main/resources/db/h2/schema.sql
+index f3c6947..cd7a30a 100644
+--- a/src/main/resources/db/h2/schema.sql
++++ b/src/main/resources/db/h2/schema.sql
+@@ -8,14 +8,14 @@ DROP TABLE owners IF EXISTS;
+ 
+ 
+ CREATE TABLE vets (
+-  id         INTEGER IDENTITY PRIMARY KEY,
++  id         INTEGER GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+   first_name VARCHAR(30),
+   last_name  VARCHAR(30)
+ );
+ CREATE INDEX vets_last_name ON vets (last_name);
+ 
+ CREATE TABLE specialties (
+-  id   INTEGER IDENTITY PRIMARY KEY,
++  id   INTEGER GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+   name VARCHAR(80)
+ );
+ CREATE INDEX specialties_name ON specialties (name);
+@@ -28,13 +28,13 @@ ALTER TABLE vet_specialties ADD CONSTRAINT fk_vet_specialties_vets FOREIGN KEY (
+ ALTER TABLE vet_specialties ADD CONSTRAINT fk_vet_specialties_specialties FOREIGN KEY (specialty_id) REFERENCES specialties (id);
+ 
+ CREATE TABLE types (
+-  id   INTEGER IDENTITY PRIMARY KEY,
++  id   INTEGER GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+   name VARCHAR(80)
+ );
+ CREATE INDEX types_name ON types (name);
+ 
+ CREATE TABLE owners (
+-  id         INTEGER IDENTITY PRIMARY KEY,
++  id         INTEGER GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+   first_name VARCHAR(30),
+   last_name  VARCHAR_IGNORECASE(30),
+   address    VARCHAR(255),
+@@ -44,7 +44,7 @@ CREATE TABLE owners (
+ CREATE INDEX owners_last_name ON owners (last_name);
+ 
+ CREATE TABLE pets (
+-  id         INTEGER IDENTITY PRIMARY KEY,
++  id         INTEGER GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+   name       VARCHAR(30),
+   birth_date DATE,
+   type_id    INTEGER NOT NULL,
+@@ -55,7 +55,7 @@ ALTER TABLE pets ADD CONSTRAINT fk_pets_types FOREIGN KEY (type_id) REFERENCES t
+ CREATE INDEX pets_name ON pets (name);
+ 
+ CREATE TABLE visits (
+-  id          INTEGER IDENTITY PRIMARY KEY,
++  id          INTEGER GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
+   pet_id      INTEGER NOT NULL,
+   visit_date  DATE,
+   description VARCHAR(255)
+diff --git a/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java b/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+index 8d75490..3d25eaa 100644
+--- a/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+@@ -19,8 +19,8 @@ package org.springframework.samples.petclinic.model;
+ import java.util.Locale;
+ import java.util.Set;
+ 
+-import javax.validation.ConstraintViolation;
+-import javax.validation.Validator;
++import jakarta.validation.ConstraintViolation;
++import jakarta.validation.Validator;
+ 
+ import org.junit.jupiter.api.Test;
+ import org.springframework.context.i18n.LocaleContextHolder;
+diff --git a/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java b/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+index 1d6249c..0a4a9f3 100644
+--- a/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+@@ -182,7 +182,7 @@ class OwnerControllerTests {
+ 					public boolean matches(Object item) {
+ 						@SuppressWarnings("unchecked")
+ 						List<Pet> pets = (List<Pet>) item;
+-						Pet pet = pets.get(0);
++						Pet pet = pets.getFirst();
+ 						if (pet.getVisits().isEmpty()) {
+ 							return false;
+ 						}
+diff --git a/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java b/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+index a7f3d9d..6294834 100644
+--- a/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+@@ -95,8 +95,8 @@ class ClinicServiceTests {
+ 		Owner owner = this.owners.findById(1);
+ 		assertThat(owner.getLastName()).startsWith("Franklin");
+ 		assertThat(owner.getPets()).hasSize(1);
+-		assertThat(owner.getPets().get(0).getType()).isNotNull();
+-		assertThat(owner.getPets().get(0).getType().getName()).isEqualTo("cat");
++		assertThat(owner.getPets().getFirst().getType()).isNotNull();
++		assertThat(owner.getPets().getFirst().getType().getName()).isEqualTo("cat");
+ 	}
+ 
+ 	@Test
+@@ -195,7 +195,7 @@ class ClinicServiceTests {
+ 		Vet vet = EntityUtils.getById(vets, Vet.class, 3);
+ 		assertThat(vet.getLastName()).isEqualTo("Douglas");
+ 		assertThat(vet.getNrOfSpecialties()).isEqualTo(2);
+-		assertThat(vet.getSpecialties().get(0).getName()).isEqualTo("dentistry");
++		assertThat(vet.getSpecialties().getFirst().getName()).isEqualTo("dentistry");
+ 		assertThat(vet.getSpecialties().get(1).getName()).isEqualTo("surgery");
+ 	}
+ 
+
+2025-11-24T10:04:28.351Z [INFO] [unknown]: getting broken files...
+2025-11-24T10:04:28.351Z [INFO] [unknown]: found 0 broken files.
+2025-11-24T10:04:28.351Z [INFO] [unknown]: there are 597 lines.
+2025-11-24T10:04:28.507Z [INFO] [unknown]: there are 6440 tokens.
+2025-11-24T10:04:28.507Z [INFO] [unknown]: no need to split the diff file.
+2025-11-24T10:04:28.507Z [INFO] summarizing behavior changes...
+2025-11-24T10:04:28.507Z [INFO] summarizing behavior changes of part 1...
+2025-11-24T10:04:49.625Z [INFO] summarized behavior changes of part 1.
+2025-11-24T10:04:49.625Z [INFO] summarized behavior changes of all parts.
+2025-11-24T10:04:49.626Z [INFO] summarizing behavior changes...
+2025-11-24T10:04:49.626Z [INFO] summarizing behavior changes of part 1...
+2025-11-24T10:05:22.304Z [INFO] summarized behavior changes of part 1.
+2025-11-24T10:05:22.304Z [INFO] summarized behavior changes of all parts.
+2025-11-24T10:05:22.304Z [INFO] summarizing behavior changes...
+2025-11-24T10:05:22.304Z [INFO] summarizing behavior changes of part 1...
+2025-11-24T10:05:52.344Z [INFO] summarized behavior changes of part 1.
+2025-11-24T10:05:52.345Z [INFO] summarized behavior changes of all parts.

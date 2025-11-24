@@ -1,0 +1,7 @@
+2025-11-24T09:53:12.142Z [INFO] [MavenBuildTool] Getting build errors of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T09:53:12.143Z [INFO] [Environment] Running command (Java 8): mvnw clean test-compile -q -B -fn
+2025-11-24T09:53:21.110Z [INFO] [MavenBuildTool] parsing compilation errors.
+2025-11-24T09:53:21.111Z [INFO] [BaseBuildTool] Found 1 modules: .
+2025-11-24T09:53:21.139Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2025-11-24T09:53:21.139Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T09:53:21.139Z [INFO] [Environment] Running command (Java 8): mvnw clean -q -B -fn

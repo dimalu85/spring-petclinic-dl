@@ -1,0 +1,1047 @@
+2025-11-24T09:54:03.099Z [INFO] Upgrading to: 
+- org.springframework.boot:*:3.2.x
+- java:*:21
+2025-11-24T09:54:03.099Z [INFO] Collecting recipes.
+2025-11-24T09:54:03.100Z [INFO] Collected OpenRewrite recipes:
+org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+org.openrewrite.java.migrate.UpgradeToJava21
+2025-11-24T09:54:03.100Z [INFO] Recipes collected:
+org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+org.openrewrite.java.migrate.UpgradeToJava21
+2025-11-24T09:54:03.100Z [INFO] Applying recipes:
+org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+org.openrewrite.java.migrate.UpgradeToJava21
+2025-11-24T09:54:03.100Z [INFO] [MavenBuildTool] Running OpenRewrite recipes in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T09:54:03.101Z [INFO] [MavenBuildTool] Running OpenRewrite recipes: org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2,org.openrewrite.java.migrate.UpgradeToJava21
+2025-11-24T09:54:03.101Z [INFO] [Environment] Running command (Java 8): mvnw -B org.openrewrite.maven:rewrite-maven-plugin:5.47.3:run -Drewrite.activeRecipes=org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2,org.openrewrite.java.migrate.UpgradeToJava21 -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-spring:5.25.1,org.openrewrite.recipe:rewrite-migrate-java:2.31.1
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building petclinic 2.3.0.BUILD-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> rewrite-maven-plugin:5.47.3:run (default-cli) > process-test-classes @ spring-petclinic >>>
+[INFO] 
+[INFO] --- spring-javaformat-maven-plugin:0.0.25:validate (default) @ spring-petclinic ---
+[INFO] 
+[INFO] --- maven-checkstyle-plugin:3.1.1:check (nohttp-checkstyle-validation) @ spring-petclinic ---
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- jacoco-maven-plugin:0.8.5:prepare-agent (default) @ spring-petclinic ---
+[INFO] argLine set to -javaagent:/Users/Dzmitry_Luhavy/.m2/repository/org/jacoco/org.jacoco.agent/0.8.5/org.jacoco.agent-0.8.5-runtime.jar=destfile=/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/jacoco.exec
+[INFO] 
+[INFO] --- git-commit-id-plugin:3.0.1:revision (default) @ spring-petclinic ---
+[INFO] dotGitDirectory /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/.git
+[INFO] Collected git.build.user.name with value 
+[INFO] Collected git.build.user.email with value 
+[INFO] Collected git.branch with value appmod/java-upgrade-20251124094651
+[INFO] --always = true
+[INFO] --dirty = -dirty
+[INFO] --abbrev = 7
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] evalCommit is [7615395b1f07fda4fe20afa2e39928a6449524ad]
+[INFO] Collected git.commit.id.describe with value 7615395-dirty
+[INFO] Collected git.commit.id.describe-short with value 7615395-dirty
+[INFO] Collected git.commit.id with value 7615395b1f07fda4fe20afa2e39928a6449524ad
+[INFO] Collected git.commit.id.abbrev with value 7615395
+[INFO] Collected git.dirty with value true
+[INFO] Collected git.commit.user.name with value Stephane Nicoll
+[INFO] Collected git.commit.user.email with value snicoll@pivotal.io
+[INFO] Collected git.commit.message.full with value Upgrade to Spring Boot 2.3.5
+[INFO] Collected git.commit.message.short with value Upgrade to Spring Boot 2.3.5
+[INFO] Collected git.commit.time with value 2020-11-06T09:30:48+0200
+[INFO] Collected git.remote.origin.url with value https://github.com/dimalu85/spring-petclinic-dl.git
+[INFO] Collected git.tags with value 
+[INFO] evalCommit is [7615395b1f07fda4fe20afa2e39928a6449524ad]
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] Collected git.closest.tag.name with value 
+[INFO] evalCommit is [7615395b1f07fda4fe20afa2e39928a6449524ad]
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] Collected git.closest.tag.commit.count with value 
+[INFO] Collected git.total.commit.count with value 719
+[INFO] Collected git.local.branch.ahead with value NO_REMOTE
+[INFO] Collected git.local.branch.behind with value NO_REMOTE
+[INFO] Collected git.build.time with value 2025-11-24T11:54:09+0200
+[INFO] Collected git.build.version with value 2.3.0.BUILD-SNAPSHOT
+[INFO] Collected git.build.host with value EPLTVILW0315
+[INFO] including property git.build.user.email in results
+[INFO] including property git.build.host in results
+[INFO] including property git.dirty in results
+[INFO] including property git.local.branch.behind in results
+[INFO] including property git.remote.origin.url in results
+[INFO] including property git.closest.tag.name in results
+[INFO] including property git.local.branch.ahead in results
+[INFO] including property git.total.commit.count in results
+[INFO] including property git.commit.id.describe-short in results
+[INFO] including property git.commit.user.email in results
+[INFO] including property git.commit.time in results
+[INFO] including property git.commit.message.full in results
+[INFO] including property git.build.version in results
+[INFO] including property git.commit.message.short in results
+[INFO] including property git.commit.id.abbrev in results
+[INFO] including property git.branch in results
+[INFO] including property git.build.user.name in results
+[INFO] including property git.closest.tag.commit.count in results
+[INFO] including property git.commit.id.describe in results
+[INFO] including property git.commit.id in results
+[INFO] including property git.tags in results
+[INFO] including property git.build.time in results
+[INFO] including property git.commit.user.name in results
+[INFO] Writing properties file to [/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/classes/git.properties] (for module petclinic)...
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:2.3.5.RELEASE:build-info (default) @ spring-petclinic ---
+[INFO] 
+[INFO] --- maven-resources-plugin:3.1.0:resources (default-resources) @ spring-petclinic ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 39 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ spring-petclinic ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 25 source files to /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/classes
+[INFO] 
+[INFO] --- maven-resources-plugin:3.1.0:testResources (default-testResources) @ spring-petclinic ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:testCompile (default-testCompile) @ spring-petclinic ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 11 source files to /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/test-classes
+[INFO] 
+[INFO] <<< rewrite-maven-plugin:5.47.3:run (default-cli) < process-test-classes @ spring-petclinic <<<
+[INFO] 
+[INFO] 
+[INFO] --- rewrite-maven-plugin:5.47.3:run (default-cli) @ spring-petclinic ---
+[INFO] Using active recipe(s) [org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2, org.openrewrite.java.migrate.UpgradeToJava21]
+[INFO] Using active styles(s) []
+[INFO] Validating active recipes...
+[WARNING] This Gauge has been already registered (MeterId{name='cache.size', tags=[tag(cache=Maven POMs - default)]}), the Gauge registration will be ignored. Note that subsequent logs will be logged at debug level.
+[INFO] Project [petclinic] Resolving Poms...
+[INFO] Project [petclinic] Parsing source files
+[INFO] Running recipe(s)...
+[WARNING] Changes have been made to pom.xml by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.MigrateHibernateConstraintsToJavax
+[WARNING]                                                     org.openrewrite.java.spring.boot2.MaybeAddJavaxValidationApi
+[WARNING]                                                         org.openrewrite.java.dependencies.AddDependency: {groupId=javax.validation, artifactId=validation-api, version=2.x, onlyIfUsing=javax.validation.constraints.*}
+[WARNING]                                     org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.3.x}
+[WARNING]                                 org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.4.x}
+[WARNING]                                 org.openrewrite.maven.RemoveExclusion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-test, exclusionGroupId=org.junit.vintage, exclusionArtifactId=junit-vintage-engine}
+[WARNING]                             org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.5.x}
+[WARNING]                             org.openrewrite.java.dependencies.ChangeDependency: {oldGroupId=mysql, oldArtifactId=mysql-connector-java, newGroupId=com.mysql, newArtifactId=mysql-connector-j, newVersion=8.0.x}
+[WARNING]                         org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.6.x}
+[WARNING]                     org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.7.x}
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeToJava8
+[WARNING]                             org.openrewrite.java.migrate.UpgradeToJava7
+[WARNING]                                 org.openrewrite.java.migrate.UpgradeToJava6
+[WARNING]                                     org.openrewrite.java.migrate.JREWrapperInterface
+[WARNING]                                         org.openrewrite.java.migrate.jacoco.UpgradeJaCoCo
+[WARNING]                                             org.openrewrite.maven.UpgradePluginVersion: {groupId=org.jacoco, artifactId=jacoco-maven-plugin, newVersion=0.8.x}
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                                 org.openrewrite.java.migrate.maven.UpdateMavenProjectPropertyJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                             org.openrewrite.java.migrate.maven.UpdateMavenProjectPropertyJavaVersion: {version=17}
+[WARNING]                     org.openrewrite.java.migrate.UpgradePluginsForJava17
+[WARNING]                         org.openrewrite.maven.UpgradePluginVersion: {groupId=org.apache.maven.plugins, artifactId=maven-checkstyle-plugin, newVersion=3.x}
+[WARNING]                 org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=3.0.x}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.dependencies.ChangeDependency: {oldGroupId=javax.validation, oldArtifactId=validation-api, newGroupId=jakarta.validation, newArtifactId=jakarta.validation-api, newVersion=latest.release}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.EhcacheJavaxToJakarta
+[WARNING]                         org.openrewrite.maven.ChangeDependencyClassifier: {groupId=org.ehcache, artifactId=ehcache, newClassifier=jakarta}
+[WARNING]                 org.openrewrite.hibernate.MigrateToHibernate61
+[WARNING]                     org.openrewrite.hibernate.MigrateToHibernate60
+[WARNING]                         org.openrewrite.hibernate.MigrateToHibernateDependencies60
+[WARNING]                             org.openrewrite.java.dependencies.AddDependency: {groupId=jakarta.xml.bind, artifactId=jakarta.xml.bind-api, version=3.0.x, onlyIfUsing=javax.xml.bind..*, acceptTransitive=true}
+[WARNING]             org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=3.1.x}
+[WARNING]         org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=3.2.x}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING]                     org.openrewrite.java.migrate.maven.UpdateMavenProjectPropertyJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/vet/Vet.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxXmlBindMigrationToJakartaXmlBind
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.xml.bind, newPackageName=jakarta.xml.bind, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/vet/Specialty.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/vet/Vets.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxXmlBindMigrationToJakartaXmlBind
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.xml.bind, newPackageName=jakarta.xml.bind, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/Pet.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/VisitController.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.ImplicitWebAnnotationNames
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.NoAutowiredOnConstructor
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.ImplicitWebAnnotationNames
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/PetController.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.ImplicitWebAnnotationNames
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/Owner.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/PetType.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/visit/Visit.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.framework.BeanMethodsNotPublic
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/model/Person.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/resources/application.properties by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.SpringBootProperties_2_4
+[WARNING]                                     org.openrewrite.java.spring.ChangeSpringPropertyKey: {oldPropertyKey=spring.resources.cache.cachecontrol.max-age, newPropertyKey=spring.web.resources.cache.cachecontrol.max-age}
+[WARNING]                             org.openrewrite.java.spring.boot2.SpringBootProperties_2_5
+[WARNING]                                 org.openrewrite.java.spring.ChangeSpringPropertyKey: {oldPropertyKey=spring.datasource.data, newPropertyKey=spring.sql.init.data-locations}
+[WARNING]                                 org.openrewrite.java.spring.ChangeSpringPropertyKey: {oldPropertyKey=spring.datasource.schema, newPropertyKey=spring.sql.init.schema-locations}
+[WARNING] Changes have been made to src/main/resources/application-mysql.properties by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.SpringBootProperties_2_5
+[WARNING]                                 org.openrewrite.java.spring.ChangeSpringPropertyKey: {oldPropertyKey=spring.datasource.initialization-mode, newPropertyKey=spring.sql.init.mode}
+[WARNING] Changes have been made to src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING]             org.openrewrite.java.migrate.util.SequencedCollection
+[WARNING]                 org.openrewrite.java.migrate.util.ListFirstAndLast
+[WARNING] Changes have been made to src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING]             org.openrewrite.java.migrate.util.SequencedCollection
+[WARNING]                 org.openrewrite.java.migrate.util.ListFirstAndLast
+[WARNING] Changes have been made to .mvn/wrapper/MavenWrapperDownloader.java by:
+[WARNING]     org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]         org.openrewrite.java.migrate.net.URLConstructorsToURIRecipes
+[WARNING]             org.openrewrite.java.migrate.net.URLConstructorsToURIRecipes$URLSingleArgumentConstructorRecipe
+[WARNING] Please review and commit the results.
+[WARNING] Estimate time saved: 45m
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  48.424 s
+[INFO] Finished at: 2025-11-24T11:54:52+02:00
+[INFO] ------------------------------------------------------------------------
+2025-11-24T09:54:52.946Z [INFO] [MavenBuildTool] Cleaning up/Notifying after OpenRewrite success.
+2025-11-24T09:54:52.946Z [INFO] [MavenBuildTool] Notifying Maven config changed.
+2025-11-24T09:54:52.946Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T09:54:52.946Z [INFO] [Environment] Running command (Java 8): mvnw --version
+Apache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 1.8.0_472, vendor: Temurin, runtime: /Users/Dzmitry_Luhavy/.jdk/jdk-8/Contents/Home/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "x86_64", family: "mac"
+2025-11-24T09:54:53.398Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T09:54:53.398Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T09:54:53.398Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:54:53.398Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T09:54:53.399Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T09:54:53.399Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T09:54:53.399Z [INFO] Recipes applied successfully.
+2025-11-24T09:54:53.399Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T09:54:53.399Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T09:55:17.505Z [INFO] [Task.commitChanges](9.1): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Upgrade project to use `Spring Boot 3.2.x`, `Java 21` using openrewrite.
+2025-11-24T09:55:17.549Z [ERROR] /bin/sh: Spring: command not found
+
+2025-11-24T09:55:17.604Z [ERROR] Error: Could not find or load main class 21
+Caused by: java.lang.ClassNotFoundException: 21
+
+2025-11-24T09:55:17.625Z [ERROR] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'Dzmitry_Luhavy@EPLTVILW0315.(none)')
+
+2025-11-24T09:55:17.635Z [INFO] 7615395b1f07fda4fe20afa2e39928a6449524ad
+
+2025-11-24T09:55:17.646Z [INFO] 1	1	.mvn/wrapper/MavenWrapperDownloader.java
+21	12	pom.xml
+4	4	src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+2	2	src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+3	3	src/main/java/org/springframework/samples/petclinic/model/Person.java
+7	7	src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+4	4	src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+6	6	src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+3	3	src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+2	2	src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+0	2	src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+3	3	src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+1	1	src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+2	2	src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+7	7	src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+2	2	src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+4	4	src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+1	1	src/main/resources/application-mysql.properties
+3	3	src/main/resources/application.properties
+2	2	src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+1	1	src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+3	3	src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+
+2025-11-24T09:55:17.648Z [INFO] [Task.commitChanges](9.1): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Upgrade project to use `Spring Boot 3.2.x`, `Java 21` using openrewrite.
+2025-11-24T09:55:17.648Z [INFO] Validating dependencies...
+2025-11-24T09:55:17.648Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T09:55:17.648Z [INFO] [Project spring-petclinic-dl]: getting dependencies promise.
+2025-11-24T09:55:17.648Z [INFO] [Project spring-petclinic-dl]: reset dependencies promise.
+2025-11-24T09:55:17.648Z [INFO] [Environment] Running command (Java 21): mvnw --version
+2025-11-24T09:55:17.648Z [INFO] [Environment] Running command (Java 21): mvnw dependency:tree -B
+[1mApache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)[m
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 21.0.8, vendor: Eclipse Adoptium, runtime: /Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "aarch64", family: "mac"
+2025-11-24T09:55:17.765Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T09:55:17.765Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T09:55:17.765Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:55:17.765Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T09:55:17.766Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T09:55:17.766Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[WARNING] 'build.plugins.plugin.version' for pl.project13.maven:git-commit-id-plugin is missing. @ line 221, column 15
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/mojo/build-helper-maven-plugin/3.4.0/build-helper-maven-plugin-3.4.0.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/mojo/build-helper-maven-plugin/3.4.0/build-helper-maven-plugin-3.4.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.4.0/build-helper-maven-plugin-3.4.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.4.0/build-helper-maven-plugin-3.4.0.pom (7.6 kB at 53 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/codehaus/mojo/build-helper-maven-plugin/3.4.0/build-helper-maven-plugin-3.4.0.jar
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/codehaus/mojo/build-helper-maven-plugin/3.4.0/build-helper-maven-plugin-3.4.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.4.0/build-helper-maven-plugin-3.4.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.4.0/build-helper-maven-plugin-3.4.0.jar (70 kB at 508 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/flywaydb/flyway-maven-plugin/9.22.3/flyway-maven-plugin-9.22.3.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/flywaydb/flyway-maven-plugin/9.22.3/flyway-maven-plugin-9.22.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/flywaydb/flyway-maven-plugin/9.22.3/flyway-maven-plugin-9.22.3.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/flywaydb/flyway-maven-plugin/9.22.3/flyway-maven-plugin-9.22.3.pom (4.4 kB at 39 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/flywaydb/flyway-parent/9.22.3/flyway-parent-9.22.3.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/flywaydb/flyway-parent/9.22.3/flyway-parent-9.22.3.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/flywaydb/flyway-parent/9.22.3/flyway-parent-9.22.3.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/flywaydb/flyway-parent/9.22.3/flyway-parent-9.22.3.pom (35 kB at 441 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/flywaydb/flyway-maven-plugin/9.22.3/flyway-maven-plugin-9.22.3.jar
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/flywaydb/flyway-maven-plugin/9.22.3/flyway-maven-plugin-9.22.3.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/flywaydb/flyway-maven-plugin/9.22.3/flyway-maven-plugin-9.22.3.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/flywaydb/flyway-maven-plugin/9.22.3/flyway-maven-plugin-9.22.3.jar (112 kB at 889 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/io/github/git-commit-id/git-commit-id-maven-plugin/6.0.0/git-commit-id-maven-plugin-6.0.0.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/io/github/git-commit-id/git-commit-id-maven-plugin/6.0.0/git-commit-id-maven-plugin-6.0.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/git-commit-id-maven-plugin/6.0.0/git-commit-id-maven-plugin-6.0.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/git-commit-id-maven-plugin/6.0.0/git-commit-id-maven-plugin-6.0.0.pom (25 kB at 177 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/io/github/git-commit-id/git-commit-id-maven-plugin/6.0.0/git-commit-id-maven-plugin-6.0.0.jar
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/io/github/git-commit-id/git-commit-id-maven-plugin/6.0.0/git-commit-id-maven-plugin-6.0.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/git-commit-id-maven-plugin/6.0.0/git-commit-id-maven-plugin-6.0.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/github/git-commit-id/git-commit-id-maven-plugin/6.0.0/git-commit-id-maven-plugin-6.0.0.jar (56 kB at 463 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/jooq/jooq-codegen-maven/3.18.22/jooq-codegen-maven-3.18.22.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/jooq/jooq-codegen-maven/3.18.22/jooq-codegen-maven-3.18.22.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jooq/jooq-codegen-maven/3.18.22/jooq-codegen-maven-3.18.22.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jooq/jooq-codegen-maven/3.18.22/jooq-codegen-maven-3.18.22.pom (4.6 kB at 29 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/jooq/jooq-parent/3.18.22/jooq-parent-3.18.22.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/jooq/jooq-parent/3.18.22/jooq-parent-3.18.22.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jooq/jooq-parent/3.18.22/jooq-parent-3.18.22.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jooq/jooq-parent/3.18.22/jooq-parent-3.18.22.pom (41 kB at 250 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/jooq/jooq-codegen-maven/3.18.22/jooq-codegen-maven-3.18.22.jar
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/jooq/jooq-codegen-maven/3.18.22/jooq-codegen-maven-3.18.22.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jooq/jooq-codegen-maven/3.18.22/jooq-codegen-maven-3.18.22.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jooq/jooq-codegen-maven/3.18.22/jooq-codegen-maven-3.18.22.jar (18 kB at 121 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/liquibase/liquibase-maven-plugin/4.24.0/liquibase-maven-plugin-4.24.0.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/liquibase/liquibase-maven-plugin/4.24.0/liquibase-maven-plugin-4.24.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/liquibase/liquibase-maven-plugin/4.24.0/liquibase-maven-plugin-4.24.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/liquibase/liquibase-maven-plugin/4.24.0/liquibase-maven-plugin-4.24.0.pom (2.0 kB at 27 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/liquibase/liquibase-maven-plugin/4.24.0/liquibase-maven-plugin-4.24.0.jar
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/liquibase/liquibase-maven-plugin/4.24.0/liquibase-maven-plugin-4.24.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/liquibase/liquibase-maven-plugin/4.24.0/liquibase-maven-plugin-4.24.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/liquibase/liquibase-maven-plugin/4.24.0/liquibase-maven-plugin-4.24.0.jar (161 kB at 1.1 MB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.pom (15 kB at 93 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.jar
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.6.0/maven-assembly-plugin-3.6.0.jar (236 kB at 3.4 MB/s)
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building petclinic 2.3.0.BUILD-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-actuator/3.2.12/spring-boot-starter-actuator-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-actuator/3.2.12/spring-boot-starter-actuator-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-actuator/3.2.12/spring-boot-starter-actuator-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-actuator/3.2.12/spring-boot-starter-actuator-3.2.12.pom (2.8 kB at 17 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter/3.2.12/spring-boot-starter-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter/3.2.12/spring-boot-starter-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter/3.2.12/spring-boot-starter-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter/3.2.12/spring-boot-starter-3.2.12.pom (3.0 kB at 17 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot/3.2.12/spring-boot-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot/3.2.12/spring-boot-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.2.12/spring-boot-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.2.12/spring-boot-3.2.12.pom (2.2 kB at 14 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-core/6.1.15/spring-core-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-core/6.1.15/spring-core-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.1.15/spring-core-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.1.15/spring-core-6.1.15.pom (2.0 kB at 9.0 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-jcl/6.1.15/spring-jcl-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-jcl/6.1.15/spring-jcl-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.1.15/spring-jcl-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.1.15/spring-jcl-6.1.15.pom (1.8 kB at 12 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-context/6.1.15/spring-context-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-context/6.1.15/spring-context-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.1.15/spring-context-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.1.15/spring-context-6.1.15.pom (2.8 kB at 20 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-aop/6.1.15/spring-aop-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-aop/6.1.15/spring-aop-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.1.15/spring-aop-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.1.15/spring-aop-6.1.15.pom (2.2 kB at 15 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-beans/6.1.15/spring-beans-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-beans/6.1.15/spring-beans-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.1.15/spring-beans-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.1.15/spring-beans-6.1.15.pom (2.0 kB at 12 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-expression/6.1.15/spring-expression-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-expression/6.1.15/spring-expression-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.1.15/spring-expression-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.1.15/spring-expression-6.1.15.pom (2.1 kB at 19 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/io/micrometer/micrometer-observation/1.12.13/micrometer-observation-1.12.13.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/io/micrometer/micrometer-observation/1.12.13/micrometer-observation-1.12.13.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.12.13/micrometer-observation-1.12.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.12.13/micrometer-observation-1.12.13.pom (3.8 kB at 26 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/io/micrometer/micrometer-commons/1.12.13/micrometer-commons-1.12.13.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/io/micrometer/micrometer-commons/1.12.13/micrometer-commons-1.12.13.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.12.13/micrometer-commons-1.12.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.12.13/micrometer-commons-1.12.13.pom (3.4 kB at 20 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-autoconfigure/3.2.12/spring-boot-autoconfigure-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-autoconfigure/3.2.12/spring-boot-autoconfigure-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.2.12/spring-boot-autoconfigure-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.2.12/spring-boot-autoconfigure-3.2.12.pom (2.1 kB at 12 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-logging/3.2.12/spring-boot-starter-logging-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-logging/3.2.12/spring-boot-starter-logging-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-logging/3.2.12/spring-boot-starter-logging-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-logging/3.2.12/spring-boot-starter-logging-3.2.12.pom (2.5 kB at 16 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-actuator-autoconfigure/3.2.12/spring-boot-actuator-autoconfigure-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-actuator-autoconfigure/3.2.12/spring-boot-actuator-autoconfigure-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/3.2.12/spring-boot-actuator-autoconfigure-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator-autoconfigure/3.2.12/spring-boot-actuator-autoconfigure-3.2.12.pom (2.9 kB at 15 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-actuator/3.2.12/spring-boot-actuator-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-actuator/3.2.12/spring-boot-actuator-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/3.2.12/spring-boot-actuator-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-actuator/3.2.12/spring-boot-actuator-3.2.12.pom (2.0 kB at 13 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/io/micrometer/micrometer-jakarta9/1.12.13/micrometer-jakarta9-1.12.13.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/io/micrometer/micrometer-jakarta9/1.12.13/micrometer-jakarta9-1.12.13.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.12.13/micrometer-jakarta9-1.12.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-jakarta9/1.12.13/micrometer-jakarta9-1.12.13.pom (3.8 kB at 20 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/io/micrometer/micrometer-core/1.12.13/micrometer-core-1.12.13.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/io/micrometer/micrometer-core/1.12.13/micrometer-core-1.12.13.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.12.13/micrometer-core-1.12.13.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-core/1.12.13/micrometer-core-1.12.13.pom (10 kB at 69 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-cache/3.2.12/spring-boot-starter-cache-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-cache/3.2.12/spring-boot-starter-cache-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-cache/3.2.12/spring-boot-starter-cache-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-cache/3.2.12/spring-boot-starter-cache-3.2.12.pom (2.3 kB at 20 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-context-support/6.1.15/spring-context-support-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-context-support/6.1.15/spring-context-support-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/6.1.15/spring-context-support-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context-support/6.1.15/spring-context-support-6.1.15.pom (2.4 kB at 16 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-data-jpa/3.2.12/spring-boot-starter-data-jpa-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-data-jpa/3.2.12/spring-boot-starter-data-jpa-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-jpa/3.2.12/spring-boot-starter-data-jpa-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-jpa/3.2.12/spring-boot-starter-data-jpa-3.2.12.pom (2.9 kB at 20 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-aop/3.2.12/spring-boot-starter-aop-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-aop/3.2.12/spring-boot-starter-aop-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-aop/3.2.12/spring-boot-starter-aop-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-aop/3.2.12/spring-boot-starter-aop-3.2.12.pom (2.5 kB at 18 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-jdbc/3.2.12/spring-boot-starter-jdbc-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-jdbc/3.2.12/spring-boot-starter-jdbc-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-jdbc/3.2.12/spring-boot-starter-jdbc-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-jdbc/3.2.12/spring-boot-starter-jdbc-3.2.12.pom (2.5 kB at 16 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.pom (25 kB at 330 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-jdbc/6.1.15/spring-jdbc-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-jdbc/6.1.15/spring-jdbc-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.1.15/spring-jdbc-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.1.15/spring-jdbc-6.1.15.pom (2.4 kB at 18 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-tx/6.1.15/spring-tx-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-tx/6.1.15/spring-tx-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-tx/6.1.15/spring-tx-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-tx/6.1.15/spring-tx-6.1.15.pom (2.2 kB at 10 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/hibernate/orm/hibernate-core/6.4.10.Final/hibernate-core-6.4.10.Final.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/hibernate/orm/hibernate-core/6.4.10.Final/hibernate-core-6.4.10.Final.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hibernate/orm/hibernate-core/6.4.10.Final/hibernate-core-6.4.10.Final.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/hibernate/orm/hibernate-core/6.4.10.Final/hibernate-core-6.4.10.Final.pom (5.8 kB at 29 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/com/fasterxml/classmate/1.6.0/classmate-1.6.0.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/com/fasterxml/classmate/1.6.0/classmate-1.6.0.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/fasterxml/classmate/1.6.0/classmate-1.6.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/fasterxml/classmate/1.6.0/classmate-1.6.0.pom (6.6 kB at 86 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/data/spring-data-jpa/3.2.12/spring-data-jpa-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/data/spring-data-jpa/3.2.12/spring-data-jpa-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-jpa/3.2.12/spring-data-jpa-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-jpa/3.2.12/spring-data-jpa-3.2.12.pom (11 kB at 59 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/data/spring-data-jpa-parent/3.2.12/spring-data-jpa-parent-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/data/spring-data-jpa-parent/3.2.12/spring-data-jpa-parent-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-jpa-parent/3.2.12/spring-data-jpa-parent-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-jpa-parent/3.2.12/spring-data-jpa-parent-3.2.12.pom (8.1 kB at 56 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/data/build/spring-data-parent/3.2.12/spring-data-parent-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/data/build/spring-data-parent/3.2.12/spring-data-parent-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/build/spring-data-parent/3.2.12/spring-data-parent-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/build/spring-data-parent/3.2.12/spring-data-parent-3.2.12.pom (41 kB at 235 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/data/build/spring-data-build/3.2.12/spring-data-build-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/data/build/spring-data-build/3.2.12/spring-data-build-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/build/spring-data-build/3.2.12/spring-data-build-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/build/spring-data-build/3.2.12/spring-data-build-3.2.12.pom (7.2 kB at 48 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/data/spring-data-commons/3.2.12/spring-data-commons-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/data/spring-data-commons/3.2.12/spring-data-commons-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-commons/3.2.12/spring-data-commons-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-commons/3.2.12/spring-data-commons-3.2.12.pom (9.9 kB at 68 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-orm/6.1.15/spring-orm-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-orm/6.1.15/spring-orm-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-orm/6.1.15/spring-orm-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-orm/6.1.15/spring-orm-6.1.15.pom (2.6 kB at 16 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-aspects/6.1.15/spring-aspects-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-aspects/6.1.15/spring-aspects-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-aspects/6.1.15/spring-aspects-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-aspects/6.1.15/spring-aspects-6.1.15.pom (2.0 kB at 16 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-web/3.2.12/spring-boot-starter-web-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-web/3.2.12/spring-boot-starter-web-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-web/3.2.12/spring-boot-starter-web-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-web/3.2.12/spring-boot-starter-web-3.2.12.pom (2.9 kB at 17 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-json/3.2.12/spring-boot-starter-json-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-json/3.2.12/spring-boot-starter-json-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-json/3.2.12/spring-boot-starter-json-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-json/3.2.12/spring-boot-starter-json-3.2.12.pom (3.1 kB at 25 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-web/6.1.15/spring-web-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-web/6.1.15/spring-web-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.1.15/spring-web-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.1.15/spring-web-6.1.15.pom (2.4 kB at 15 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-tomcat/3.2.12/spring-boot-starter-tomcat-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-tomcat/3.2.12/spring-boot-starter-tomcat-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-tomcat/3.2.12/spring-boot-starter-tomcat-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-tomcat/3.2.12/spring-boot-starter-tomcat-3.2.12.pom (3.1 kB at 18 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-webmvc/6.1.15/spring-webmvc-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-webmvc/6.1.15/spring-webmvc-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.1.15/spring-webmvc-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.1.15/spring-webmvc-6.1.15.pom (3.0 kB at 22 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-validation/3.2.12/spring-boot-starter-validation-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-validation/3.2.12/spring-boot-starter-validation-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-validation/3.2.12/spring-boot-starter-validation-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-validation/3.2.12/spring-boot-starter-validation-3.2.12.pom (2.5 kB at 16 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-thymeleaf/3.2.12/spring-boot-starter-thymeleaf-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-thymeleaf/3.2.12/spring-boot-starter-thymeleaf-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-thymeleaf/3.2.12/spring-boot-starter-thymeleaf-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-thymeleaf/3.2.12/spring-boot-starter-thymeleaf-3.2.12.pom (2.3 kB at 15 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-starter-test/3.2.12/spring-boot-starter-test-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-starter-test/3.2.12/spring-boot-starter-test-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-test/3.2.12/spring-boot-starter-test-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-test/3.2.12/spring-boot-starter-test-3.2.12.pom (5.1 kB at 41 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-test/3.2.12/spring-boot-test-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-test/3.2.12/spring-boot-test-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/3.2.12/spring-boot-test-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/3.2.12/spring-boot-test-3.2.12.pom (2.0 kB at 14 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-test-autoconfigure/3.2.12/spring-boot-test-autoconfigure-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-test-autoconfigure/3.2.12/spring-boot-test-autoconfigure-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test-autoconfigure/3.2.12/spring-boot-test-autoconfigure-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test-autoconfigure/3.2.12/spring-boot-test-autoconfigure-3.2.12.pom (2.5 kB at 17 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/spring-test/6.1.15/spring-test-6.1.15.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/spring-test/6.1.15/spring-test-6.1.15.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-test/6.1.15/spring-test-6.1.15.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/spring-test/6.1.15/spring-test-6.1.15.pom (2.1 kB at 12 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/webjars/webjars-locator-core/0.55/webjars-locator-core-0.55.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/webjars/webjars-locator-core/0.55/webjars-locator-core-0.55.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/webjars/webjars-locator-core/0.55/webjars-locator-core-0.55.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/webjars/webjars-locator-core/0.55/webjars-locator-core-0.55.pom (13 kB at 105 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/io/github/classgraph/classgraph/4.8.149/classgraph-4.8.149.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/io/github/classgraph/classgraph/4.8.149/classgraph-4.8.149.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/4.8.149/classgraph-4.8.149.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/github/classgraph/classgraph/4.8.149/classgraph-4.8.149.pom (30 kB at 409 kB/s)
+[INFO] Downloading from spring-snapshots: https://repo.spring.io/snapshot/org/springframework/boot/spring-boot-devtools/3.2.12/spring-boot-devtools-3.2.12.pom
+[INFO] Downloading from spring-milestones: https://repo.spring.io/milestone/org/springframework/boot/spring-boot-devtools/3.2.12/spring-boot-devtools-3.2.12.pom
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-devtools/3.2.12/spring-boot-devtools-3.2.12.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-devtools/3.2.12/spring-boot-devtools-3.2.12.pom (2.3 kB at 17 kB/s)
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.6.1:tree (default-cli) @ spring-petclinic ---
+[INFO] org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[INFO] +- org.springframework.boot:spring-boot-starter-actuator:jar:3.2.12:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:3.2.12:compile
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.4.14:compile
+[INFO] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.4.14:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.21.1:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:2.0.16:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:2.2:compile
+[INFO] |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-actuator:jar:3.2.12:compile
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile
+[INFO] |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile
+[INFO] |  +- io.micrometer:micrometer-observation:jar:1.12.13:compile
+[INFO] |  |  \- io.micrometer:micrometer-commons:jar:1.12.13:compile
+[INFO] |  \- io.micrometer:micrometer-jakarta9:jar:1.12.13:compile
+[INFO] |     \- io.micrometer:micrometer-core:jar:1.12.13:compile
+[INFO] |        +- org.hdrhistogram:HdrHistogram:jar:2.1.12:runtime
+[INFO] |        \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[INFO] +- org.springframework.boot:spring-boot-starter-cache:jar:3.2.12:compile
+[INFO] |  \- org.springframework:spring-context-support:jar:6.1.15:compile
+[INFO] |     +- org.springframework:spring-beans:jar:6.1.15:compile
+[INFO] |     \- org.springframework:spring-context:jar:6.1.15:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.12:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-aop:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework:spring-aop:jar:6.1.15:compile
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.22.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.12:compile
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:5.0.1:compile
+[INFO] |  |  \- org.springframework:spring-jdbc:jar:6.1.15:compile
+[INFO] |  +- org.hibernate.orm:hibernate-core:jar:6.4.10.Final:compile
+[INFO] |  |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] |  |  +- jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile
+[INFO] |  |  +- org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile
+[INFO] |  |  +- org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime
+[INFO] |  |  +- io.smallrye:jandex:jar:3.1.2:runtime
+[INFO] |  |  +- com.fasterxml:classmate:jar:1.6.0:compile
+[INFO] |  |  +- net.bytebuddy:byte-buddy:jar:1.14.19:runtime
+[INFO] |  |  +- jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime
+[INFO] |  |  \- org.antlr:antlr4-runtime:jar:4.13.0:compile
+[INFO] |  +- org.springframework.data:spring-data-jpa:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework.data:spring-data-commons:jar:3.2.12:compile
+[INFO] |  |  +- org.springframework:spring-orm:jar:6.1.15:compile
+[INFO] |  |  \- org.springframework:spring-tx:jar:6.1.15:compile
+[INFO] |  \- org.springframework:spring-aspects:jar:6.1.15:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:3.2.12:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:3.2.12:compile
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile
+[INFO] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.12:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.33:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.33:compile
+[INFO] |  +- org.springframework:spring-web:jar:6.1.15:compile
+[INFO] |  \- org.springframework:spring-webmvc:jar:6.1.15:compile
+[INFO] |     \- org.springframework:spring-expression:jar:6.1.15:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-validation:jar:3.2.12:compile
+[INFO] |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.33:compile
+[INFO] |  \- org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:3.2.12:compile
+[INFO] |  \- org.thymeleaf:thymeleaf-spring6:jar:3.1.2.RELEASE:compile
+[INFO] |     \- org.thymeleaf:thymeleaf:jar:3.1.2.RELEASE:compile
+[INFO] |        +- org.attoparser:attoparser:jar:2.0.7.RELEASE:compile
+[INFO] |        \- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-test:jar:3.2.12:test
+[INFO] |  +- org.springframework.boot:spring-boot-test:jar:3.2.12:test
+[INFO] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.12:test
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.9.0:test
+[INFO] |  +- net.minidev:json-smart:jar:2.5.1:test
+[INFO] |  |  \- net.minidev:accessors-smart:jar:2.5.1:test
+[INFO] |  |     \- org.ow2.asm:asm:jar:9.6:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.24.2:test
+[INFO] |  +- org.awaitility:awaitility:jar:4.2.2:test
+[INFO] |  +- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter:jar:5.10.5:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.5:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.5:test
+[INFO] |  |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.5:test
+[INFO] |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.5:test
+[INFO] |  |     \- org.junit.platform:junit-platform-engine:jar:1.10.5:test
+[INFO] |  +- org.mockito:mockito-core:jar:5.7.0:test
+[INFO] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.14.19:test
+[INFO] |  |  \- org.objenesis:objenesis:jar:3.3:test
+[INFO] |  +- org.mockito:mockito-junit-jupiter:jar:5.7.0:test
+[INFO] |  +- org.skyscreamer:jsonassert:jar:1.5.3:test
+[INFO] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[INFO] |  +- org.springframework:spring-core:jar:6.1.15:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:6.1.15:compile
+[INFO] |  +- org.springframework:spring-test:jar:6.1.15:test
+[INFO] |  \- org.xmlunit:xmlunit-core:jar:2.9.1:test
+[INFO] +- com.h2database:h2:jar:2.2.224:runtime
+[INFO] +- com.mysql:mysql-connector-j:jar:8.3.0:runtime
+[INFO] +- javax.cache:cache-api:jar:1.1.1:compile
+[INFO] +- jakarta.validation:jakarta.validation-api:jar:3.0.2:compile
+[INFO] +- jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.2:compile
+[INFO] |  \- jakarta.activation:jakarta.activation-api:jar:2.1.3:compile
+[INFO] +- org.ehcache:ehcache:jar:jakarta:3.10.8:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:2.0.16:compile
+[INFO] |  \- org.glassfish.jaxb:jaxb-runtime:jar:4.0.5:runtime
+[INFO] |     \- org.glassfish.jaxb:jaxb-core:jar:4.0.5:runtime
+[INFO] |        +- org.eclipse.angus:angus-activation:jar:2.0.2:runtime
+[INFO] |        +- org.glassfish.jaxb:txw2:jar:4.0.5:runtime
+[INFO] |        \- com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime
+[INFO] +- org.webjars:webjars-locator-core:jar:0.55:compile
+[INFO] |  +- io.github.classgraph:classgraph:jar:4.8.149:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile
+[INFO] +- org.webjars:jquery:jar:2.2.4:compile
+[INFO] +- org.webjars:jquery-ui:jar:1.11.4:compile
+[INFO] +- org.webjars:bootstrap:jar:3.3.6:compile
+[INFO] \- org.springframework.boot:spring-boot-devtools:jar:3.2.12:compile
+[INFO]    +- org.springframework.boot:spring-boot:jar:3.2.12:compile
+[INFO]    \- org.springframework.boot:spring-boot-autoconfigure:jar:3.2.12:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:08 min
+[INFO] Finished at: 2025-11-24T11:56:26+02:00
+[INFO] ------------------------------------------------------------------------
+2025-11-24T09:56:26.068Z [INFO] [MavenBuildTool] Successfully got dependency tree of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:56:26.068Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T09:56:26.068Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:56:26.068Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T09:56:26.069Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T09:56:26.069Z [INFO] After upgrading: 
+- org.springframework.boot:spring-boot-starter-actuator:3.2.12
+- org.springframework.boot:spring-boot-starter-cache:3.2.12
+- org.springframework.boot:spring-boot-starter-data-jpa:3.2.12
+- org.springframework.boot:spring-boot-starter-web:3.2.12
+- org.springframework.boot:spring-boot-starter-validation:3.2.12
+- org.springframework.boot:spring-boot-starter-thymeleaf:3.2.12
+- org.springframework.boot:spring-boot-starter-test:3.2.12
+- com.h2database:h2:2.2.224
+- com.mysql:mysql-connector-j:8.3.0
+- javax.cache:cache-api:1.1.1
+- jakarta.validation:jakarta.validation-api:3.0.2
+- jakarta.xml.bind:jakarta.xml.bind-api:4.0.2
+- org.ehcache:ehcache:3.10.8
+- org.webjars:webjars-locator-core:0.55
+- org.webjars:jquery:2.2.4
+- org.webjars:jquery-ui:1.11.4
+- org.webjars:bootstrap:3.3.6
+- org.springframework.boot:spring-boot-devtools:3.2.12
+- java:*:21
+2025-11-24T09:56:26.069Z [INFO] Failed upgrading: 
+
+2025-11-24T09:56:26.069Z [INFO] OpenRewrite upgrade Java version successfully.
+2025-11-24T09:56:26.069Z [INFO] OpenRewrite recipes are applied successfully. The following recipes are applied:
+- org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+- org.openrewrite.java.migrate.UpgradeToJava21

@@ -1,0 +1,517 @@
+2025-11-24T09:49:50.392Z [INFO] validate plan and setup env from plan.md file...
+2025-11-24T09:49:50.392Z [INFO] getLLMClient: validating user selected model "claude-sonnet-4.5"
+2025-11-24T09:49:53.537Z [INFO] Model claude-sonnet-4.5 is valid
+2025-11-24T09:49:53.537Z [INFO] getLLMClient: user selected model "claude-sonnet-4.5" is valid
+2025-11-24T09:49:53.538Z [INFO] parsing plan.md...
+2025-11-24T09:49:58.973Z [INFO] Successfully parsed plan.md to JSON:
+2025-11-24T09:49:58.974Z [INFO] {
+  "projectConfig": {
+    "name": "spring-petclinic-dl",
+    "dir": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl",
+    "jdk": {
+      "name": "java",
+      "path": "/Users/Dzmitry_Luhavy/.jdk/jdk-8/Contents/Home/bin",
+      "version": "8"
+    },
+    "buildTool": {
+      "name": "mvnw",
+      "path": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl",
+      "version": "",
+      "defaultOptions": ""
+    }
+  },
+  "upgradeOptions": {
+    "target": {
+      "javaVersion": "21",
+      "dependencies": [
+        {
+          "groupId": "org.springframework.boot",
+          "artifactId": "*",
+          "version": "3.2.x"
+        }
+      ],
+      "jdk": {
+        "name": "java",
+        "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+        "version": "21"
+      }
+    },
+    "guidelines": "",
+    "workingBranch": "appmod/java-upgrade-20251124094651",
+    "runTests": true
+  }
+}
+2025-11-24T09:49:58.975Z [INFO] Project /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl is a maven project, try to get java version from pom.xml
+2025-11-24T09:49:58.976Z [INFO] Project java version: 8
+2025-11-24T09:49:58.976Z [INFO] Build tool type: mvnw
+2025-11-24T09:49:58.976Z [INFO] [Environment] Running command (Java 8): java -version
+openjdk version "1.8.0_472"
+OpenJDK Runtime Environment (Temurin)(build 1.8.0_472-b08)
+OpenJDK 64-Bit Server VM (Temurin)(build 25.472-b08, mixed mode)
+2025-11-24T09:49:59.072Z [INFO] [JdkEnvironment] Got real Java version: 1.8.0_472
+2025-11-24T09:49:59.072Z [INFO] JDK: {
+  "name": "java",
+  "path": "/Users/Dzmitry_Luhavy/.jdk/jdk-8/Contents/Home/bin",
+  "version": "8"
+}
+2025-11-24T09:49:59.073Z [INFO] [Environment] Running command (Java 8): mvnw --version
+Apache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 1.8.0_472, vendor: Temurin, runtime: /Users/Dzmitry_Luhavy/.jdk/jdk-8/Contents/Home/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "x86_64", family: "mac"
+2025-11-24T09:49:59.546Z [INFO] Real build tool version: 3.6.3
+2025-11-24T09:49:59.546Z [INFO] Build tool: {
+  "name": "mvnw",
+  "path": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl",
+  "version": "3.6.3"
+}
+2025-11-24T09:49:59.546Z [INFO] Project config: {
+  "name": "spring-petclinic-dl",
+  "dir": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl",
+  "jdk": {
+    "name": "java",
+    "path": "/Users/Dzmitry_Luhavy/.jdk/jdk-8/Contents/Home/bin",
+    "version": "8"
+  },
+  "buildTool": {
+    "name": "mvnw",
+    "path": "/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl",
+    "version": "3.6.3",
+    "defaultOptions": ""
+  }
+}
+2025-11-24T09:49:59.546Z [INFO] [Project spring-petclinic-dl]: getting Java version.
+2025-11-24T09:49:59.546Z [INFO] [Project spring-petclinic-dl]: reset Java version promise.
+2025-11-24T09:49:59.546Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T09:49:59.546Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:49:59.546Z [INFO] [MavenBuildTool] Getting all module coordinates of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:49:59.546Z [INFO] [MavenBuildTool] Getting effective POMs of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:49:59.547Z [INFO] [Environment] Running command (Java 8): mvnw help:effective-pom -Doutput=effective-pom-c78b699e-8fd4-4556-802a-f5376a205385.log
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building petclinic 2.3.0.BUILD-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-help-plugin:3.2.0:effective-pom (default-cli) @ spring-petclinic ---
+[INFO] Effective-POM written to: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/effective-pom-c78b699e-8fd4-4556-802a-f5376a205385.log
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.776 s
+[INFO] Finished at: 2025-11-24T11:50:02+02:00
+[INFO] ------------------------------------------------------------------------
+2025-11-24T09:50:02.860Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T09:50:02.860Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 8
+2025-11-24T09:50:02.860Z [INFO] [Project spring-petclinic-dl]: got Java version: 8
+2025-11-24T09:50:02.860Z [INFO] Source Java version: 8
+2025-11-24T09:50:02.860Z [INFO] [Project spring-petclinic-dl]: getting dependencies promise.
+2025-11-24T09:50:02.860Z [INFO] [Project spring-petclinic-dl]: reset dependencies promise.
+2025-11-24T09:50:02.860Z [INFO] [Environment] Running command (Java 8): mvnw dependency:tree -B
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building petclinic 2.3.0.BUILD-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-dependency-plugin:3.1.2:tree (default-cli) @ spring-petclinic ---
+[INFO] org.springframework.samples:spring-petclinic:jar:2.3.0.BUILD-SNAPSHOT
+[INFO] +- org.springframework.boot:spring-boot-starter-actuator:jar:2.3.5.RELEASE:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:2.3.5.RELEASE:compile
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.2.3:compile
+[INFO] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.2.3:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.13.3:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.13.3:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:1.7.30:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:1.3.5:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:1.26:compile
+[INFO] |  +- org.springframework.boot:spring-boot-actuator-autoconfigure:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-actuator:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- com.fasterxml.jackson.core:jackson-databind:jar:2.11.3:compile
+[INFO] |  |  |  \- com.fasterxml.jackson.core:jackson-annotations:jar:2.11.3:compile
+[INFO] |  |  \- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.11.3:compile
+[INFO] |  \- io.micrometer:micrometer-core:jar:1.5.6:compile
+[INFO] |     +- org.hdrhistogram:HdrHistogram:jar:2.1.12:compile
+[INFO] |     \- org.latencyutils:LatencyUtils:jar:2.0.3:runtime
+[INFO] +- org.springframework.boot:spring-boot-starter-cache:jar:2.3.5.RELEASE:compile
+[INFO] |  \- org.springframework:spring-context-support:jar:5.2.10.RELEASE:compile
+[INFO] |     +- org.springframework:spring-beans:jar:5.2.10.RELEASE:compile
+[INFO] |     \- org.springframework:spring-context:jar:5.2.10.RELEASE:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-data-jpa:jar:2.3.5.RELEASE:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-aop:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- org.springframework:spring-aop:jar:5.2.10.RELEASE:compile
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.6:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:3.4.5:compile
+[INFO] |  |  \- org.springframework:spring-jdbc:jar:5.2.10.RELEASE:compile
+[INFO] |  +- jakarta.transaction:jakarta.transaction-api:jar:1.3.3:compile
+[INFO] |  +- jakarta.persistence:jakarta.persistence-api:jar:2.2.3:compile
+[INFO] |  +- org.hibernate:hibernate-core:jar:5.4.22.Final:compile
+[INFO] |  |  +- org.jboss.logging:jboss-logging:jar:3.4.1.Final:compile
+[INFO] |  |  +- org.javassist:javassist:jar:3.24.0-GA:compile
+[INFO] |  |  +- net.bytebuddy:byte-buddy:jar:1.10.17:compile
+[INFO] |  |  +- antlr:antlr:jar:2.7.7:compile
+[INFO] |  |  +- org.jboss:jandex:jar:2.1.3.Final:compile
+[INFO] |  |  +- com.fasterxml:classmate:jar:1.5.1:compile
+[INFO] |  |  +- org.dom4j:dom4j:jar:2.1.3:compile
+[INFO] |  |  \- org.hibernate.common:hibernate-commons-annotations:jar:5.1.0.Final:compile
+[INFO] |  +- org.springframework.data:spring-data-jpa:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- org.springframework.data:spring-data-commons:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- org.springframework:spring-orm:jar:5.2.10.RELEASE:compile
+[INFO] |  |  \- org.springframework:spring-tx:jar:5.2.10.RELEASE:compile
+[INFO] |  \- org.springframework:spring-aspects:jar:5.2.10.RELEASE:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:2.3.5.RELEASE:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.11.3:compile
+[INFO] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.11.3:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:2.3.5.RELEASE:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:9.0.39:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:9.0.39:compile
+[INFO] |  +- org.springframework:spring-web:jar:5.2.10.RELEASE:compile
+[INFO] |  \- org.springframework:spring-webmvc:jar:5.2.10.RELEASE:compile
+[INFO] |     \- org.springframework:spring-expression:jar:5.2.10.RELEASE:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-validation:jar:2.3.5.RELEASE:compile
+[INFO] |  +- org.glassfish:jakarta.el:jar:3.0.3:compile
+[INFO] |  \- org.hibernate.validator:hibernate-validator:jar:6.1.6.Final:compile
+[INFO] |     \- jakarta.validation:jakarta.validation-api:jar:2.0.2:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-thymeleaf:jar:2.3.5.RELEASE:compile
+[INFO] |  +- org.thymeleaf:thymeleaf-spring5:jar:3.0.11.RELEASE:compile
+[INFO] |  |  \- org.thymeleaf:thymeleaf:jar:3.0.11.RELEASE:compile
+[INFO] |  |     +- org.attoparser:attoparser:jar:2.0.5.RELEASE:compile
+[INFO] |  |     \- org.unbescape:unbescape:jar:1.1.6.RELEASE:compile
+[INFO] |  \- org.thymeleaf.extras:thymeleaf-extras-java8time:jar:3.0.4.RELEASE:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-test:jar:2.3.5.RELEASE:test
+[INFO] |  +- org.springframework.boot:spring-boot-test:jar:2.3.5.RELEASE:test
+[INFO] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:2.3.5.RELEASE:test
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.4.0:test
+[INFO] |  |  \- net.minidev:json-smart:jar:2.3:test
+[INFO] |  |     \- net.minidev:accessors-smart:jar:1.2:test
+[INFO] |  |        \- org.ow2.asm:asm:jar:5.0.4:test
+[INFO] |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:2.3.3:compile
+[INFO] |  |  \- jakarta.activation:jakarta.activation-api:jar:1.2.2:compile
+[INFO] |  +- org.assertj:assertj-core:jar:3.16.1:test
+[INFO] |  +- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter:jar:5.6.3:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.6.3:test
+[INFO] |  |  |  +- org.apiguardian:apiguardian-api:jar:1.1.0:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.2.0:test
+[INFO] |  |  |  \- org.junit.platform:junit-platform-commons:jar:1.6.3:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-params:jar:5.6.3:test
+[INFO] |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.6.3:test
+[INFO] |  |     \- org.junit.platform:junit-platform-engine:jar:1.6.3:test
+[INFO] |  +- org.mockito:mockito-core:jar:3.3.3:test
+[INFO] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.10.17:test
+[INFO] |  |  \- org.objenesis:objenesis:jar:2.6:test
+[INFO] |  +- org.mockito:mockito-junit-jupiter:jar:3.3.3:test
+[INFO] |  +- org.skyscreamer:jsonassert:jar:1.5.0:test
+[INFO] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[INFO] |  +- org.springframework:spring-core:jar:5.2.10.RELEASE:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:5.2.10.RELEASE:compile
+[INFO] |  +- org.springframework:spring-test:jar:5.2.10.RELEASE:test
+[INFO] |  \- org.xmlunit:xmlunit-core:jar:2.7.0:test
+[INFO] +- com.h2database:h2:jar:1.4.200:runtime
+[INFO] +- mysql:mysql-connector-java:jar:8.0.22:runtime
+[INFO] +- javax.cache:cache-api:jar:1.1.1:compile
+[INFO] +- org.ehcache:ehcache:jar:3.8.1:compile
+[INFO] |  +- org.slf4j:slf4j-api:jar:1.7.30:compile
+[INFO] |  \- org.glassfish.jaxb:jaxb-runtime:jar:2.3.3:compile
+[INFO] |     +- org.glassfish.jaxb:txw2:jar:2.3.3:compile
+[INFO] |     +- com.sun.istack:istack-commons-runtime:jar:3.0.11:compile
+[INFO] |     \- com.sun.activation:jakarta.activation:jar:1.2.2:runtime
+[INFO] +- org.webjars:webjars-locator-core:jar:0.45:compile
+[INFO] |  +- io.github.classgraph:classgraph:jar:4.8.69:compile
+[INFO] |  \- com.fasterxml.jackson.core:jackson-core:jar:2.11.3:compile
+[INFO] +- org.webjars:jquery:jar:2.2.4:compile
+[INFO] +- org.webjars:jquery-ui:jar:1.11.4:compile
+[INFO] +- org.webjars:bootstrap:jar:3.3.6:compile
+[INFO] \- org.springframework.boot:spring-boot-devtools:jar:2.3.5.RELEASE:compile (optional) 
+[INFO]    +- org.springframework.boot:spring-boot:jar:2.3.5.RELEASE:compile
+[INFO]    \- org.springframework.boot:spring-boot-autoconfigure:jar:2.3.5.RELEASE:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.074 s
+[INFO] Finished at: 2025-11-24T11:50:06+02:00
+[INFO] ------------------------------------------------------------------------
+2025-11-24T09:50:06.259Z [INFO] [MavenBuildTool] Successfully got dependency tree of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:50:06.259Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T09:50:06.259Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T09:50:06.259Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T09:50:06.259Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 8
+2025-11-24T09:50:06.260Z [INFO] validateAndUpdateTargets, targets: [object Object],[object Object]
+2025-11-24T09:50:06.260Z [INFO] validateAndUpdateTargets, targets: [object Object],[object Object], group:Spring Boot
+2025-11-24T09:50:06.260Z [WARN] No source dependencies found for Spring Framework. Skipping target dependency validation
+2025-11-24T09:50:06.260Z [INFO] validateAndUpdateTargets, targets: [object Object],[object Object], group:Spring Framework
+2025-11-24T09:50:06.260Z [WARN] No source dependencies found for Spring Security. Skipping target dependency validation
+2025-11-24T09:50:06.260Z [INFO] validateAndUpdateTargets, targets: [object Object],[object Object], group:Spring Security
+2025-11-24T09:50:06.260Z [WARN] No source dependencies found for Jakarta EE. Skipping target dependency validation
+2025-11-24T09:50:06.260Z [INFO] validateAndUpdateTargets, targets: [object Object],[object Object], group:Jakarta EE
+2025-11-24T09:50:06.260Z [WARN] No source dependencies found for JUnit. Skipping target dependency validation
+2025-11-24T09:50:06.260Z [INFO] validateAndUpdateTargets, targets: [object Object],[object Object], group:JUnit
+2025-11-24T09:50:06.260Z [INFO] validateAndUpdateTargets, targets: [object Object],[object Object], group:Java
+2025-11-24T09:50:06.260Z [INFO] validateAndUpdateTargets, userTargets: [object Object],[object Object]
+2025-11-24T09:50:06.260Z [INFO] Target Java version: 21
+2025-11-24T09:50:06.261Z [INFO] [Environment] Running command (Java 21): java -version
+openjdk version "21.0.8" 2025-07-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.8+9 (build 21.0.8+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.8+9 (build 21.0.8+9-LTS, mixed mode, sharing)
+2025-11-24T09:50:06.344Z [INFO] [JdkEnvironment] Got real Java version: 21.0.8
+2025-11-24T09:50:06.344Z [INFO] Target JDK: {"name":"java","path":"/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin","version":"21"}
+2025-11-24T09:50:06.344Z [INFO] Upgrade options: {
+  "workingBranch": "appmod/java-upgrade-20251124094651",
+  "runTests": true,
+  "target": {
+    "javaVersion": "21",
+    "dependencies": [
+      {
+        "name": "Java",
+        "groupId": "java",
+        "artifactId": "*",
+        "version": "21",
+        "recipes": [
+          {
+            "id": "org.openrewrite.java.migrate.UpgradeToJava21",
+            "name": "Upgrade to Java 21",
+            "description": "Migrate Java 8 to Java 21.",
+            "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava21",
+            "recipeLib": {
+              "groupId": "org.openrewrite.recipe",
+              "artifactId": "rewrite-migrate-java",
+              "version": "2.31.1",
+              "versionForGradle": "2.31.1"
+            }
+          }
+        ],
+        "supportedSources": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": ">=8 <21"
+          },
+          {
+            "name": "Java",
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "11",
+            "recipes": [
+              {
+                "id": "org.openrewrite.java.migrate.Java8toJava11",
+                "name": "Upgrade to Java 11",
+                "description": "Migrate Java 8 to Java 11.",
+                "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava11",
+                "recipeLib": {
+                  "groupId": "org.openrewrite.recipe",
+                  "artifactId": "rewrite-migrate-java",
+                  "version": "2.31.1",
+                  "versionForGradle": "2.31.1"
+                }
+              }
+            ],
+            "supportedSources": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": ">=8 <11"
+              }
+            ],
+            "effects": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": "11"
+              }
+            ]
+          },
+          {
+            "name": "Java",
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "17",
+            "recipes": [
+              {
+                "id": "org.openrewrite.java.migrate.UpgradeToJava17",
+                "name": "Upgrade to Java 17",
+                "description": "Migrate Java 8 to Java 17.",
+                "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava17",
+                "recipeLib": {
+                  "groupId": "org.openrewrite.recipe",
+                  "artifactId": "rewrite-migrate-java",
+                  "version": "2.31.1",
+                  "versionForGradle": "2.31.1"
+                }
+              }
+            ],
+            "supportedSources": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": ">=8 <17"
+              },
+              {
+                "name": "Java",
+                "groupId": "java",
+                "artifactId": "*",
+                "version": "11",
+                "recipes": [
+                  {
+                    "id": "org.openrewrite.java.migrate.Java8toJava11",
+                    "name": "Upgrade to Java 11",
+                    "description": "Migrate Java 8 to Java 11.",
+                    "url": "https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava11",
+                    "recipeLib": {
+                      "groupId": "org.openrewrite.recipe",
+                      "artifactId": "rewrite-migrate-java",
+                      "version": "2.31.1",
+                      "versionForGradle": "2.31.1"
+                    }
+                  }
+                ],
+                "supportedSources": [
+                  {
+                    "groupId": "java",
+                    "artifactId": "*",
+                    "version": ">=8 <11"
+                  }
+                ],
+                "effects": [
+                  {
+                    "groupId": "java",
+                    "artifactId": "*",
+                    "version": "11"
+                  }
+                ]
+              }
+            ],
+            "effects": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": "17"
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "21"
+          }
+        ]
+      },
+      {
+        "name": "Spring Boot",
+        "groupId": "org.springframework.boot",
+        "artifactId": "*",
+        "version": "3.2.x",
+        "dependencies": [
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": ">=17 <=21"
+          }
+        ],
+        "recipes": [
+          {
+            "id": "org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2",
+            "name": "Upgrade Spring Boot to 3.2",
+            "description": "Migrate low-level to Spring Boot 3.2 directly.",
+            "recipeLib": {
+              "groupId": "org.openrewrite.recipe",
+              "artifactId": "rewrite-spring",
+              "version": "5.25.1",
+              "versionForGradle": "5.23.0"
+            },
+            "url": "https://docs.openrewrite.org/recipes/java/spring/boot3/upgradespringboot_3_2"
+          }
+        ],
+        "supportedSources": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "*",
+            "version": "<=3.2.12"
+          },
+          {
+            "name": "Spring Boot",
+            "groupId": "org.springframework.boot",
+            "artifactId": "*",
+            "version": "2.7.x",
+            "dependencies": [
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": ">=8 <=21"
+              }
+            ],
+            "recipes": [
+              {
+                "id": "org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7",
+                "name": "Upgrade Spring Boot to 2.7",
+                "description": "Migrate low-level to Spring Boot 2.7 directly.",
+                "recipeLib": {
+                  "groupId": "org.openrewrite.recipe",
+                  "artifactId": "rewrite-spring",
+                  "version": "5.25.1",
+                  "versionForGradle": "5.23.0"
+                },
+                "url": "https://docs.openrewrite.org/recipes/java/spring/boot2/upgradespringboot_2_7"
+              }
+            ],
+            "supportedSources": [
+              {
+                "groupId": "org.springframework.boot",
+                "artifactId": "*",
+                "version": "<=2.7.18"
+              }
+            ],
+            "effects": [
+              {
+                "groupId": "org.springframework.boot",
+                "artifactId": "*",
+                "version": "2.7.x"
+              },
+              {
+                "groupId": "java",
+                "artifactId": "*",
+                "version": "8"
+              },
+              {
+                "groupId": "org.springframework",
+                "artifactId": "*",
+                "version": "5.3.x"
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "groupId": "org.springframework.boot",
+            "artifactId": "*",
+            "version": "3.2.x"
+          },
+          {
+            "groupId": "java",
+            "artifactId": "*",
+            "version": "17"
+          },
+          {
+            "groupId": "org.springframework",
+            "artifactId": "*",
+            "version": "6.1.x"
+          }
+        ]
+      }
+    ],
+    "jdk": {
+      "name": "java",
+      "path": "/Users/Dzmitry_Luhavy/Library/Java/JavaVirtualMachines/temurin-21.0.8/Contents/Home/bin",
+      "version": "21"
+    }
+  },
+  "guidelines": ""
+}
+2025-11-24T09:50:06.344Z [INFO] Project configuration and upgrade options initialized successfully.
+2025-11-24T09:50:06.372Z [INFO] working tree is cleaned.
+2025-11-24T09:50:06.372Z [INFO] Start prechecking...
