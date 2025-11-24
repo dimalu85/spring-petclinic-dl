@@ -1,0 +1,569 @@
+2025-11-24T11:00:48.637Z [INFO] Upgrading to: 
+- org.springframework.boot:*:3.2.x
+- java:*:21
+2025-11-24T11:00:48.637Z [INFO] Collecting recipes.
+2025-11-24T11:00:48.638Z [INFO] Collected OpenRewrite recipes:
+org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+org.openrewrite.java.migrate.UpgradeToJava21
+2025-11-24T11:00:48.638Z [INFO] Recipes collected:
+org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+org.openrewrite.java.migrate.UpgradeToJava21
+2025-11-24T11:00:48.639Z [INFO] Applying recipes:
+org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+org.openrewrite.java.migrate.UpgradeToJava21
+2025-11-24T11:00:48.639Z [INFO] [MavenBuildTool] Running OpenRewrite recipes in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T11:00:48.639Z [INFO] [MavenBuildTool] Running OpenRewrite recipes: org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2,org.openrewrite.java.migrate.UpgradeToJava21
+2025-11-24T11:00:48.639Z [INFO] [Environment] Running command (Java 8): mvnw -B org.openrewrite.maven:rewrite-maven-plugin:5.47.3:run -Drewrite.activeRecipes=org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2,org.openrewrite.java.migrate.UpgradeToJava21 -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-spring:5.25.1,org.openrewrite.recipe:rewrite-migrate-java:2.31.1
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< org.springframework.samples:spring-petclinic >------------
+[INFO] Building petclinic 2.3.0.BUILD-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> rewrite-maven-plugin:5.47.3:run (default-cli) > process-test-classes @ spring-petclinic >>>
+[INFO] 
+[INFO] --- spring-javaformat-maven-plugin:0.0.25:validate (default) @ spring-petclinic ---
+[INFO] 
+[INFO] --- maven-checkstyle-plugin:3.1.1:check (nohttp-checkstyle-validation) @ spring-petclinic ---
+[INFO] You have 0 Checkstyle violations.
+[INFO] 
+[INFO] --- jacoco-maven-plugin:0.8.5:prepare-agent (default) @ spring-petclinic ---
+[INFO] argLine set to -javaagent:/Users/Dzmitry_Luhavy/.m2/repository/org/jacoco/org.jacoco.agent/0.8.5/org.jacoco.agent-0.8.5-runtime.jar=destfile=/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/jacoco.exec
+[INFO] 
+[INFO] --- git-commit-id-plugin:3.0.1:revision (default) @ spring-petclinic ---
+[INFO] dotGitDirectory /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/.git
+[INFO] Collected git.build.user.name with value Dzmitry
+[INFO] Collected git.build.user.email with value dima.lu85@gmail.com
+[INFO] Collected git.branch with value appmod/java-upgrade-20251124105825
+[INFO] --always = true
+[INFO] --dirty = -dirty
+[INFO] --abbrev = 7
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] evalCommit is [7615395b1f07fda4fe20afa2e39928a6449524ad]
+[INFO] Collected git.commit.id.describe with value 7615395-dirty
+[INFO] Collected git.commit.id.describe-short with value 7615395-dirty
+[INFO] Collected git.commit.id with value 7615395b1f07fda4fe20afa2e39928a6449524ad
+[INFO] Collected git.commit.id.abbrev with value 7615395
+[INFO] Collected git.dirty with value true
+[INFO] Collected git.commit.user.name with value Stephane Nicoll
+[INFO] Collected git.commit.user.email with value snicoll@pivotal.io
+[INFO] Collected git.commit.message.full with value Upgrade to Spring Boot 2.3.5
+[INFO] Collected git.commit.message.short with value Upgrade to Spring Boot 2.3.5
+[INFO] Collected git.commit.time with value 2020-11-06T09:30:48+0200
+[INFO] Collected git.remote.origin.url with value https://github.com/dimalu85/spring-petclinic-dl.git
+[INFO] Collected git.tags with value 
+[INFO] evalCommit is [7615395b1f07fda4fe20afa2e39928a6449524ad]
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] Collected git.closest.tag.name with value 
+[INFO] evalCommit is [7615395b1f07fda4fe20afa2e39928a6449524ad]
+[INFO] Tag refs [[]]
+[INFO] Created map: [{}]
+[INFO] Collected git.closest.tag.commit.count with value 
+[INFO] Collected git.total.commit.count with value 719
+[INFO] Collected git.local.branch.ahead with value NO_REMOTE
+[INFO] Collected git.local.branch.behind with value NO_REMOTE
+[INFO] Collected git.build.time with value 2025-11-24T13:00:54+0200
+[INFO] Collected git.build.version with value 2.3.0.BUILD-SNAPSHOT
+[INFO] Collected git.build.host with value EPLTVILW0315
+[INFO] including property git.build.user.email in results
+[INFO] including property git.build.host in results
+[INFO] including property git.dirty in results
+[INFO] including property git.local.branch.behind in results
+[INFO] including property git.remote.origin.url in results
+[INFO] including property git.closest.tag.name in results
+[INFO] including property git.local.branch.ahead in results
+[INFO] including property git.total.commit.count in results
+[INFO] including property git.commit.id.describe-short in results
+[INFO] including property git.commit.user.email in results
+[INFO] including property git.commit.time in results
+[INFO] including property git.commit.message.full in results
+[INFO] including property git.build.version in results
+[INFO] including property git.commit.message.short in results
+[INFO] including property git.commit.id.abbrev in results
+[INFO] including property git.branch in results
+[INFO] including property git.build.user.name in results
+[INFO] including property git.closest.tag.commit.count in results
+[INFO] including property git.commit.id.describe in results
+[INFO] including property git.commit.id in results
+[INFO] including property git.tags in results
+[INFO] including property git.build.time in results
+[INFO] including property git.commit.user.name in results
+[INFO] Writing properties file to [/Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/classes/git.properties] (for module petclinic)...
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:2.3.5.RELEASE:build-info (default) @ spring-petclinic ---
+[INFO] 
+[INFO] --- maven-resources-plugin:3.1.0:resources (default-resources) @ spring-petclinic ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 2 resources
+[INFO] Copying 39 resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:compile (default-compile) @ spring-petclinic ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 25 source files to /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/classes
+[INFO] 
+[INFO] --- maven-resources-plugin:3.1.0:testResources (default-testResources) @ spring-petclinic ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/test/resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.8.1:testCompile (default-testCompile) @ spring-petclinic ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 11 source files to /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/target/test-classes
+[INFO] 
+[INFO] <<< rewrite-maven-plugin:5.47.3:run (default-cli) < process-test-classes @ spring-petclinic <<<
+[INFO] 
+[INFO] 
+[INFO] --- rewrite-maven-plugin:5.47.3:run (default-cli) @ spring-petclinic ---
+[INFO] Using active recipe(s) [org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2, org.openrewrite.java.migrate.UpgradeToJava21]
+[INFO] Using active styles(s) []
+[INFO] Validating active recipes...
+[WARNING] This Gauge has been already registered (MeterId{name='cache.size', tags=[tag(cache=Maven POMs - default)]}), the Gauge registration will be ignored. Note that subsequent logs will be logged at debug level.
+[INFO] Project [petclinic] Resolving Poms...
+[INFO] Project [petclinic] Parsing source files
+[INFO] Running recipe(s)...
+[WARNING] Changes have been made to pom.xml by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.MigrateHibernateConstraintsToJavax
+[WARNING]                                                     org.openrewrite.java.spring.boot2.MaybeAddJavaxValidationApi
+[WARNING]                                                         org.openrewrite.java.dependencies.AddDependency: {groupId=javax.validation, artifactId=validation-api, version=2.x, onlyIfUsing=javax.validation.constraints.*}
+[WARNING]                                     org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.3.x}
+[WARNING]                                 org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.4.x}
+[WARNING]                                 org.openrewrite.maven.RemoveExclusion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-test, exclusionGroupId=org.junit.vintage, exclusionArtifactId=junit-vintage-engine}
+[WARNING]                             org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.5.x}
+[WARNING]                             org.openrewrite.java.dependencies.ChangeDependency: {oldGroupId=mysql, oldArtifactId=mysql-connector-java, newGroupId=com.mysql, newArtifactId=mysql-connector-j, newVersion=8.0.x}
+[WARNING]                         org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.6.x}
+[WARNING]                     org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=2.7.x}
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeToJava8
+[WARNING]                             org.openrewrite.java.migrate.UpgradeToJava7
+[WARNING]                                 org.openrewrite.java.migrate.UpgradeToJava6
+[WARNING]                                     org.openrewrite.java.migrate.JREWrapperInterface
+[WARNING]                                         org.openrewrite.java.migrate.jacoco.UpgradeJaCoCo
+[WARNING]                                             org.openrewrite.maven.UpgradePluginVersion: {groupId=org.jacoco, artifactId=jacoco-maven-plugin, newVersion=0.8.x}
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                                 org.openrewrite.java.migrate.maven.UpdateMavenProjectPropertyJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                             org.openrewrite.java.migrate.maven.UpdateMavenProjectPropertyJavaVersion: {version=17}
+[WARNING]                     org.openrewrite.java.migrate.UpgradePluginsForJava17
+[WARNING]                         org.openrewrite.maven.UpgradePluginVersion: {groupId=org.apache.maven.plugins, artifactId=maven-checkstyle-plugin, newVersion=3.x}
+[WARNING]                 org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=3.0.x}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.dependencies.ChangeDependency: {oldGroupId=javax.validation, oldArtifactId=validation-api, newGroupId=jakarta.validation, newArtifactId=jakarta.validation-api, newVersion=latest.release}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.EhcacheJavaxToJakarta
+[WARNING]                         org.openrewrite.maven.ChangeDependencyClassifier: {groupId=org.ehcache, artifactId=ehcache, newClassifier=jakarta}
+[WARNING]                 org.openrewrite.hibernate.MigrateToHibernate61
+[WARNING]                     org.openrewrite.hibernate.MigrateToHibernate60
+[WARNING]                         org.openrewrite.hibernate.MigrateToHibernateDependencies60
+[WARNING]                             org.openrewrite.java.dependencies.AddDependency: {groupId=jakarta.xml.bind, artifactId=jakarta.xml.bind-api, version=3.0.x, onlyIfUsing=javax.xml.bind..*, acceptTransitive=true}
+[WARNING]             org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=3.1.x}
+[WARNING]         org.openrewrite.maven.UpgradeParentVersion: {groupId=org.springframework.boot, artifactId=spring-boot-starter-parent, newVersion=3.2.x}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING]                     org.openrewrite.java.migrate.maven.UpdateMavenProjectPropertyJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/vet/Vet.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxXmlBindMigrationToJakartaXmlBind
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.xml.bind, newPackageName=jakarta.xml.bind, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/vet/Specialty.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/vet/Vets.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxXmlBindMigrationToJakartaXmlBind
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.xml.bind, newPackageName=jakarta.xml.bind, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/Pet.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/VisitController.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.ImplicitWebAnnotationNames
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.NoAutowiredOnConstructor
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.ImplicitWebAnnotationNames
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/PetController.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.ImplicitWebAnnotationNames
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/Owner.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/owner/PetType.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/visit/Visit.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_3
+[WARNING]                                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_2
+[WARNING]                                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_1
+[WARNING]                                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_0
+[WARNING]                                                 org.openrewrite.java.spring.boot2.SpringBoot2BestPractices
+[WARNING]                                                     org.openrewrite.java.spring.framework.BeanMethodsNotPublic
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/model/Person.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxPersistenceToJakartaPersistence
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.persistence, newPackageName=jakarta.persistence, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/main/resources/application.properties by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_4
+[WARNING]                                 org.openrewrite.java.spring.boot2.SpringBootProperties_2_4
+[WARNING]                                     org.openrewrite.java.spring.ChangeSpringPropertyKey: {oldPropertyKey=spring.resources.cache.cachecontrol.max-age, newPropertyKey=spring.web.resources.cache.cachecontrol.max-age}
+[WARNING]                             org.openrewrite.java.spring.boot2.SpringBootProperties_2_5
+[WARNING]                                 org.openrewrite.java.spring.ChangeSpringPropertyKey: {oldPropertyKey=spring.datasource.data, newPropertyKey=spring.sql.init.data-locations}
+[WARNING]                                 org.openrewrite.java.spring.ChangeSpringPropertyKey: {oldPropertyKey=spring.datasource.schema, newPropertyKey=spring.sql.init.schema-locations}
+[WARNING] Changes have been made to src/main/resources/application-mysql.properties by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_7
+[WARNING]                     org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_6
+[WARNING]                         org.openrewrite.java.spring.boot2.UpgradeSpringBoot_2_5
+[WARNING]                             org.openrewrite.java.spring.boot2.SpringBootProperties_2_5
+[WARNING]                                 org.openrewrite.java.spring.ChangeSpringPropertyKey: {oldPropertyKey=spring.datasource.initialization-mode, newPropertyKey=spring.sql.init.mode}
+[WARNING] Changes have been made to src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING]             org.openrewrite.java.migrate.util.SequencedCollection
+[WARNING]                 org.openrewrite.java.migrate.util.ListFirstAndLast
+[WARNING] Changes have been made to src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]                 org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
+[WARNING]                     org.openrewrite.java.migrate.jakarta.JavaxValidationMigrationToJakartaValidation
+[WARNING]                         org.openrewrite.java.ChangePackage: {oldPackageName=javax.validation, newPackageName=jakarta.validation, recursive=true}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING] Changes have been made to src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java by:
+[WARNING]     org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_2
+[WARNING]         org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_1
+[WARNING]             org.openrewrite.java.spring.boot3.UpgradeSpringBoot_3_0
+[WARNING]                 org.openrewrite.java.migrate.UpgradeToJava17
+[WARNING]                     org.openrewrite.java.migrate.Java8toJava11
+[WARNING]                         org.openrewrite.java.migrate.UpgradeBuildToJava11
+[WARNING]                             org.openrewrite.java.migrate.UpgradeJavaVersion: {version=11}
+[WARNING]                     org.openrewrite.java.migrate.UpgradeBuildToJava17
+[WARNING]                         org.openrewrite.java.migrate.UpgradeJavaVersion: {version=17}
+[WARNING]         org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]             org.openrewrite.java.migrate.UpgradeBuildToJava21
+[WARNING]                 org.openrewrite.java.migrate.UpgradeJavaVersion: {version=21}
+[WARNING]             org.openrewrite.java.migrate.util.SequencedCollection
+[WARNING]                 org.openrewrite.java.migrate.util.ListFirstAndLast
+[WARNING] Changes have been made to .mvn/wrapper/MavenWrapperDownloader.java by:
+[WARNING]     org.openrewrite.java.migrate.UpgradeToJava21
+[WARNING]         org.openrewrite.java.migrate.net.URLConstructorsToURIRecipes
+[WARNING]             org.openrewrite.java.migrate.net.URLConstructorsToURIRecipes$URLSingleArgumentConstructorRecipe
+[WARNING] Please review and commit the results.
+[WARNING] Estimate time saved: 45m
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  50.809 s
+[INFO] Finished at: 2025-11-24T13:01:40+02:00
+[INFO] ------------------------------------------------------------------------
+2025-11-24T11:01:40.921Z [INFO] [MavenBuildTool] Cleaning up/Notifying after OpenRewrite success.
+2025-11-24T11:01:40.921Z [INFO] [MavenBuildTool] Notifying Maven config changed.
+2025-11-24T11:01:40.921Z [INFO] [BaseBuildTool] Firing config modified event for mvnw, sleeping for 5 seconds
+2025-11-24T11:01:40.922Z [INFO] [Environment] Running command (Java 8): mvnw --version
+Apache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)
+Maven home: /Users/Dzmitry_Luhavy/.m2/wrapper/dists/apache-maven-3.6.3-bin/1iopthnavndlasol9gbrbg6bf2/apache-maven-3.6.3
+Java version: 1.8.0_472, vendor: Temurin, runtime: /Users/Dzmitry_Luhavy/.jdk/jdk-8/Contents/Home/jre
+Default locale: en_US, platform encoding: UTF-8
+OS name: "mac os x", version: "15.7.2", arch: "x86_64", family: "mac"
+2025-11-24T11:01:41.371Z [INFO] [BaseBuildTool] New version of mvnw: 3.6.3 -> 3.6.3
+2025-11-24T11:01:41.371Z [INFO] [MavenBuildTool] Getting Java version of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl from pom.xml
+2025-11-24T11:01:41.371Z [INFO] [MavenBuildTool] Searching for pom.xml files in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl
+2025-11-24T11:01:41.371Z [INFO] [MavenBuildTool] Found pom.xml files: /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml
+2025-11-24T11:01:41.372Z [INFO] [MavenBuildTool] Java version found in /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/pom.xml: 21
+2025-11-24T11:01:41.372Z [INFO] [BaseBuildTool] Notifying Java version/Config change: '21' || '21'
+2025-11-24T11:01:41.372Z [INFO] Recipes applied successfully.
+2025-11-24T11:01:41.372Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T11:01:41.372Z [INFO] [Environment] Running command (Java 21): mvnw clean -q -B -fn
+2025-11-24T11:01:41.973Z [INFO] [Task.commitChanges](7.1): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Upgrade project to use `Spring Boot 3.2.x`, `Java 21` using openrewrite.

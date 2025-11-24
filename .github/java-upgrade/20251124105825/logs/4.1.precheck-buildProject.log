@@ -1,0 +1,227 @@
+2025-11-24T10:58:54.874Z [INFO] [MavenBuildTool] Getting build errors of /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:58:54.875Z [INFO] [Environment] Running command (Java 8): mvnw clean test-compile -q -B -fn
+[WARNING] Error injecting: ro.isdc.wro.maven.plugin.Wro4jMojo
+java.lang.TypeNotPresentException: Type ro.isdc.wro.maven.plugin.Wro4jMojo not present
+    at org.eclipse.sisu.space.URLClassSpace.loadClass (URLClassSpace.java:147)
+    at org.eclipse.sisu.space.NamedClass.load (NamedClass.java:46)
+    at org.eclipse.sisu.space.AbstractDeferredClass.get (AbstractDeferredClass.java:48)
+    at com.google.inject.internal.ProviderInternalFactory.provision (ProviderInternalFactory.java:85)
+    at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision (InternalFactoryToInitializableAdapter.java:57)
+    at com.google.inject.internal.ProviderInternalFactory$1.call (ProviderInternalFactory.java:66)
+    at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:112)
+    at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:127)
+    at com.google.inject.internal.ProvisionListenerStackCallback.provision (ProvisionListenerStackCallback.java:66)
+    at com.google.inject.internal.ProviderInternalFactory.circularGet (ProviderInternalFactory.java:61)
+    at com.google.inject.internal.InternalFactoryToInitializableAdapter.get (InternalFactoryToInitializableAdapter.java:47)
+    at com.google.inject.internal.InjectorImpl$1.get (InjectorImpl.java:1050)
+    at org.eclipse.sisu.inject.Guice4$1.get (Guice4.java:162)
+    at org.eclipse.sisu.inject.LazyBeanEntry.getValue (LazyBeanEntry.java:81)
+    at org.eclipse.sisu.plexus.LazyPlexusBean.getValue (LazyPlexusBean.java:51)
+    at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:263)
+    at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:255)
+    at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo (DefaultMavenPluginManager.java:520)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:124)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:210)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:957)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:289)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:193)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:498)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:282)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:225)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:406)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:347)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:498)
+    at org.apache.maven.wrapper.BootstrapMainStarter.start (BootstrapMainStarter.java:39)
+    at org.apache.maven.wrapper.WrapperExecutor.execute (WrapperExecutor.java:122)
+    at org.apache.maven.wrapper.MavenWrapperMain.main (MavenWrapperMain.java:61)
+Caused by: java.lang.UnsupportedClassVersionError: ro/isdc/wro/maven/plugin/Wro4jMojo has been compiled by a more recent version of the Java Runtime (class file version 53.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+    at java.lang.ClassLoader.defineClass1 (Native Method)
+    at java.lang.ClassLoader.defineClass (ClassLoader.java:756)
+    at java.security.SecureClassLoader.defineClass (SecureClassLoader.java:142)
+    at java.net.URLClassLoader.defineClass (URLClassLoader.java:473)
+    at java.net.URLClassLoader.access$100 (URLClassLoader.java:74)
+    at java.net.URLClassLoader$1.run (URLClassLoader.java:369)
+    at java.net.URLClassLoader$1.run (URLClassLoader.java:363)
+    at java.security.AccessController.doPrivileged (Native Method)
+    at java.net.URLClassLoader.findClass (URLClassLoader.java:362)
+    at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClassFromSelf (ClassRealm.java:425)
+    at org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy.loadClass (SelfFirstStrategy.java:42)
+    at org.codehaus.plexus.classworlds.realm.ClassRealm.unsynchronizedLoadClass (ClassRealm.java:271)
+    at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClass (ClassRealm.java:247)
+    at org.codehaus.plexus.classworlds.realm.ClassRealm.loadClass (ClassRealm.java:239)
+    at org.eclipse.sisu.space.URLClassSpace.loadClass (URLClassSpace.java:139)
+    at org.eclipse.sisu.space.NamedClass.load (NamedClass.java:46)
+    at org.eclipse.sisu.space.AbstractDeferredClass.get (AbstractDeferredClass.java:48)
+    at com.google.inject.internal.ProviderInternalFactory.provision (ProviderInternalFactory.java:85)
+    at com.google.inject.internal.InternalFactoryToInitializableAdapter.provision (InternalFactoryToInitializableAdapter.java:57)
+    at com.google.inject.internal.ProviderInternalFactory$1.call (ProviderInternalFactory.java:66)
+    at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:112)
+    at com.google.inject.internal.ProvisionListenerStackCallback$Provision.provision (ProvisionListenerStackCallback.java:127)
+    at com.google.inject.internal.ProvisionListenerStackCallback.provision (ProvisionListenerStackCallback.java:66)
+    at com.google.inject.internal.ProviderInternalFactory.circularGet (ProviderInternalFactory.java:61)
+    at com.google.inject.internal.InternalFactoryToInitializableAdapter.get (InternalFactoryToInitializableAdapter.java:47)
+    at com.google.inject.internal.InjectorImpl$1.get (InjectorImpl.java:1050)
+    at org.eclipse.sisu.inject.Guice4$1.get (Guice4.java:162)
+    at org.eclipse.sisu.inject.LazyBeanEntry.getValue (LazyBeanEntry.java:81)
+    at org.eclipse.sisu.plexus.LazyPlexusBean.getValue (LazyPlexusBean.java:51)
+    at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:263)
+    at org.codehaus.plexus.DefaultPlexusContainer.lookup (DefaultPlexusContainer.java:255)
+    at org.apache.maven.plugin.internal.DefaultMavenPluginManager.getConfiguredMojo (DefaultMavenPluginManager.java:520)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:124)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:210)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:156)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:148)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:117)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:81)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:56)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:128)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:305)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:192)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:105)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:957)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:289)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:193)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:498)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:282)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:225)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:406)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:347)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0 (Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke (NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke (DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke (Method.java:498)
+    at org.apache.maven.wrapper.BootstrapMainStarter.start (BootstrapMainStarter.java:39)
+    at org.apache.maven.wrapper.WrapperExecutor.execute (WrapperExecutor.java:122)
+    at org.apache.maven.wrapper.MavenWrapperMain.main (MavenWrapperMain.java:61)
+[ERROR] Failed to execute goal ro.isdc.wro4j:wro4j-maven-plugin:1.9.0:run (default) on project spring-petclinic: Execution default of goal ro.isdc.wro4j:wro4j-maven-plugin:1.9.0:run failed: Unable to load the mojo 'run' in the plugin 'ro.isdc.wro4j:wro4j-maven-plugin:1.9.0' due to an API incompatibility: org.codehaus.plexus.component.repository.exception.ComponentLookupException: ro/isdc/wro/maven/plugin/Wro4jMojo has been compiled by a more recent version of the Java Runtime (class file version 53.0), this version of the Java Runtime only recognizes class file versions up to 52.0
+[ERROR] -----------------------------------------------------
+[ERROR] realm =    plugin>ro.isdc.wro4j:wro4j-maven-plugin:1.9.0
+[ERROR] strategy = org.codehaus.plexus.classworlds.strategy.SelfFirstStrategy
+[ERROR] urls[0] = file:/Users/Dzmitry_Luhavy/.m2/repository/ro/isdc/wro4j/wro4j-maven-plugin/1.9.0/wro4j-maven-plugin-1.9.0.jar
+[ERROR] urls[1] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/bootstrap/3.3.6/bootstrap-3.3.6.jar
+[ERROR] urls[2] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/jquery/1.11.1/jquery-1.11.1.jar
+[ERROR] urls[3] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/mockito/mockito-core/3.3.3/mockito-core-3.3.3.jar
+[ERROR] urls[4] = file:/Users/Dzmitry_Luhavy/.m2/repository/net/bytebuddy/byte-buddy/1.10.5/byte-buddy-1.10.5.jar
+[ERROR] urls[5] = file:/Users/Dzmitry_Luhavy/.m2/repository/net/bytebuddy/byte-buddy-agent/1.10.5/byte-buddy-agent-1.10.5.jar
+[ERROR] urls[6] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/objenesis/objenesis/2.6/objenesis-2.6.jar
+[ERROR] urls[7] = file:/Users/Dzmitry_Luhavy/.m2/repository/ro/isdc/wro4j/wro4j-core/1.9.0/wro4j-core-1.9.0.jar
+[ERROR] urls[8] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/apache/commons/commons-lang3/3.9/commons-lang3-3.9.jar
+[ERROR] urls[9] = file:/Users/Dzmitry_Luhavy/.m2/repository/commons-io/commons-io/2.6/commons-io-2.6.jar
+[ERROR] urls[10] = file:/Users/Dzmitry_Luhavy/.m2/repository/ro/isdc/wro4j/wro4j-extensions/1.9.0/wro4j-extensions-1.9.0.jar
+[ERROR] urls[11] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/mozilla/rhino/1.7.7.1/rhino-1.7.7.1.jar
+[ERROR] urls[12] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/darrinholst/sass-java-gems/3.4.20.0/sass-java-gems-3.4.20.0.jar
+[ERROR] urls[13] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/lltyk/dojo-shrinksafe/1.7.2/dojo-shrinksafe-1.7.2.jar
+[ERROR] urls[14] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/sommeri/less4j/1.17.2/less4j-1.17.2.jar
+[ERROR] urls[15] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/antlr/antlr-runtime/3.5.2/antlr-runtime-3.5.2.jar
+[ERROR] urls[16] = file:/Users/Dzmitry_Luhavy/.m2/repository/commons-beanutils/commons-beanutils/1.8.3/commons-beanutils-1.8.3.jar
+[ERROR] urls[17] = file:/Users/Dzmitry_Luhavy/.m2/repository/commons-logging/commons-logging/1.1.1/commons-logging-1.1.1.jar
+[ERROR] urls[18] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/protobuf/protobuf-java/2.5.0/protobuf-java-2.5.0.jar
+[ERROR] urls[19] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/code/gson/gson/2.8.6/gson-2.8.6.jar
+[ERROR] urls[20] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/javascript/closure-compiler/v20200112/closure-compiler-v20200112.jar
+[ERROR] urls[21] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/javascript/closure-compiler-externs/v20200112/closure-compiler-externs-v20200112.jar
+[ERROR] urls[22] = file:/Users/Dzmitry_Luhavy/.m2/repository/args4j/args4j/2.0.26/args4j-2.0.26.jar
+[ERROR] urls[23] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/errorprone/error_prone_annotations/2.3.1/error_prone_annotations-2.3.1.jar
+[ERROR] urls[24] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/guava/guava/25.1-jre/guava-25.1-jre.jar
+[ERROR] urls[25] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/checkerframework/checker-qual/2.0.0/checker-qual-2.0.0.jar
+[ERROR] urls[26] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar
+[ERROR] urls[27] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar
+[ERROR] urls[28] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/code/findbugs/jsr305/3.0.1/jsr305-3.0.1.jar
+[ERROR] urls[29] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/jsinterop/jsinterop-annotations/1.0.2/jsinterop-annotations-1.0.2.jar
+[ERROR] urls[30] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/jsinterop/base/1.0.0/base-1.0.0.jar
+[ERROR] urls[31] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/elemental2/elemental2-core/1.0.0-RC1/elemental2-core-1.0.0-RC1.jar
+[ERROR] urls[32] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/re2j/re2j/1.3/re2j-1.3.jar
+[ERROR] urls[33] = file:/Users/Dzmitry_Luhavy/.m2/repository/nz/co/edmi/bourbon-gem-jar/2.1.0/bourbon-gem-jar-2.1.0.jar
+[ERROR] urls[34] = file:/Users/Dzmitry_Luhavy/.m2/repository/me/n4u/sass/sass-gems/3.1.19/sass-gems-3.1.19.jar
+[ERROR] urls[35] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar
+[ERROR] urls[36] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/apache/commons/commons-pool2/2.8.0/commons-pool2-2.8.0.jar
+[ERROR] urls[37] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/codehaus/groovy/groovy/2.5.9/groovy-2.5.9.jar
+[ERROR] urls[38] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/jruby/jruby-core/9.2.9.0/jruby-core-9.2.9.0.jar
+[ERROR] urls[39] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/jnr/jnr-netdb/1.1.6/jnr-netdb-1.1.6.jar
+[ERROR] urls[40] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/jnr/jnr-enxio/0.23/jnr-enxio-0.23.jar
+[ERROR] urls[41] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/jnr/jnr-unixsocket/0.24/jnr-unixsocket-0.24.jar
+[ERROR] urls[42] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/jnr/jnr-posix/3.0.51/jnr-posix-3.0.51.jar
+[ERROR] urls[43] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/jnr/jnr-constants/0.9.14/jnr-constants-0.9.14.jar
+[ERROR] urls[44] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/jnr/jffi/1.2.22/jffi-1.2.22.jar
+[ERROR] urls[45] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/github/jnr/jffi/1.2.22/jffi-1.2.22-native.jar
+[ERROR] urls[46] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/jruby/joni/joni/2.1.30/joni-2.1.30.jar
+[ERROR] urls[47] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/jruby/jcodings/jcodings/1.0.45/jcodings-1.0.45.jar
+[ERROR] urls[48] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/jruby/dirgra/0.3/dirgra-0.3.jar
+[ERROR] urls[49] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/headius/invokebinder/1.11/invokebinder-1.11.jar
+[ERROR] urls[50] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/headius/options/1.4/options-1.4.jar
+[ERROR] urls[51] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/jcraft/jzlib/1.1.3/jzlib-1.1.3.jar
+[ERROR] urls[52] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/martiansoftware/nailgun-server/0.9.1/nailgun-server-0.9.1.jar
+[ERROR] urls[53] = file:/Users/Dzmitry_Luhavy/.m2/repository/joda-time/joda-time/2.10.5/joda-time-2.10.5.jar
+[ERROR] urls[54] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/headius/backport9/1.3/backport9-1.3.jar
+[ERROR] urls[55] = file:/Users/Dzmitry_Luhavy/.m2/repository/javax/annotation/javax.annotation-api/1.3.1/javax.annotation-api-1.3.1.jar
+[ERROR] urls[56] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/jruby/jruby-stdlib/9.2.9.0/jruby-stdlib-9.2.9.0.jar
+[ERROR] urls[57] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/springframework/spring-context/5.2.3.RELEASE/spring-context-5.2.3.RELEASE.jar
+[ERROR] urls[58] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/springframework/spring-aop/5.2.3.RELEASE/spring-aop-5.2.3.RELEASE.jar
+[ERROR] urls[59] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/springframework/spring-beans/5.2.3.RELEASE/spring-beans-5.2.3.RELEASE.jar
+[ERROR] urls[60] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/springframework/spring-core/5.2.3.RELEASE/spring-core-5.2.3.RELEASE.jar
+[ERROR] urls[61] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/springframework/spring-jcl/5.2.3.RELEASE/spring-jcl-5.2.3.RELEASE.jar
+[ERROR] urls[62] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/springframework/spring-expression/5.2.3.RELEASE/spring-expression-5.2.3.RELEASE.jar
+[ERROR] urls[63] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/springframework/spring-web/5.2.3.RELEASE/spring-web-5.2.3.RELEASE.jar
+[ERROR] urls[64] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/webjars-locator/0.38/webjars-locator-0.38.jar
+[ERROR] urls[65] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/webjars-locator-core/0.43/webjars-locator-core-0.43.jar
+[ERROR] urls[66] = file:/Users/Dzmitry_Luhavy/.m2/repository/io/github/classgraph/classgraph/4.8.53/classgraph-4.8.53.jar
+[ERROR] urls[67] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.0/jackson-core-2.10.0.jar
+[ERROR] urls[68] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.9.10.1/jackson-databind-2.9.10.1.jar
+[ERROR] urls[69] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.9.10/jackson-annotations-2.9.10.jar
+[ERROR] urls[70] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/coffee-script/1.11.0/coffee-script-1.11.0.jar
+[ERROR] urls[71] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/emberjs/1.9.0-1/emberjs-1.9.0-1.jar
+[ERROR] urls[72] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/envjs/1.2/envjs-1.2.jar
+[ERROR] urls[73] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/handlebars/3.0.3/handlebars-3.0.3.jar
+[ERROR] urls[74] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/jshint/2.6.3-2/jshint-2.6.3-2.jar
+[ERROR] urls[75] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/jslint/20140708-394bf29/jslint-20140708-394bf29.jar
+[ERROR] urls[76] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/json2/20140204/json2-20140204.jar
+[ERROR] urls[77] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/webjars/less/1.3.3/less-1.3.3.jar
+[ERROR] urls[78] = file:/Users/Dzmitry_Luhavy/.m2/repository/javax/servlet/javax.servlet-api/4.0.1/javax.servlet-api-4.0.1.jar
+[ERROR] urls[79] = file:/Users/Dzmitry_Luhavy/.m2/repository/javax/enterprise/cdi-api/1.0/cdi-api-1.0.jar
+[ERROR] urls[80] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/codehaus/plexus/plexus-utils/3.2.1/plexus-utils-3.2.1.jar
+[ERROR] urls[81] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/codehaus/plexus/plexus-interpolation/1.25/plexus-interpolation-1.25.jar
+[ERROR] urls[82] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/sonatype/plexus/plexus-sec-dispatcher/1.4/plexus-sec-dispatcher-1.4.jar
+[ERROR] urls[83] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/sonatype/plexus/plexus-cipher/1.4/plexus-cipher-1.4.jar
+[ERROR] urls[84] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/apache/maven/maven-builder-support/3.6.3/maven-builder-support-3.6.3.jar
+[ERROR] urls[85] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar
+[ERROR] urls[86] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/apache/maven/shared/maven-shared-utils/3.2.1/maven-shared-utils-3.2.1.jar
+[ERROR] urls[87] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/eclipse/sisu/org.eclipse.sisu.inject/0.3.4/org.eclipse.sisu.inject-0.3.4.jar
+[ERROR] urls[88] = file:/Users/Dzmitry_Luhavy/.m2/repository/com/google/inject/guice/4.2.1/guice-4.2.1-no_aop.jar
+[ERROR] urls[89] = file:/Users/Dzmitry_Luhavy/.m2/repository/aopalliance/aopalliance/1.0/aopalliance-1.0.jar
+[ERROR] urls[90] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/codehaus/plexus/plexus-component-annotations/2.1.0/plexus-component-annotations-2.1.0.jar
+[ERROR] urls[91] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/sonatype/plexus/plexus-build-api/0.0.7/plexus-build-api-0.0.7.jar
+[ERROR] urls[92] = file:/Users/Dzmitry_Luhavy/.m2/repository/org/slf4j/slf4j-log4j12/1.7.30/slf4j-log4j12-1.7.30.jar
+[ERROR] urls[93] = file:/Users/Dzmitry_Luhavy/.m2/repository/log4j/log4j/1.2.17/log4j-1.2.17.jar
+[ERROR] Number of foreign imports: 1
+[ERROR] import: Entry[import  from realm ClassRealm[maven.api, parent: null]]
+[ERROR] 
+[ERROR] -----------------------------------------------------
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginContainerException
+2025-11-24T10:59:02.000Z [INFO] [MavenBuildTool] parsing compilation errors.
+2025-11-24T10:59:02.000Z [INFO] [BaseBuildTool] Found 1 modules: .
+2025-11-24T10:59:02.002Z [INFO] [BaseBuildTool] Finish counting Java and class files
+2025-11-24T10:59:02.002Z [INFO] [MavenBuildTool] Cleaning /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl using Maven
+2025-11-24T10:59:02.002Z [INFO] [Environment] Running command (Java 8): mvnw clean -q -B -fn

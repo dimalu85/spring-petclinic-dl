@@ -1,0 +1,107 @@
+2025-11-24T11:00:07.661Z [INFO] getting CVEs for dependencies:
+ - org.springframework.boot:spring-boot-starter-actuator:2.3.5.RELEASE
+  - org.springframework.boot:spring-boot-starter-cache:2.3.5.RELEASE
+  - org.springframework.boot:spring-boot-starter-data-jpa:2.3.5.RELEASE
+  - org.springframework.boot:spring-boot-starter-web:2.3.5.RELEASE
+  - org.springframework.boot:spring-boot-starter-validation:2.3.5.RELEASE
+  - org.springframework.boot:spring-boot-starter-thymeleaf:2.3.5.RELEASE
+  - org.springframework.boot:spring-boot-starter-test:2.3.5.RELEASE
+  - com.h2database:h2:1.4.200
+  - mysql:mysql-connector-java:8.0.22
+  - javax.cache:cache-api:1.1.1
+  - org.ehcache:ehcache:3.8.1
+  - org.webjars:webjars-locator-core:0.45
+  - org.webjars:jquery:2.2.4
+  - org.webjars:jquery-ui:1.11.4
+  - org.webjars:bootstrap:3.3.6
+  - org.springframework.boot:spring-boot-devtools:2.3.5.RELEASE
+  - java:*:8...
+2025-11-24T11:00:07.661Z [INFO] getting gitHub access token...
+2025-11-24T11:00:07.662Z [INFO] Processing batch 1/1, size: 17
+2025-11-24T11:00:07.662Z [INFO] listing CVEs from GithHub for dependencies [
+  {
+    "name": "org.springframework.boot:spring-boot-starter-actuator",
+    "version": "2.3.5.RELEASE"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-cache",
+    "version": "2.3.5.RELEASE"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-data-jpa",
+    "version": "2.3.5.RELEASE"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-web",
+    "version": "2.3.5.RELEASE"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-validation",
+    "version": "2.3.5.RELEASE"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-thymeleaf",
+    "version": "2.3.5.RELEASE"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-test",
+    "version": "2.3.5.RELEASE"
+  },
+  {
+    "name": "com.h2database:h2",
+    "version": "1.4.200"
+  },
+  {
+    "name": "mysql:mysql-connector-java",
+    "version": "8.0.22"
+  },
+  {
+    "name": "javax.cache:cache-api",
+    "version": "1.1.1"
+  },
+  {
+    "name": "org.ehcache:ehcache",
+    "version": "3.8.1"
+  },
+  {
+    "name": "org.webjars:webjars-locator-core",
+    "version": "0.45"
+  },
+  {
+    "name": "org.webjars:jquery",
+    "version": "2.2.4"
+  },
+  {
+    "name": "org.webjars:jquery-ui",
+    "version": "1.11.4"
+  },
+  {
+    "name": "org.webjars:bootstrap",
+    "version": "3.3.6"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-devtools",
+    "version": "2.3.5.RELEASE"
+  },
+  {
+    "name": "java:*",
+    "version": "8"
+  }
+]
+2025-11-24T11:00:08.236Z [INFO] found 14 CVEs for dependencies
+2025-11-24T11:00:08.236Z [INFO] grouping CVEs and finding min patched version by dep...
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 2.5.12, maxPatchedVersion undefined.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 2.0.202, maxPatchedVersion undefined.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 2.0.206, maxPatchedVersion 2.0.202.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 2.1.210, maxPatchedVersion 2.0.206.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 2.2.220, maxPatchedVersion 2.1.210.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 8.0.28, maxPatchedVersion undefined.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 8.0.27, maxPatchedVersion 8.0.28.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion null, maxPatchedVersion 8.0.28.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 4.1.2, maxPatchedVersion undefined.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 3.4.0, maxPatchedVersion 4.1.2.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 3.4.0, maxPatchedVersion 4.1.2.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 3.4.0, maxPatchedVersion 4.1.2.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 3.4.1, maxPatchedVersion 4.1.2.
+2025-11-24T11:00:08.237Z [INFO] new patchedVersion 4.1.2, maxPatchedVersion 4.1.2.
+2025-11-24T11:00:08.238Z [INFO] done getting 4 CVEs for 17 dependencies
