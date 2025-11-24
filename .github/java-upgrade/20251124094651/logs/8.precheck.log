@@ -1,0 +1,715 @@
+2025-11-24T09:53:12.142Z [INFO] Prechecking project spring-petclinic-dl...
+2025-11-24T09:53:12.142Z [INFO] Prechecking build status...
+2025-11-24T09:53:23.032Z [INFO] Prechecking CVEs...
+2025-11-24T09:53:23.635Z [INFO] Prechecking tests...
+2025-11-24T09:53:23.635Z [INFO] Run tests before upgrading...
+2025-11-24T09:53:59.542Z [INFO] Prepare initial state...
+2025-11-24T09:53:59.543Z [INFO] [Project spring-petclinic-dl]: getting project state.
+2025-11-24T09:53:59.543Z [INFO] [Project spring-petclinic-dl]: getting Java version.
+2025-11-24T09:53:59.543Z [INFO] [Project spring-petclinic-dl]: got Java version: 8
+2025-11-24T09:53:59.543Z [INFO] [Project spring-petclinic-dl]: getting dependencies promise.
+2025-11-24T09:53:59.543Z [INFO] Project initial state: {
+  "javaVersion": "8",
+  "dependencies": [
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-actuator",
+      "type": "jar",
+      "version": "2.3.5.RELEASE",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-cache",
+      "type": "jar",
+      "version": "2.3.5.RELEASE",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-data-jpa",
+      "type": "jar",
+      "version": "2.3.5.RELEASE",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-web",
+      "type": "jar",
+      "version": "2.3.5.RELEASE",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-validation",
+      "type": "jar",
+      "version": "2.3.5.RELEASE",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-thymeleaf",
+      "type": "jar",
+      "version": "2.3.5.RELEASE",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-starter-test",
+      "type": "jar",
+      "version": "2.3.5.RELEASE",
+      "scope": "test",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "com.h2database",
+      "artifactId": "h2",
+      "type": "jar",
+      "version": "1.4.200",
+      "scope": "runtime",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "mysql",
+      "artifactId": "mysql-connector-java",
+      "type": "jar",
+      "version": "8.0.22",
+      "scope": "runtime",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "javax.cache",
+      "artifactId": "cache-api",
+      "type": "jar",
+      "version": "1.1.1",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.ehcache",
+      "artifactId": "ehcache",
+      "type": "jar",
+      "version": "3.8.1",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.webjars",
+      "artifactId": "webjars-locator-core",
+      "type": "jar",
+      "version": "0.45",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.webjars",
+      "artifactId": "jquery",
+      "type": "jar",
+      "version": "2.2.4",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.webjars",
+      "artifactId": "jquery-ui",
+      "type": "jar",
+      "version": "1.11.4",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.webjars",
+      "artifactId": "bootstrap",
+      "type": "jar",
+      "version": "3.3.6",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-devtools",
+      "type": "jar",
+      "version": "2.3.5.RELEASE",
+      "scope": "compile",
+      "module": "spring-petclinic"
+    },
+    {
+      "groupId": "java",
+      "artifactId": "*",
+      "version": "8"
+    }
+  ],
+  "buildResult": {
+    "numOfJavaFiles": 36,
+    "numOfClassFiles": 35,
+    "modulesBuildResult": {
+      ".": {
+        "numOfJavaFiles": 36,
+        "numOfClassFiles": 35
+      }
+    },
+    "errors": [],
+    "command": "mvnw clean test-compile -q -B -fn"
+  },
+  "testResult": {
+    "errors": [],
+    "failures": [],
+    "summary": {
+      "tests": 40,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    "reports": [
+      {
+        "name": "org.springframework.samples.petclinic.vet.VetTests",
+        "time": 0.054,
+        "tests": 1,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "testSerialization",
+            "classname": "org.springframework.samples.petclinic.vet.VetTests",
+            "time": 0.053,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.vet.VetControllerTests",
+        "time": 9.874,
+        "tests": 2,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "testShowVetListHtml",
+            "classname": "org.springframework.samples.petclinic.vet.VetControllerTests",
+            "time": 4.033,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testShowResourcesVetList",
+            "classname": "org.springframework.samples.petclinic.vet.VetControllerTests",
+            "time": 0.179,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.system.CrashControllerTests",
+        "time": 0.001,
+        "tests": 1,
+        "errors": 0,
+        "skipped": 1,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "org.springframework.samples.petclinic.system.CrashControllerTests",
+            "classname": "org.springframework.samples.petclinic.system.CrashControllerTests",
+            "time": 0,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "skipped": {
+              "message": "class org.springframework.samples.petclinic.system.CrashControllerTests is @Disabled"
+            },
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+        "time": 3.84,
+        "tests": 11,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "shouldFindVets",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.65,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldFindOwnersByLastName",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.213,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldAddNewVisitForPet",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.154,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldUpdateOwner",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.052,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldFindVisitsByPetId",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.016,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldInsertPetIntoDatabaseAndGenerateId",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.027,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldInsertOwner",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.021,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldFindSingleOwnerWithPet",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.019,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldUpdatePetName",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.012,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldFindAllPetTypes",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.011,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldFindPetWithCorrectId",
+            "classname": "org.springframework.samples.petclinic.service.ClinicServiceTests",
+            "time": 0.015,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.owner.VisitControllerTests",
+        "time": 0.979,
+        "tests": 3,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "testProcessNewVisitFormHasErrors",
+            "classname": "org.springframework.samples.petclinic.owner.VisitControllerTests",
+            "time": 0.109,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessNewVisitFormSuccess",
+            "classname": "org.springframework.samples.petclinic.owner.VisitControllerTests",
+            "time": 0.008,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testInitNewVisitForm",
+            "classname": "org.springframework.samples.petclinic.owner.VisitControllerTests",
+            "time": 0.016,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests",
+        "time": 0.033,
+        "tests": 3,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "shouldThrowParseException",
+            "classname": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests",
+            "time": 0.031,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testPrint",
+            "classname": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests",
+            "time": 0.001,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "shouldParse",
+            "classname": "org.springframework.samples.petclinic.owner.PetTypeFormatterTests",
+            "time": 0.001,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.owner.PetControllerTests",
+        "time": 1.262,
+        "tests": 6,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "testProcessCreationFormSuccess",
+            "classname": "org.springframework.samples.petclinic.owner.PetControllerTests",
+            "time": 0.06,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessUpdateFormSuccess",
+            "classname": "org.springframework.samples.petclinic.owner.PetControllerTests",
+            "time": 0.012,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testInitUpdateForm",
+            "classname": "org.springframework.samples.petclinic.owner.PetControllerTests",
+            "time": 0.11,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testInitCreationForm",
+            "classname": "org.springframework.samples.petclinic.owner.PetControllerTests",
+            "time": 0.02,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessCreationFormHasErrors",
+            "classname": "org.springframework.samples.petclinic.owner.PetControllerTests",
+            "time": 0.026,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessUpdateFormHasErrors",
+            "classname": "org.springframework.samples.petclinic.owner.PetControllerTests",
+            "time": 0.028,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+        "time": 2.197,
+        "tests": 11,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "testProcessUpdateOwnerFormHasErrors",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.35,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessCreationFormSuccess",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.01,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testInitFindForm",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.047,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testShowOwner",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.102,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testInitUpdateOwnerForm",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.04,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testInitCreationForm",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.034,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessFindFormByLastName",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.007,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessFindFormNoOwnersFound",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.022,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessFindFormSuccess",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.043,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessUpdateOwnerFormSuccess",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.011,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          },
+          {
+            "name": "testProcessCreationFormHasErrors",
+            "classname": "org.springframework.samples.petclinic.owner.OwnerControllerTests",
+            "time": 0.029,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.model.ValidatorTests",
+        "time": 0.031,
+        "tests": 1,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "shouldNotValidateWhenFirstNameEmpty",
+            "classname": "org.springframework.samples.petclinic.model.ValidatorTests",
+            "time": 0.031,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      },
+      {
+        "name": "org.springframework.samples.petclinic.PetclinicIntegrationTests",
+        "time": 3.651,
+        "tests": 1,
+        "errors": 0,
+        "skipped": 0,
+        "failures": 0,
+        "testcases": [
+          {
+            "name": "testFindAll",
+            "classname": "org.springframework.samples.petclinic.PetclinicIntegrationTests",
+            "time": 0.089,
+            "failures": [],
+            "rerunFailures": [],
+            "flakyFailures": [],
+            "errors": [],
+            "rerunErrors": [],
+            "flakyErrors": []
+          }
+        ]
+      }
+    ]
+  }
+}

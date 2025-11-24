@@ -1,0 +1,1224 @@
+2025-11-24T09:57:22.862Z [INFO] Getting code changes using `git diff`...
+2025-11-24T09:57:22.885Z [INFO] diff --git a/.mvn/wrapper/MavenWrapperDownloader.java b/.mvn/wrapper/MavenWrapperDownloader.java
+index 89964d1..f955aa2 100644
+--- a/.mvn/wrapper/MavenWrapperDownloader.java
++++ b/.mvn/wrapper/MavenWrapperDownloader.java
+@@ -105,7 +105,7 @@ public class MavenWrapperDownloader {
+                 }
+             });
+         }
+-        URL website = new URL(urlString);
++        URL website = URI.create(urlString).toURL();
+         ReadableByteChannel rbc;
+         rbc = Channels.newChannel(website.openStream());
+         FileOutputStream fos = new FileOutputStream(destination);
+diff --git a/pom.xml b/pom.xml
+index 16c314d..a609d70 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -10,14 +10,16 @@
+   <parent>
+     <groupId>org.springframework.boot</groupId>
+     <artifactId>spring-boot-starter-parent</artifactId>
+-    <version>2.3.5.RELEASE</version>
++    <version>3.2.12</version>
+   </parent>
+   <name>petclinic</name>
+ 
+   <properties>
++    <maven.compiler.source>${java.version}</maven.compiler.source>
++    <maven.compiler.target>${java.version}</maven.compiler.target>
+ 
+     <!-- Generic properties -->
+-    <java.version>1.8</java.version>
++    <java.version>21</java.version>
+     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+ 
+@@ -27,7 +29,7 @@
+     <webjars-jquery.version>2.2.4</webjars-jquery.version>
+     <wro4j.version>1.9.0</wro4j.version>
+ 
+-    <jacoco.version>0.8.5</jacoco.version>
++    <jacoco.version>0.8.14</jacoco.version>
+     <nohttp-checkstyle.version>0.0.4.RELEASE</nohttp-checkstyle.version>
+     <spring-format.version>0.0.25</spring-format.version>
+   </properties>
+@@ -62,12 +64,6 @@
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter-test</artifactId>
+       <scope>test</scope>
+-        <exclusions>
+-            <exclusion>
+-                <groupId>org.junit.vintage</groupId>
+-                <artifactId>junit-vintage-engine</artifactId>
+-            </exclusion>
+-        </exclusions>
+     </dependency>
+ 
+     <!-- Databases - Uses H2 by default -->
+@@ -77,8 +73,8 @@
+       <scope>runtime</scope>
+     </dependency>
+     <dependency>
+-      <groupId>mysql</groupId>
+-      <artifactId>mysql-connector-java</artifactId>
++      <groupId>com.mysql</groupId>
++      <artifactId>mysql-connector-j</artifactId>
+       <scope>runtime</scope>
+     </dependency>
+ 
+@@ -87,9 +83,18 @@
+       <groupId>javax.cache</groupId>
+       <artifactId>cache-api</artifactId>
+     </dependency>
++    <dependency>
++      <groupId>jakarta.validation</groupId>
++      <artifactId>jakarta.validation-api</artifactId>
++    </dependency>
++    <dependency>
++      <groupId>jakarta.xml.bind</groupId>
++      <artifactId>jakarta.xml.bind-api</artifactId>
++    </dependency>
+     <dependency>
+       <groupId>org.ehcache</groupId>
+       <artifactId>ehcache</artifactId>
++      <classifier>jakarta</classifier>
+     </dependency>
+ 
+     <!-- webjars -->
+@@ -139,7 +144,7 @@
+       <plugin>
+         <groupId>org.apache.maven.plugins</groupId>
+         <artifactId>maven-checkstyle-plugin</artifactId>
+-        <version>3.1.1</version>
++        <version>3.6.0</version>
+         <dependencies>
+           <dependency>
+             <groupId>com.puppycrawl.tools</groupId>
+@@ -233,6 +238,8 @@
+         </configuration>
+       </plugin>
+ 
++      <!-- wro4j plugin temporarily removed for Java 8 -> Java 21 upgrade -->
++      <!--
+       <plugin>
+         <groupId>ro.isdc.wro4j</groupId>
+         <artifactId>wro4j-maven-plugin</artifactId>
+@@ -246,6 +253,7 @@
+           </execution>
+         </executions>
+         <configuration>
++          <skip>true</skip>
+           <wroManagerFactory>ro.isdc.wro.maven.plugin.manager.factory.ConfigurableWroManagerFactory</wroManagerFactory>
+           <cssDestinationFolder>${project.build.directory}/classes/static/resources/css</cssDestinationFolder>
+           <wroFile>${basedir}/src/main/wro/wro.xml</wroFile>
+@@ -265,6 +273,7 @@
+           </dependency>
+         </dependencies>
+       </plugin>
++      -->
+     </plugins>
+   </build>
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+index 4cb9ffc..3038bce 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+@@ -17,10 +17,10 @@ package org.springframework.samples.petclinic.model;
+ 
+ import java.io.Serializable;
+ 
+-import javax.persistence.GeneratedValue;
+-import javax.persistence.GenerationType;
+-import javax.persistence.Id;
+-import javax.persistence.MappedSuperclass;
++import jakarta.persistence.GeneratedValue;
++import jakarta.persistence.GenerationType;
++import jakarta.persistence.Id;
++import jakarta.persistence.MappedSuperclass;
+ 
+ /**
+  * Simple JavaBean domain object with an id property. Used as a base class for objects
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java b/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+index 088e52e..7c2ccb2 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+@@ -15,8 +15,8 @@
+  */
+ package org.springframework.samples.petclinic.model;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.MappedSuperclass;
++import jakarta.persistence.Column;
++import jakarta.persistence.MappedSuperclass;
+ 
+ /**
+  * Simple JavaBean domain object adds a name property to <code>BaseEntity</code>. Used as
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/Person.java b/src/main/java/org/springframework/samples/petclinic/model/Person.java
+index 15fabac..e41b6ba 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/Person.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/Person.java
+@@ -15,9 +15,9 @@
+  */
+ package org.springframework.samples.petclinic.model;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.MappedSuperclass;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.Column;
++import jakarta.persistence.MappedSuperclass;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ /**
+  * Simple JavaBean domain object representing an person.
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/Owner.java b/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+index 61083bc..e5d4bfa 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+@@ -21,13 +21,13 @@ import java.util.HashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.CascadeType;
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.OneToMany;
+-import javax.persistence.Table;
+-import javax.validation.constraints.Digits;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.CascadeType;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.OneToMany;
++import jakarta.persistence.Table;
++import jakarta.validation.constraints.Digits;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java b/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+index 79aa4cd..a36387d 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+@@ -26,7 +26,7 @@ import org.springframework.web.bind.annotation.PathVariable;
+ import org.springframework.web.bind.annotation.PostMapping;
+ import org.springframework.web.servlet.ModelAndView;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ import java.util.Collection;
+ import java.util.Map;
+ 
+@@ -107,15 +107,14 @@ class OwnerController {
+ 	}
+ 
+ 	@GetMapping("/owners/{ownerId}/edit")
+-	public String initUpdateOwnerForm(@PathVariable("ownerId") int ownerId, Model model) {
++	public String initUpdateOwnerForm(@PathVariable int ownerId, Model model) {
+ 		Owner owner = this.owners.findById(ownerId);
+ 		model.addAttribute(owner);
+ 		return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;
+ 	}
+ 
+ 	@PostMapping("/owners/{ownerId}/edit")
+-	public String processUpdateOwnerForm(@Valid Owner owner, BindingResult result,
+-			@PathVariable("ownerId") int ownerId) {
++	public String processUpdateOwnerForm(@Valid Owner owner, BindingResult result, @PathVariable int ownerId) {
+ 		if (result.hasErrors()) {
+ 			return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;
+ 		}
+@@ -132,7 +131,7 @@ class OwnerController {
+ 	 * @return a ModelMap with the model attributes for the view
+ 	 */
+ 	@GetMapping("/owners/{ownerId}")
+-	public ModelAndView showOwner(@PathVariable("ownerId") int ownerId) {
++	public ModelAndView showOwner(@PathVariable int ownerId) {
+ 		ModelAndView mav = new ModelAndView("owners/ownerDetails");
+ 		Owner owner = this.owners.findById(ownerId);
+ 		for (Pet pet : owner.getPets()) {
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/Pet.java b/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+index 2b68005..4042030 100755
+--- a/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+@@ -24,12 +24,12 @@ import java.util.LinkedHashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.JoinColumn;
+-import javax.persistence.ManyToOne;
+-import javax.persistence.Table;
+-import javax.persistence.Transient;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.JoinColumn;
++import jakarta.persistence.ManyToOne;
++import jakarta.persistence.Table;
++import jakarta.persistence.Transient;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetController.java b/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+index a55e599..2eebf02 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+@@ -22,7 +22,7 @@ import org.springframework.validation.BindingResult;
+ import org.springframework.web.bind.WebDataBinder;
+ import org.springframework.web.bind.annotation.*;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ import java.util.Collection;
+ 
+ /**
+@@ -51,7 +51,7 @@ class PetController {
+ 	}
+ 
+ 	@ModelAttribute("owner")
+-	public Owner findOwner(@PathVariable("ownerId") int ownerId) {
++	public Owner findOwner(@PathVariable int ownerId) {
+ 		return this.owners.findById(ownerId);
+ 	}
+ 
+@@ -90,7 +90,7 @@ class PetController {
+ 	}
+ 
+ 	@GetMapping("/pets/{petId}/edit")
+-	public String initUpdateForm(@PathVariable("petId") int petId, ModelMap model) {
++	public String initUpdateForm(@PathVariable int petId, ModelMap model) {
+ 		Pet pet = this.pets.findById(petId);
+ 		model.put("pet", pet);
+ 		return VIEWS_PETS_CREATE_OR_UPDATE_FORM;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetType.java b/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+index 6f0aa58..6a58a99 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+@@ -15,8 +15,8 @@
+  */
+ package org.springframework.samples.petclinic.owner;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
+ 
+ import org.springframework.samples.petclinic.model.NamedEntity;
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java b/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+index 4940bcb..65a1b16 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+@@ -19,7 +19,6 @@ import java.text.ParseException;
+ import java.util.Collection;
+ import java.util.Locale;
+ 
+-import org.springframework.beans.factory.annotation.Autowired;
+ import org.springframework.format.Formatter;
+ import org.springframework.stereotype.Component;
+ 
+@@ -38,7 +37,6 @@ public class PetTypeFormatter implements Formatter<PetType> {
+ 
+ 	private final PetRepository pets;
+ 
+-	@Autowired
+ 	public PetTypeFormatter(PetRepository pets) {
+ 		this.pets = pets;
+ 	}
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java b/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+index 3759803..7db9b8d 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+@@ -17,7 +17,7 @@ package org.springframework.samples.petclinic.owner;
+ 
+ import java.util.Map;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ 
+ import org.springframework.samples.petclinic.visit.Visit;
+ import org.springframework.samples.petclinic.visit.VisitRepository;
+@@ -62,7 +62,7 @@ class VisitController {
+ 	 * @return Pet
+ 	 */
+ 	@ModelAttribute("visit")
+-	public Visit loadPetWithVisit(@PathVariable("petId") int petId, Map<String, Object> model) {
++	public Visit loadPetWithVisit(@PathVariable int petId, Map<String, Object> model) {
+ 		Pet pet = this.pets.findById(petId);
+ 		pet.setVisitsInternal(this.visits.findByPetId(petId));
+ 		model.put("pet", pet);
+@@ -73,7 +73,7 @@ class VisitController {
+ 
+ 	// Spring MVC calls method loadPetWithVisit(...) before initNewVisitForm is called
+ 	@GetMapping("/owners/*/pets/{petId}/visits/new")
+-	public String initNewVisitForm(@PathVariable("petId") int petId, Map<String, Object> model) {
++	public String initNewVisitForm(@PathVariable int petId, Map<String, Object> model) {
+ 		return "pets/createOrUpdateVisitForm";
+ 	}
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java b/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+index 0a96582..43c6ab5 100755
+--- a/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
++++ b/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+@@ -33,7 +33,7 @@ import org.springframework.context.annotation.Configuration;
+ class CacheConfiguration {
+ 
+ 	@Bean
+-	public JCacheManagerCustomizer petclinicCacheConfigurationCustomizer() {
++	JCacheManagerCustomizer petclinicCacheConfigurationCustomizer() {
+ 		return cm -> {
+ 			cm.createCache("vets", cacheConfiguration());
+ 		};
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java b/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+index ea8ec6d..713cf87 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+@@ -17,8 +17,8 @@ package org.springframework.samples.petclinic.vet;
+ 
+ import java.io.Serializable;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
+ 
+ import org.springframework.samples.petclinic.model.NamedEntity;
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+index 014becf..b07ff87 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+@@ -21,13 +21,13 @@ import java.util.HashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.FetchType;
+-import javax.persistence.JoinColumn;
+-import javax.persistence.JoinTable;
+-import javax.persistence.ManyToMany;
+-import javax.persistence.Table;
+-import javax.xml.bind.annotation.XmlElement;
++import jakarta.persistence.Entity;
++import jakarta.persistence.FetchType;
++import jakarta.persistence.JoinColumn;
++import jakarta.persistence.JoinTable;
++import jakarta.persistence.ManyToMany;
++import jakarta.persistence.Table;
++import jakarta.xml.bind.annotation.XmlElement;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vets.java b/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+index cea6656..9b672d2 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+@@ -18,8 +18,8 @@ package org.springframework.samples.petclinic.vet;
+ import java.util.ArrayList;
+ import java.util.List;
+ 
+-import javax.xml.bind.annotation.XmlElement;
+-import javax.xml.bind.annotation.XmlRootElement;
++import jakarta.xml.bind.annotation.XmlElement;
++import jakarta.xml.bind.annotation.XmlRootElement;
+ 
+ /**
+  * Simple domain object representing a list of veterinarians. Mostly here to be used for
+diff --git a/src/main/java/org/springframework/samples/petclinic/visit/Visit.java b/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+index df9f25f..f19ea8d 100755
+--- a/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
++++ b/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+@@ -17,10 +17,10 @@ package org.springframework.samples.petclinic.visit;
+ 
+ import java.time.LocalDate;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ import org.springframework.format.annotation.DateTimeFormat;
+ import org.springframework.samples.petclinic.model.BaseEntity;
+diff --git a/src/main/resources/application-mysql.properties b/src/main/resources/application-mysql.properties
+index d388c9e..e23dfa6 100644
+--- a/src/main/resources/application-mysql.properties
++++ b/src/main/resources/application-mysql.properties
+@@ -4,4 +4,4 @@ spring.datasource.url=${MYSQL_URL:jdbc:mysql://localhost/petclinic}
+ spring.datasource.username=${MYSQL_USER:petclinic}
+ spring.datasource.password=${MYSQL_PASS:petclinic}
+ # SQL is written to be idempotent so this is safe
+-spring.datasource.initialization-mode=always
++spring.sql.init.mode=always
+diff --git a/src/main/resources/application.properties b/src/main/resources/application.properties
+index 4d4784e..6ed9856 100644
+--- a/src/main/resources/application.properties
++++ b/src/main/resources/application.properties
+@@ -1,7 +1,7 @@
+ # database init, supports mysql too
+ database=h2
+-spring.datasource.schema=classpath*:db/${database}/schema.sql
+-spring.datasource.data=classpath*:db/${database}/data.sql
++spring.sql.init.schema-locations=classpath*:db/${database}/schema.sql
++spring.sql.init.data-locations=classpath*:db/${database}/data.sql
+ 
+ # Web
+ spring.thymeleaf.mode=HTML
+@@ -22,4 +22,4 @@ logging.level.org.springframework=INFO
+ # logging.level.org.springframework.context.annotation=TRACE
+ 
+ # Maximum time static resources should be cached
+-spring.resources.cache.cachecontrol.max-age=12h
++spring.web.resources.cache.cachecontrol.max-age=12h
+diff --git a/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java b/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+index 8d75490..3d25eaa 100644
+--- a/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+@@ -19,8 +19,8 @@ package org.springframework.samples.petclinic.model;
+ import java.util.Locale;
+ import java.util.Set;
+ 
+-import javax.validation.ConstraintViolation;
+-import javax.validation.Validator;
++import jakarta.validation.ConstraintViolation;
++import jakarta.validation.Validator;
+ 
+ import org.junit.jupiter.api.Test;
+ import org.springframework.context.i18n.LocaleContextHolder;
+diff --git a/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java b/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+index 1d6249c..0a4a9f3 100644
+--- a/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+@@ -182,7 +182,7 @@ class OwnerControllerTests {
+ 					public boolean matches(Object item) {
+ 						@SuppressWarnings("unchecked")
+ 						List<Pet> pets = (List<Pet>) item;
+-						Pet pet = pets.get(0);
++						Pet pet = pets.getFirst();
+ 						if (pet.getVisits().isEmpty()) {
+ 							return false;
+ 						}
+diff --git a/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java b/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+index a7f3d9d..6294834 100644
+--- a/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+@@ -95,8 +95,8 @@ class ClinicServiceTests {
+ 		Owner owner = this.owners.findById(1);
+ 		assertThat(owner.getLastName()).startsWith("Franklin");
+ 		assertThat(owner.getPets()).hasSize(1);
+-		assertThat(owner.getPets().get(0).getType()).isNotNull();
+-		assertThat(owner.getPets().get(0).getType().getName()).isEqualTo("cat");
++		assertThat(owner.getPets().getFirst().getType()).isNotNull();
++		assertThat(owner.getPets().getFirst().getType().getName()).isEqualTo("cat");
+ 	}
+ 
+ 	@Test
+@@ -195,7 +195,7 @@ class ClinicServiceTests {
+ 		Vet vet = EntityUtils.getById(vets, Vet.class, 3);
+ 		assertThat(vet.getLastName()).isEqualTo("Douglas");
+ 		assertThat(vet.getNrOfSpecialties()).isEqualTo(2);
+-		assertThat(vet.getSpecialties().get(0).getName()).isEqualTo("dentistry");
++		assertThat(vet.getSpecialties().getFirst().getName()).isEqualTo("dentistry");
+ 		assertThat(vet.getSpecialties().get(1).getName()).isEqualTo("surgery");
+ 	}
+ 
+
+2025-11-24T09:57:22.886Z [INFO] diff content: 
+ diff --git a/.mvn/wrapper/MavenWrapperDownloader.java b/.mvn/wrapper/MavenWrapperDownloader.java
+index 89964d1..f955aa2 100644
+--- a/.mvn/wrapper/MavenWrapperDownloader.java
++++ b/.mvn/wrapper/MavenWrapperDownloader.java
+@@ -105,7 +105,7 @@ public class MavenWrapperDownloader {
+                 }
+             });
+         }
+-        URL website = new URL(urlString);
++        URL website = URI.create(urlString).toURL();
+         ReadableByteChannel rbc;
+         rbc = Channels.newChannel(website.openStream());
+         FileOutputStream fos = new FileOutputStream(destination);
+diff --git a/pom.xml b/pom.xml
+index 16c314d..a609d70 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -10,14 +10,16 @@
+   <parent>
+     <groupId>org.springframework.boot</groupId>
+     <artifactId>spring-boot-starter-parent</artifactId>
+-    <version>2.3.5.RELEASE</version>
++    <version>3.2.12</version>
+   </parent>
+   <name>petclinic</name>
+ 
+   <properties>
++    <maven.compiler.source>${java.version}</maven.compiler.source>
++    <maven.compiler.target>${java.version}</maven.compiler.target>
+ 
+     <!-- Generic properties -->
+-    <java.version>1.8</java.version>
++    <java.version>21</java.version>
+     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+ 
+@@ -27,7 +29,7 @@
+     <webjars-jquery.version>2.2.4</webjars-jquery.version>
+     <wro4j.version>1.9.0</wro4j.version>
+ 
+-    <jacoco.version>0.8.5</jacoco.version>
++    <jacoco.version>0.8.14</jacoco.version>
+     <nohttp-checkstyle.version>0.0.4.RELEASE</nohttp-checkstyle.version>
+     <spring-format.version>0.0.25</spring-format.version>
+   </properties>
+@@ -62,12 +64,6 @@
+       <groupId>org.springframework.boot</groupId>
+       <artifactId>spring-boot-starter-test</artifactId>
+       <scope>test</scope>
+-        <exclusions>
+-            <exclusion>
+-                <groupId>org.junit.vintage</groupId>
+-                <artifactId>junit-vintage-engine</artifactId>
+-            </exclusion>
+-        </exclusions>
+     </dependency>
+ 
+     <!-- Databases - Uses H2 by default -->
+@@ -77,8 +73,8 @@
+       <scope>runtime</scope>
+     </dependency>
+     <dependency>
+-      <groupId>mysql</groupId>
+-      <artifactId>mysql-connector-java</artifactId>
++      <groupId>com.mysql</groupId>
++      <artifactId>mysql-connector-j</artifactId>
+       <scope>runtime</scope>
+     </dependency>
+ 
+@@ -87,9 +83,18 @@
+       <groupId>javax.cache</groupId>
+       <artifactId>cache-api</artifactId>
+     </dependency>
++    <dependency>
++      <groupId>jakarta.validation</groupId>
++      <artifactId>jakarta.validation-api</artifactId>
++    </dependency>
++    <dependency>
++      <groupId>jakarta.xml.bind</groupId>
++      <artifactId>jakarta.xml.bind-api</artifactId>
++    </dependency>
+     <dependency>
+       <groupId>org.ehcache</groupId>
+       <artifactId>ehcache</artifactId>
++      <classifier>jakarta</classifier>
+     </dependency>
+ 
+     <!-- webjars -->
+@@ -139,7 +144,7 @@
+       <plugin>
+         <groupId>org.apache.maven.plugins</groupId>
+         <artifactId>maven-checkstyle-plugin</artifactId>
+-        <version>3.1.1</version>
++        <version>3.6.0</version>
+         <dependencies>
+           <dependency>
+             <groupId>com.puppycrawl.tools</groupId>
+@@ -233,6 +238,8 @@
+         </configuration>
+       </plugin>
+ 
++      <!-- wro4j plugin temporarily removed for Java 8 -> Java 21 upgrade -->
++      <!--
+       <plugin>
+         <groupId>ro.isdc.wro4j</groupId>
+         <artifactId>wro4j-maven-plugin</artifactId>
+@@ -246,6 +253,7 @@
+           </execution>
+         </executions>
+         <configuration>
++          <skip>true</skip>
+           <wroManagerFactory>ro.isdc.wro.maven.plugin.manager.factory.ConfigurableWroManagerFactory</wroManagerFactory>
+           <cssDestinationFolder>${project.build.directory}/classes/static/resources/css</cssDestinationFolder>
+           <wroFile>${basedir}/src/main/wro/wro.xml</wroFile>
+@@ -265,6 +273,7 @@
+           </dependency>
+         </dependencies>
+       </plugin>
++      -->
+     </plugins>
+   </build>
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+index 4cb9ffc..3038bce 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+@@ -17,10 +17,10 @@ package org.springframework.samples.petclinic.model;
+ 
+ import java.io.Serializable;
+ 
+-import javax.persistence.GeneratedValue;
+-import javax.persistence.GenerationType;
+-import javax.persistence.Id;
+-import javax.persistence.MappedSuperclass;
++import jakarta.persistence.GeneratedValue;
++import jakarta.persistence.GenerationType;
++import jakarta.persistence.Id;
++import jakarta.persistence.MappedSuperclass;
+ 
+ /**
+  * Simple JavaBean domain object with an id property. Used as a base class for objects
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java b/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+index 088e52e..7c2ccb2 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+@@ -15,8 +15,8 @@
+  */
+ package org.springframework.samples.petclinic.model;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.MappedSuperclass;
++import jakarta.persistence.Column;
++import jakarta.persistence.MappedSuperclass;
+ 
+ /**
+  * Simple JavaBean domain object adds a name property to <code>BaseEntity</code>. Used as
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/Person.java b/src/main/java/org/springframework/samples/petclinic/model/Person.java
+index 15fabac..e41b6ba 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/Person.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/Person.java
+@@ -15,9 +15,9 @@
+  */
+ package org.springframework.samples.petclinic.model;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.MappedSuperclass;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.Column;
++import jakarta.persistence.MappedSuperclass;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ /**
+  * Simple JavaBean domain object representing an person.
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/Owner.java b/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+index 61083bc..e5d4bfa 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+@@ -21,13 +21,13 @@ import java.util.HashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.CascadeType;
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.OneToMany;
+-import javax.persistence.Table;
+-import javax.validation.constraints.Digits;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.CascadeType;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.OneToMany;
++import jakarta.persistence.Table;
++import jakarta.validation.constraints.Digits;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java b/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+index 79aa4cd..a36387d 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+@@ -26,7 +26,7 @@ import org.springframework.web.bind.annotation.PathVariable;
+ import org.springframework.web.bind.annotation.PostMapping;
+ import org.springframework.web.servlet.ModelAndView;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ import java.util.Collection;
+ import java.util.Map;
+ 
+@@ -107,15 +107,14 @@ class OwnerController {
+ 	}
+ 
+ 	@GetMapping("/owners/{ownerId}/edit")
+-	public String initUpdateOwnerForm(@PathVariable("ownerId") int ownerId, Model model) {
++	public String initUpdateOwnerForm(@PathVariable int ownerId, Model model) {
+ 		Owner owner = this.owners.findById(ownerId);
+ 		model.addAttribute(owner);
+ 		return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;
+ 	}
+ 
+ 	@PostMapping("/owners/{ownerId}/edit")
+-	public String processUpdateOwnerForm(@Valid Owner owner, BindingResult result,
+-			@PathVariable("ownerId") int ownerId) {
++	public String processUpdateOwnerForm(@Valid Owner owner, BindingResult result, @PathVariable int ownerId) {
+ 		if (result.hasErrors()) {
+ 			return VIEWS_OWNER_CREATE_OR_UPDATE_FORM;
+ 		}
+@@ -132,7 +131,7 @@ class OwnerController {
+ 	 * @return a ModelMap with the model attributes for the view
+ 	 */
+ 	@GetMapping("/owners/{ownerId}")
+-	public ModelAndView showOwner(@PathVariable("ownerId") int ownerId) {
++	public ModelAndView showOwner(@PathVariable int ownerId) {
+ 		ModelAndView mav = new ModelAndView("owners/ownerDetails");
+ 		Owner owner = this.owners.findById(ownerId);
+ 		for (Pet pet : owner.getPets()) {
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/Pet.java b/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+index 2b68005..4042030 100755
+--- a/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+@@ -24,12 +24,12 @@ import java.util.LinkedHashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.JoinColumn;
+-import javax.persistence.ManyToOne;
+-import javax.persistence.Table;
+-import javax.persistence.Transient;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.JoinColumn;
++import jakarta.persistence.ManyToOne;
++import jakarta.persistence.Table;
++import jakarta.persistence.Transient;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetController.java b/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+index a55e599..2eebf02 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+@@ -22,7 +22,7 @@ import org.springframework.validation.BindingResult;
+ import org.springframework.web.bind.WebDataBinder;
+ import org.springframework.web.bind.annotation.*;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ import java.util.Collection;
+ 
+ /**
+@@ -51,7 +51,7 @@ class PetController {
+ 	}
+ 
+ 	@ModelAttribute("owner")
+-	public Owner findOwner(@PathVariable("ownerId") int ownerId) {
++	public Owner findOwner(@PathVariable int ownerId) {
+ 		return this.owners.findById(ownerId);
+ 	}
+ 
+@@ -90,7 +90,7 @@ class PetController {
+ 	}
+ 
+ 	@GetMapping("/pets/{petId}/edit")
+-	public String initUpdateForm(@PathVariable("petId") int petId, ModelMap model) {
++	public String initUpdateForm(@PathVariable int petId, ModelMap model) {
+ 		Pet pet = this.pets.findById(petId);
+ 		model.put("pet", pet);
+ 		return VIEWS_PETS_CREATE_OR_UPDATE_FORM;
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetType.java b/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+index 6f0aa58..6a58a99 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+@@ -15,8 +15,8 @@
+  */
+ package org.springframework.samples.petclinic.owner;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
+ 
+ import org.springframework.samples.petclinic.model.NamedEntity;
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java b/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+index 4940bcb..65a1b16 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+@@ -19,7 +19,6 @@ import java.text.ParseException;
+ import java.util.Collection;
+ import java.util.Locale;
+ 
+-import org.springframework.beans.factory.annotation.Autowired;
+ import org.springframework.format.Formatter;
+ import org.springframework.stereotype.Component;
+ 
+@@ -38,7 +37,6 @@ public class PetTypeFormatter implements Formatter<PetType> {
+ 
+ 	private final PetRepository pets;
+ 
+-	@Autowired
+ 	public PetTypeFormatter(PetRepository pets) {
+ 		this.pets = pets;
+ 	}
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java b/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+index 3759803..7db9b8d 100644
+--- a/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+@@ -17,7 +17,7 @@ package org.springframework.samples.petclinic.owner;
+ 
+ import java.util.Map;
+ 
+-import javax.validation.Valid;
++import jakarta.validation.Valid;
+ 
+ import org.springframework.samples.petclinic.visit.Visit;
+ import org.springframework.samples.petclinic.visit.VisitRepository;
+@@ -62,7 +62,7 @@ class VisitController {
+ 	 * @return Pet
+ 	 */
+ 	@ModelAttribute("visit")
+-	public Visit loadPetWithVisit(@PathVariable("petId") int petId, Map<String, Object> model) {
++	public Visit loadPetWithVisit(@PathVariable int petId, Map<String, Object> model) {
+ 		Pet pet = this.pets.findById(petId);
+ 		pet.setVisitsInternal(this.visits.findByPetId(petId));
+ 		model.put("pet", pet);
+@@ -73,7 +73,7 @@ class VisitController {
+ 
+ 	// Spring MVC calls method loadPetWithVisit(...) before initNewVisitForm is called
+ 	@GetMapping("/owners/*/pets/{petId}/visits/new")
+-	public String initNewVisitForm(@PathVariable("petId") int petId, Map<String, Object> model) {
++	public String initNewVisitForm(@PathVariable int petId, Map<String, Object> model) {
+ 		return "pets/createOrUpdateVisitForm";
+ 	}
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java b/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+index 0a96582..43c6ab5 100755
+--- a/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
++++ b/src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+@@ -33,7 +33,7 @@ import org.springframework.context.annotation.Configuration;
+ class CacheConfiguration {
+ 
+ 	@Bean
+-	public JCacheManagerCustomizer petclinicCacheConfigurationCustomizer() {
++	JCacheManagerCustomizer petclinicCacheConfigurationCustomizer() {
+ 		return cm -> {
+ 			cm.createCache("vets", cacheConfiguration());
+ 		};
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java b/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+index ea8ec6d..713cf87 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+@@ -17,8 +17,8 @@ package org.springframework.samples.petclinic.vet;
+ 
+ import java.io.Serializable;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
+ 
+ import org.springframework.samples.petclinic.model.NamedEntity;
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+index 014becf..b07ff87 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+@@ -21,13 +21,13 @@ import java.util.HashSet;
+ import java.util.List;
+ import java.util.Set;
+ 
+-import javax.persistence.Entity;
+-import javax.persistence.FetchType;
+-import javax.persistence.JoinColumn;
+-import javax.persistence.JoinTable;
+-import javax.persistence.ManyToMany;
+-import javax.persistence.Table;
+-import javax.xml.bind.annotation.XmlElement;
++import jakarta.persistence.Entity;
++import jakarta.persistence.FetchType;
++import jakarta.persistence.JoinColumn;
++import jakarta.persistence.JoinTable;
++import jakarta.persistence.ManyToMany;
++import jakarta.persistence.Table;
++import jakarta.xml.bind.annotation.XmlElement;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vets.java b/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+index cea6656..9b672d2 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+@@ -18,8 +18,8 @@ package org.springframework.samples.petclinic.vet;
+ import java.util.ArrayList;
+ import java.util.List;
+ 
+-import javax.xml.bind.annotation.XmlElement;
+-import javax.xml.bind.annotation.XmlRootElement;
++import jakarta.xml.bind.annotation.XmlElement;
++import jakarta.xml.bind.annotation.XmlRootElement;
+ 
+ /**
+  * Simple domain object representing a list of veterinarians. Mostly here to be used for
+diff --git a/src/main/java/org/springframework/samples/petclinic/visit/Visit.java b/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+index df9f25f..f19ea8d 100755
+--- a/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
++++ b/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+@@ -17,10 +17,10 @@ package org.springframework.samples.petclinic.visit;
+ 
+ import java.time.LocalDate;
+ 
+-import javax.persistence.Column;
+-import javax.persistence.Entity;
+-import javax.persistence.Table;
+-import javax.validation.constraints.NotEmpty;
++import jakarta.persistence.Column;
++import jakarta.persistence.Entity;
++import jakarta.persistence.Table;
++import jakarta.validation.constraints.NotEmpty;
+ 
+ import org.springframework.format.annotation.DateTimeFormat;
+ import org.springframework.samples.petclinic.model.BaseEntity;
+diff --git a/src/main/resources/application-mysql.properties b/src/main/resources/application-mysql.properties
+index d388c9e..e23dfa6 100644
+--- a/src/main/resources/application-mysql.properties
++++ b/src/main/resources/application-mysql.properties
+@@ -4,4 +4,4 @@ spring.datasource.url=${MYSQL_URL:jdbc:mysql://localhost/petclinic}
+ spring.datasource.username=${MYSQL_USER:petclinic}
+ spring.datasource.password=${MYSQL_PASS:petclinic}
+ # SQL is written to be idempotent so this is safe
+-spring.datasource.initialization-mode=always
++spring.sql.init.mode=always
+diff --git a/src/main/resources/application.properties b/src/main/resources/application.properties
+index 4d4784e..6ed9856 100644
+--- a/src/main/resources/application.properties
++++ b/src/main/resources/application.properties
+@@ -1,7 +1,7 @@
+ # database init, supports mysql too
+ database=h2
+-spring.datasource.schema=classpath*:db/${database}/schema.sql
+-spring.datasource.data=classpath*:db/${database}/data.sql
++spring.sql.init.schema-locations=classpath*:db/${database}/schema.sql
++spring.sql.init.data-locations=classpath*:db/${database}/data.sql
+ 
+ # Web
+ spring.thymeleaf.mode=HTML
+@@ -22,4 +22,4 @@ logging.level.org.springframework=INFO
+ # logging.level.org.springframework.context.annotation=TRACE
+ 
+ # Maximum time static resources should be cached
+-spring.resources.cache.cachecontrol.max-age=12h
++spring.web.resources.cache.cachecontrol.max-age=12h
+diff --git a/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java b/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+index 8d75490..3d25eaa 100644
+--- a/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+@@ -19,8 +19,8 @@ package org.springframework.samples.petclinic.model;
+ import java.util.Locale;
+ import java.util.Set;
+ 
+-import javax.validation.ConstraintViolation;
+-import javax.validation.Validator;
++import jakarta.validation.ConstraintViolation;
++import jakarta.validation.Validator;
+ 
+ import org.junit.jupiter.api.Test;
+ import org.springframework.context.i18n.LocaleContextHolder;
+diff --git a/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java b/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+index 1d6249c..0a4a9f3 100644
+--- a/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+@@ -182,7 +182,7 @@ class OwnerControllerTests {
+ 					public boolean matches(Object item) {
+ 						@SuppressWarnings("unchecked")
+ 						List<Pet> pets = (List<Pet>) item;
+-						Pet pet = pets.get(0);
++						Pet pet = pets.getFirst();
+ 						if (pet.getVisits().isEmpty()) {
+ 							return false;
+ 						}
+diff --git a/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java b/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+index a7f3d9d..6294834 100644
+--- a/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+@@ -95,8 +95,8 @@ class ClinicServiceTests {
+ 		Owner owner = this.owners.findById(1);
+ 		assertThat(owner.getLastName()).startsWith("Franklin");
+ 		assertThat(owner.getPets()).hasSize(1);
+-		assertThat(owner.getPets().get(0).getType()).isNotNull();
+-		assertThat(owner.getPets().get(0).getType().getName()).isEqualTo("cat");
++		assertThat(owner.getPets().getFirst().getType()).isNotNull();
++		assertThat(owner.getPets().getFirst().getType().getName()).isEqualTo("cat");
+ 	}
+ 
+ 	@Test
+@@ -195,7 +195,7 @@ class ClinicServiceTests {
+ 		Vet vet = EntityUtils.getById(vets, Vet.class, 3);
+ 		assertThat(vet.getLastName()).isEqualTo("Douglas");
+ 		assertThat(vet.getNrOfSpecialties()).isEqualTo(2);
+-		assertThat(vet.getSpecialties().get(0).getName()).isEqualTo("dentistry");
++		assertThat(vet.getSpecialties().getFirst().getName()).isEqualTo("dentistry");
+ 		assertThat(vet.getSpecialties().get(1).getName()).isEqualTo("surgery");
+ 	}
+2025-11-24T09:57:22.886Z [INFO] Validating code behavior changes...
+2025-11-24T09:57:22.887Z [INFO] [unknown]: there are 526 lines.
+2025-11-24T09:57:23.058Z [INFO] [unknown]: there are 5696 tokens.
+2025-11-24T09:57:23.058Z [INFO] [unknown]: no need to split the diff file.
+2025-11-24T09:57:23.059Z [INFO] summarizing behavior changes...
+2025-11-24T09:57:23.059Z [INFO] summarizing behavior changes of part 1...
+2025-11-24T09:57:49.313Z [INFO] summarized behavior changes of part 1.
+2025-11-24T09:57:49.313Z [INFO] summarized behavior changes of all parts.
+2025-11-24T09:57:49.313Z [INFO] summarizing behavior changes...
+2025-11-24T09:57:49.313Z [INFO] summarizing behavior changes of part 1...
+2025-11-24T09:57:58.979Z [INFO] summarized behavior changes of part 1.
+2025-11-24T09:57:58.979Z [INFO] summarized behavior changes of all parts.
+2025-11-24T09:57:58.980Z [INFO] summarizing behavior changes...
+2025-11-24T09:57:58.980Z [INFO] summarizing behavior changes of part 1...
+2025-11-24T09:58:24.813Z [INFO] summarized behavior changes of part 1.
+2025-11-24T09:58:24.813Z [INFO] summarized behavior changes of all parts.
+2025-11-24T09:58:24.813Z [INFO] {
+  "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java": [
+    {
+      "hunkHeader": "@@ -33,7 +33,7 @@",
+      "before": "The `petclinicCacheConfigurationCustomizer()` method has `public` access modifier, making it accessible from outside the package.",
+      "after": "The `petclinicCacheConfigurationCustomizer()` method has package-private access (no modifier), restricting its accessibility to the same package only.",
+      "change": "The access level has been reduced from `public` to package-private. This restricts external access to the bean definition method. However, since this is a `@Bean` method within a `@Configuration` class, Spring's container will still be able to invoke it regardless of access level. The functional behavior of the bean creation and registration remains the same.",
+      "severity": [
+        "minor",
+        "minor"
+      ],
+      "validationTimes": 3
+    }
+  ],
+  "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java": [
+    {
+      "hunkHeader": "@@ -38,7 +37,6 @@",
+      "before": "The constructor is explicitly annotated with `@Autowired`, indicating to Spring that dependency injection should be performed on this constructor.",
+      "after": "The constructor has no `@Autowired` annotation. Spring will perform implicit constructor injection since there is only one constructor.",
+      "change": "The `@Autowired` annotation has been removed from the constructor. In modern Spring (and Spring Boot 3.x), when a class has a single constructor, Spring automatically uses it for dependency injection without requiring the `@Autowired` annotation. This is functionally equivalent behavior - the `PetRepository` dependency will still be injected the same way.",
+      "severity": [
+        "minor",
+        "minor"
+      ],
+      "validationTimes": 3
+    }
+  ],
+  "src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java": [
+    {
+      "hunkHeader": "@@ -182,7 +182,7 @@",
+      "before": "The code uses `pets.get(0)` to retrieve the first element from the list.",
+      "after": "The code uses `pets.getFirst()` to retrieve the first element from the list.",
+      "change": "The list element access method has changed from `get(0)` to `getFirst()`. The `getFirst()` method is a new addition in Java 21 for the `List` interface (via `SequencedCollection`). Both methods return the first element of the list, so the functional behavior is identical. The only difference is that `getFirst()` throws `NoSuchElementException` if the list is empty, while `get(0)` throws `IndexOutOfBoundsException`, but in this test context, the assertion `if (pet.getVisits().isEmpty())` handles the empty case anyway.",
+      "severity": [
+        "minor",
+        "minor"
+      ],
+      "validationTimes": 3
+    },
+    {
+      "hunkHeader": "@@ -182,7 +182,7 @@ class OwnerControllerTests {",
+      "before": "Retrieves the first pet from the list using `pets.get(0)` index-based access.",
+      "after": "Retrieves the first pet from the list using `pets.getFirst()` method.",
+      "change": "The change from `get(0)` to `getFirst()` is a Java 21 API enhancement that provides a more semantic way to access the first element. Both methods return the first element and throw `IndexOutOfBoundsException` if the list is empty, maintaining identical behavior.",
+      "severity": [
+        "minor"
+      ],
+      "validationTimes": 3
+    }
+  ],
+  "src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java": [
+    {
+      "hunkHeader": "@@ -95,8 +95,8 @@",
+      "before": "The code uses `owner.getPets().get(0)` twice to retrieve the first pet from the owner's pet list.",
+      "after": "The code uses `owner.getPets().getFirst()` twice to retrieve the first pet from the owner's pet list.",
+      "change": "The list element access method has changed from `get(0)` to `getFirst()`. This is a Java 21 feature where `getFirst()` provides a more readable way to access the first element. Both methods functionally return the first element of the list. The difference in exception types (`IndexOutOfBoundsException` vs `NoSuchElementException`) is not relevant here as the test expects the pet to exist.",
+      "severity": [
+        "minor",
+        "minor"
+      ],
+      "validationTimes": 3
+    },
+    {
+      "hunkHeader": "@@ -195,7 +195,7 @@",
+      "before": "The code uses `vet.getSpecialties().get(0)` to retrieve the first specialty from the vet's specialty list.",
+      "after": "The code uses `vet.getSpecialties().getFirst()` to retrieve the first specialty from the vet's specialty list.",
+      "change": "The list element access method has changed from `get(0)` to `getFirst()`. This utilizes the Java 21 `SequencedCollection` API enhancement. Both methods return the first element functionally, and in this test context where the specialty is expected to exist, the behavior is equivalent.",
+      "severity": [
+        "minor",
+        "minor"
+      ],
+      "validationTimes": 3
+    },
+    {
+      "hunkHeader": "@@ -95,8 +95,8 @@ class ClinicServiceTests {",
+      "before": "Accesses pet type information using `owner.getPets().get(0).getType()` and `owner.getPets().get(0).getType().getName()`.",
+      "after": "Accesses pet type information using `owner.getPets().getFirst().getType()` and `owner.getPets().getFirst().getType().getName()`.",
+      "change": "The change from `get(0)` to `getFirst()` is a Java 21 API enhancement. Both approaches retrieve the first element with identical behavior and exception handling.",
+      "severity": [
+        "minor"
+      ],
+      "validationTimes": 3
+    },
+    {
+      "hunkHeader": "@@ -195,7 +195,7 @@ class ClinicServiceTests {",
+      "before": "Accesses the first specialty using `vet.getSpecialties().get(0).getName()`.",
+      "after": "Accesses the first specialty using `vet.getSpecialties().getFirst().getName()`.",
+      "change": "The change from `get(0)` to `getFirst()` is a Java 21 API enhancement that provides more semantic code while maintaining identical functional behavior.",
+      "severity": [
+        "minor"
+      ],
+      "validationTimes": 3
+    }
+  ],
+  "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java": [
+    {
+      "hunkHeader": "@@ -107,15 +107,14 @@",
+      "before": "The `@PathVariable` annotation explicitly specified the parameter name as `@PathVariable(\"ownerId\")` for mapping the path variable to the method parameter.",
+      "after": "The `@PathVariable` annotation no longer explicitly specifies the parameter name, relying on the parameter name matching the path variable name in the URL pattern.",
+      "change": "Removing the explicit name from `@PathVariable` relies on parameter name preservation at compile time (using `-parameters` compiler flag or matching parameter names). This is a minor change as modern Spring Boot projects typically have this enabled by default, and the parameter name `ownerId` matches the path variable name.",
+      "severity": [
+        "minor"
+      ],
+      "validationTimes": 3
+    }
+  ],
+  "src/main/java/org/springframework/samples/petclinic/owner/PetController.java": [
+    {
+      "hunkHeader": "@@ -51,7 +51,7 @@",
+      "before": "The `@PathVariable` annotation explicitly specified the parameter name as `@PathVariable(\"ownerId\")` for mapping the path variable to the method parameter.",
+      "after": "The `@PathVariable` annotation no longer explicitly specifies the parameter name, relying on the parameter name matching the path variable name.",
+      "change": "Removing the explicit name from `@PathVariable` relies on parameter name preservation at compile time. This is a minor change as modern Spring Boot projects typically have this enabled by default.",
+      "severity": [
+        "minor"
+      ],
+      "validationTimes": 3
+    },
+    {
+      "hunkHeader": "@@ -90,7 +90,7 @@",
+      "before": "The `@PathVariable` annotation explicitly specified the parameter name as `@PathVariable(\"petId\")` for mapping the path variable to the method parameter.",
+      "after": "The `@PathVariable` annotation no longer explicitly specifies the parameter name, relying on the parameter name matching the path variable name.",
+      "change": "Removing the explicit name from `@PathVariable` relies on parameter name preservation at compile time. This is a minor change as modern Spring Boot projects typically have this enabled by default.",
+      "severity": [
+        "minor"
+      ],
+      "validationTimes": 3
+    }
+  ],
+  "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java": [
+    {
+      "hunkHeader": "@@ -62,7 +62,7 @@",
+      "before": "The `@PathVariable` annotation explicitly specified the parameter name as `@PathVariable(\"petId\")` for mapping the path variable to the method parameter.",
+      "after": "The `@PathVariable` annotation no longer explicitly specifies the parameter name, relying on the parameter name matching the path variable name.",
+      "change": "Removing the explicit name from `@PathVariable` relies on parameter name preservation at compile time. This is a minor change as modern Spring Boot projects typically have this enabled by default.",
+      "severity": [
+        "minor"
+      ],
+      "validationTimes": 3
+    },
+    {
+      "hunkHeader": "@@ -73,7 +73,7 @@",
+      "before": "The `@PathVariable` annotation explicitly specified the parameter name as `@PathVariable(\"petId\")` for mapping the path variable to the method parameter.",
+      "after": "The `@PathVariable` annotation no longer explicitly specifies the parameter name, relying on the parameter name matching the path variable name.",
+      "change": "Removing the explicit name from `@PathVariable` relies on parameter name preservation at compile time. This is a minor change as modern Spring Boot projects typically have this enabled by default.",
+      "severity": [
+        "minor"
+      ],
+      "validationTimes": 3
+    }
+  ]
+}
+2025-11-24T09:58:24.813Z [INFO] Done validating code behavior changes...

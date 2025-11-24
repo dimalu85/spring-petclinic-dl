@@ -1,0 +1,41 @@
+2025-11-24T09:56:34.556Z [INFO] [Task.commitChanges](9.2): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Applied OpenRewrite recipes for Java 21 and Spring Boot 3.2 upgrade
+2025-11-24T09:56:34.597Z [ERROR] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'Dzmitry_Luhavy@EPLTVILW0315.(none)')
+
+2025-11-24T09:56:34.607Z [INFO] 7615395b1f07fda4fe20afa2e39928a6449524ad
+
+2025-11-24T09:56:34.619Z [INFO] 1	1	.mvn/wrapper/MavenWrapperDownloader.java
+21	12	pom.xml
+4	4	src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+2	2	src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+3	3	src/main/java/org/springframework/samples/petclinic/model/Person.java
+7	7	src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+4	4	src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+6	6	src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+3	3	src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+2	2	src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+0	2	src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+3	3	src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+1	1	src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+2	2	src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+7	7	src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+2	2	src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+4	4	src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+1	1	src/main/resources/application-mysql.properties
+3	3	src/main/resources/application.properties
+2	2	src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+1	1	src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+3	3	src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+
+2025-11-24T09:56:34.620Z [INFO] [Task.commitChanges](9.2): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Applied OpenRewrite recipes for Java 21 and Spring Boot 3.2 upgrade

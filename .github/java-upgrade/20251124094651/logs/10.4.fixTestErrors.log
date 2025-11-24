@@ -1,0 +1,42 @@
+2025-11-24T09:59:21.308Z [INFO] [Task.commitChanges](10.4): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Updated H2 schema syntax for H2 2.x compatibility
+2025-11-24T09:59:21.357Z [ERROR] Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'Dzmitry_Luhavy@EPLTVILW0315.(none)')
+
+2025-11-24T09:59:21.370Z [INFO] 7615395b1f07fda4fe20afa2e39928a6449524ad
+
+2025-11-24T09:59:21.384Z [INFO] 1	1	.mvn/wrapper/MavenWrapperDownloader.java
+21	12	pom.xml
+4	4	src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+2	2	src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+3	3	src/main/java/org/springframework/samples/petclinic/model/Person.java
+7	7	src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+4	5	src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+6	6	src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+3	3	src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+2	2	src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+0	2	src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+3	3	src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+1	1	src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+2	2	src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+7	7	src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+2	2	src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+4	4	src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+1	1	src/main/resources/application-mysql.properties
+3	3	src/main/resources/application.properties
+6	6	src/main/resources/db/h2/schema.sql
+2	2	src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java
+1	1	src/test/java/org/springframework/samples/petclinic/owner/OwnerControllerTests.java
+3	3	src/test/java/org/springframework/samples/petclinic/service/ClinicServiceTests.java
+
+2025-11-24T09:59:21.385Z [INFO] [Task.commitChanges](10.4): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Updated H2 schema syntax for H2 2.x compatibility
