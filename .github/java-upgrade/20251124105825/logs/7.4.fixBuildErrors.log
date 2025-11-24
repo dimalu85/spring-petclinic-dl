@@ -1,1 +1,16 @@
 2025-11-24T11:02:08.630Z [INFO] [Task.commitChanges](7.4): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Fixed formatting violations using spring-javaformat:apply
+2025-11-24T11:02:08.682Z [INFO] [appmod/java-upgrade-20251124105825 af64c54] Fixed formatting violations using spring-javaformat:apply
+ 6 files changed, 244 insertions(+), 3 deletions(-)
+ create mode 100644 .github/java-upgrade/20251124105825/logs/7.3.buildProject.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/7.4.fixBuildErrors.log
+
+2025-11-24T11:02:08.695Z [INFO] af64c54a6d068361e3d1ce8724261a188f4aa6ab
+
+2025-11-24T11:02:08.710Z [INFO] 168	0	.github/java-upgrade/20251124105825/logs/0.log
+12	0	.github/java-upgrade/20251124105825/logs/7.2.upgradeProjectUsingAgent.log
+33	0	.github/java-upgrade/20251124105825/logs/7.3.buildProject.log
+8	0	.github/java-upgrade/20251124105825/logs/7.4.fixBuildErrors.log
+29	1	.github/java-upgrade/20251124105825/progress.md
+1	2	src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+
+2025-11-24T11:02:08.711Z [INFO] [Task.commitChanges](7.4): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Fixed formatting violations using spring-javaformat:apply

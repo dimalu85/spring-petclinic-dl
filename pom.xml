@@ -27,7 +27,7 @@
     <webjars-bootstrap.version>3.3.6</webjars-bootstrap.version>
     <webjars-jquery-ui.version>1.11.4</webjars-jquery-ui.version>
     <webjars-jquery.version>2.2.4</webjars-jquery.version>
-    <wro4j.version>1.9.0</wro4j.version>
+    <wro4j.version>1.10.1</wro4j.version>
 
     <jacoco.version>0.8.14</jacoco.version>
     <nohttp-checkstyle.version>0.0.4.RELEASE</nohttp-checkstyle.version>
@@ -238,8 +238,6 @@
         </configuration>
       </plugin>
 
-      <!-- Temporarily disabled wro4j plugin for upgrade process -->
-      <!--
       <plugin>
         <groupId>ro.isdc.wro4j</groupId>
         <artifactId>wro4j-maven-plugin</artifactId>
@@ -272,7 +270,6 @@
           </dependency>
         </dependencies>
       </plugin>
-      -->
     </plugins>
   </build>
 
