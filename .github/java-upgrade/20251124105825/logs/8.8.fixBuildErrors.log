@@ -1,1 +1,16 @@
 2025-11-24T11:04:28.557Z [INFO] [Task.commitChanges](8.8): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Temporarily disabled wro4j plugin to resolve dependency conflicts
+2025-11-24T11:04:28.627Z [INFO] [appmod/java-upgrade-20251124105825 6a01951] Temporarily disabled wro4j plugin to resolve dependency conflicts
+ 6 files changed, 240 insertions(+)
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.7.buildProject.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.8.fixBuildErrors.log
+
+2025-11-24T11:04:28.641Z [INFO] 6a019517058ac0328a51b0a78c8d63377786a76d
+
+2025-11-24T11:04:28.662Z [INFO] 168	0	.github/java-upgrade/20251124105825/logs/0.log
+15	0	.github/java-upgrade/20251124105825/logs/8.6.fixBuildErrors.log
+29	0	.github/java-upgrade/20251124105825/logs/8.7.buildProject.log
+8	0	.github/java-upgrade/20251124105825/logs/8.8.fixBuildErrors.log
+24	0	.github/java-upgrade/20251124105825/progress.md
+3	0	pom.xml
+
+2025-11-24T11:04:28.663Z [INFO] [Task.commitChanges](8.8): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Temporarily disabled wro4j plugin to resolve dependency conflicts

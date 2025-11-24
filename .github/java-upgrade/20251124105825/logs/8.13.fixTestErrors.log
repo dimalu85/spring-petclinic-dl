@@ -1,0 +1,1 @@
+2025-11-24T11:06:11.302Z [INFO] [Task.commitChanges](8.13): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Fixed H2 data.sql to use AUTO_INCREMENT properly without explicit IDs
