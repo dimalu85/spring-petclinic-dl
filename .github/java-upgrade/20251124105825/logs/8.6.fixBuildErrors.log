@@ -1,1 +1,16 @@
 2025-11-24T11:03:55.640Z [INFO] [Task.commitChanges](8.6): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Updated wro4j plugin version to 1.10.0 to resolve dependency conflicts
+2025-11-24T11:03:55.699Z [INFO] [appmod/java-upgrade-20251124105825 e80a0d0] Updated wro4j plugin version to 1.10.0 to resolve dependency conflicts
+ 6 files changed, 248 insertions(+), 2 deletions(-)
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.5.buildProject.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.6.fixBuildErrors.log
+
+2025-11-24T11:03:55.711Z [INFO] e80a0d0f586e3f5eb2b96efb44cd10dc13a0630a
+
+2025-11-24T11:03:55.729Z [INFO] 168	0	.github/java-upgrade/20251124105825/logs/0.log
+22	0	.github/java-upgrade/20251124105825/logs/8.4.fixTestErrors.log
+29	0	.github/java-upgrade/20251124105825/logs/8.5.buildProject.log
+8	0	.github/java-upgrade/20251124105825/logs/8.6.fixBuildErrors.log
+27	1	.github/java-upgrade/20251124105825/progress.md
+1	1	pom.xml
+
+2025-11-24T11:03:55.731Z [INFO] [Task.commitChanges](8.6): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Updated wro4j plugin version to 1.10.0 to resolve dependency conflicts
