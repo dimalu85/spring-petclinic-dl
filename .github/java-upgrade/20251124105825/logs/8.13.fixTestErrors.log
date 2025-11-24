@@ -1,1 +1,24 @@
 2025-11-24T11:06:11.302Z [INFO] [Task.commitChanges](8.13): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Fixed H2 data.sql to use AUTO_INCREMENT properly without explicit IDs
+2025-11-24T11:06:11.422Z [INFO] [appmod/java-upgrade-20251124105825 b482b45] Fixed H2 data.sql to use AUTO_INCREMENT properly without explicit IDs
+ 10 files changed, 64957 insertions(+), 43 deletions(-)
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.10.validateCves.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.11.validateBehaviorChanges.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.12.runTests.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.13.1.runTests.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.13.fixTestErrors.log
+ create mode 100644 .github/java-upgrade/20251124105825/logs/8.9.buildProject.log
+
+2025-11-24T11:06:11.438Z [INFO] b482b45b0a991eee9cec52628d1ca31bc09b2ff7
+
+2025-11-24T11:06:11.468Z [INFO] 4380	0	.github/java-upgrade/20251124105825/logs/0.log
+87	0	.github/java-upgrade/20251124105825/logs/8.10.validateCves.log
+54840	0	.github/java-upgrade/20251124105825/logs/8.11.validateBehaviorChanges.log
+599	0	.github/java-upgrade/20251124105825/logs/8.12.runTests.log
+4236	0	.github/java-upgrade/20251124105825/logs/8.13.1.runTests.log
+12	0	.github/java-upgrade/20251124105825/logs/8.13.fixTestErrors.log
+15	0	.github/java-upgrade/20251124105825/logs/8.8.fixBuildErrors.log
+22	0	.github/java-upgrade/20251124105825/logs/8.9.buildProject.log
+735	1	.github/java-upgrade/20251124105825/progress.md
+42	42	src/main/resources/db/h2/data.sql
+
+2025-11-24T11:06:11.470Z [INFO] [Task.commitChanges](8.13): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Fixed H2 data.sql to use AUTO_INCREMENT properly without explicit IDs

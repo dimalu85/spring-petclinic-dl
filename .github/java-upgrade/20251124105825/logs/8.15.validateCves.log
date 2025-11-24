@@ -1,0 +1,87 @@
+2025-11-24T11:06:18.869Z [INFO] Some dependencies have been modified or added during the upgrade. start validating CVEs.
+2025-11-24T11:06:18.871Z [INFO] Getting CVEs for dependencies: com.mysql:mysql-connector-j:8.3.0:jar,jakarta.validation:jakarta.validation-api:3.0.2:jar,jakarta.xml.bind:jakarta.xml.bind-api:4.0.2:jar,org.springframework.boot:spring-boot-starter-actuator:3.2.12:jar,org.springframework.boot:spring-boot-starter-cache:3.2.12:jar,org.springframework.boot:spring-boot-starter-data-jpa:3.2.12:jar,org.springframework.boot:spring-boot-starter-web:3.2.12:jar,org.springframework.boot:spring-boot-starter-validation:3.2.12:jar,org.springframework.boot:spring-boot-starter-thymeleaf:3.2.12:jar,org.springframework.boot:spring-boot-starter-test:3.2.12:jar,com.h2database:h2:2.2.224:jar,org.ehcache:ehcache:3.10.8:jar:jakarta,org.webjars:webjars-locator-core:0.55:jar,org.springframework.boot:spring-boot-devtools:3.2.12:jar,java:*:21
+2025-11-24T11:06:18.871Z [INFO] getting CVEs for dependencies:
+ - com.mysql:mysql-connector-j:8.3.0:jar
+  - jakarta.validation:jakarta.validation-api:3.0.2:jar
+  - jakarta.xml.bind:jakarta.xml.bind-api:4.0.2:jar
+  - org.springframework.boot:spring-boot-starter-actuator:3.2.12:jar
+  - org.springframework.boot:spring-boot-starter-cache:3.2.12:jar
+  - org.springframework.boot:spring-boot-starter-data-jpa:3.2.12:jar
+  - org.springframework.boot:spring-boot-starter-web:3.2.12:jar
+  - org.springframework.boot:spring-boot-starter-validation:3.2.12:jar
+  - org.springframework.boot:spring-boot-starter-thymeleaf:3.2.12:jar
+  - org.springframework.boot:spring-boot-starter-test:3.2.12:jar
+  - com.h2database:h2:2.2.224:jar
+  - org.ehcache:ehcache:3.10.8:jar:jakarta
+  - org.webjars:webjars-locator-core:0.55:jar
+  - org.springframework.boot:spring-boot-devtools:3.2.12:jar
+  - java:*:21...
+2025-11-24T11:06:18.871Z [INFO] getting gitHub access token...
+2025-11-24T11:06:18.871Z [INFO] Processing batch 1/1, size: 15
+2025-11-24T11:06:18.871Z [INFO] listing CVEs from GithHub for dependencies [
+  {
+    "name": "com.mysql:mysql-connector-j",
+    "version": "8.3.0"
+  },
+  {
+    "name": "jakarta.validation:jakarta.validation-api",
+    "version": "3.0.2"
+  },
+  {
+    "name": "jakarta.xml.bind:jakarta.xml.bind-api",
+    "version": "4.0.2"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-actuator",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-cache",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-data-jpa",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-web",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-validation",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-thymeleaf",
+    "version": "3.2.12"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-starter-test",
+    "version": "3.2.12"
+  },
+  {
+    "name": "com.h2database:h2",
+    "version": "2.2.224"
+  },
+  {
+    "name": "org.ehcache:ehcache",
+    "version": "3.10.8"
+  },
+  {
+    "name": "org.webjars:webjars-locator-core",
+    "version": "0.55"
+  },
+  {
+    "name": "org.springframework.boot:spring-boot-devtools",
+    "version": "3.2.12"
+  },
+  {
+    "name": "java:*",
+    "version": "21"
+  }
+]
+2025-11-24T11:06:19.141Z [INFO] found 0 CVEs for dependencies
+2025-11-24T11:06:19.142Z [INFO] grouping CVEs and finding min patched version by dep...
+2025-11-24T11:06:19.143Z [INFO] done getting 0 CVEs for 15 dependencies
+2025-11-24T11:06:19.143Z [INFO] Found 0 dependencies with known CVEs
+2025-11-24T11:06:19.143Z [INFO] No known CVEs that need to be fixed are found for dependencies: com.mysql:mysql-connector-j:8.3.0:jar,jakarta.validation:jakarta.validation-api:3.0.2:jar,jakarta.xml.bind:jakarta.xml.bind-api:4.0.2:jar,org.springframework.boot:spring-boot-starter-actuator:3.2.12:jar,org.springframework.boot:spring-boot-starter-cache:3.2.12:jar,org.springframework.boot:spring-boot-starter-data-jpa:3.2.12:jar,org.springframework.boot:spring-boot-starter-web:3.2.12:jar,org.springframework.boot:spring-boot-starter-validation:3.2.12:jar,org.springframework.boot:spring-boot-starter-thymeleaf:3.2.12:jar,org.springframework.boot:spring-boot-starter-test:3.2.12:jar,com.h2database:h2:2.2.224:jar,org.ehcache:ehcache:3.10.8:jar:jakarta,org.webjars:webjars-locator-core:0.55:jar,org.springframework.boot:spring-boot-devtools:3.2.12:jar,java:*:21

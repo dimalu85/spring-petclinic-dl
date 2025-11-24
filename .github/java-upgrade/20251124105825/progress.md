@@ -230,7 +230,10 @@
     </details>
   </details>
 
-  ### ⏳ Validate & Fix ...Running
+  ### ✅ Validate & Fix
+  
+  <details>
+      <summary>[ click to toggle details ]</summary>
   
   - ###
     ### ✅ Validate CVEs [View Log](logs/8.1.validateCves.log)
@@ -1055,7 +1058,15 @@
       ```
     </details>
   
-    ### ⏳ Fix Test Errors/Failures ...Running
+    ### ✅ Fix Test Errors/Failures [View Log](logs/8.13.fixTestErrors.log)
+    10 files changed, 64968 insertions(+), 43 deletions(-)
+    <details>
+        <summary>[ click to toggle details ]</summary>
+    
+    #### Code changes
+    - Modified H2 data.sql to use AUTO_INCREMENT properly by not specifying explicit IDs in INSERT statements
+      - This prevents primary key conflicts between test data and auto-increment sequences
+    
     
     - ###
       ### ❗ Run Tests [View Log](logs/8.13.1.runTests.log)
@@ -1458,3 +1469,52 @@
         
         ```
       </details>
+    </details>
+  
+    ### ✅ Build Project [View Log](logs/8.14.buildProject.log)
+    Build result: 100% Java files compiled
+    <details>
+        <summary>[ click to toggle details ]</summary>
+    
+    #### Command
+    `mvnw clean test-compile -q -B -fn`
+    </details>
+  
+    ### ✅ Validate CVEs [View Log](logs/8.15.validateCves.log)
+    
+    <details>
+        <summary>[ click to toggle details ]</summary>
+    
+    #### Checked Dependencies
+      - com.mysql:mysql-connector-j:8.3.0:jar
+      - jakarta.validation:jakarta.validation-api:3.0.2:jar
+      - jakarta.xml.bind:jakarta.xml.bind-api:4.0.2:jar
+      - org.springframework.boot:spring-boot-starter-actuator:3.2.12:jar
+      - org.springframework.boot:spring-boot-starter-cache:3.2.12:jar
+      - org.springframework.boot:spring-boot-starter-data-jpa:3.2.12:jar
+      - org.springframework.boot:spring-boot-starter-web:3.2.12:jar
+      - org.springframework.boot:spring-boot-starter-validation:3.2.12:jar
+      - org.springframework.boot:spring-boot-starter-thymeleaf:3.2.12:jar
+      - org.springframework.boot:spring-boot-starter-test:3.2.12:jar
+      - com.h2database:h2:2.2.224:jar
+      - org.ehcache:ehcache:3.10.8:jar:jakarta
+      - org.webjars:webjars-locator-core:0.55:jar
+      - org.springframework.boot:spring-boot-devtools:3.2.12:jar
+      - java:*:21
+    </details>
+  
+    ### ✅ Validate Code Behavior Changes [View Log](logs/8.16.validateBehaviorChanges.log)
+  
+    ### ✅ Run Tests [View Log](logs/8.17.runTests.log)
+    
+    <details>
+        <summary>[ click to toggle details ]</summary>
+    
+    #### Test result
+    | Total | Passed | Failed | Skipped | Errors |
+    |-------|--------|--------|---------|--------|
+    | 40 | 39 | 0 | 1 | 0 |
+    </details>
+  </details>
+
+  ### ✅ Summarize Upgrade [View Log](logs/9.summarizeUpgrade.log)
