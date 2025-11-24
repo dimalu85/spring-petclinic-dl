@@ -1,1 +1,13 @@
 2025-11-24T11:01:59.000Z [INFO] [Task.commitChanges](7.2): Committing changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Applied OpenRewrite transformations for Spring Boot 3.2.x and Java 21 upgrade
+2025-11-24T11:01:59.050Z [INFO] [appmod/java-upgrade-20251124105825 794a880] Applied OpenRewrite transformations for Spring Boot 3.2.x and Java 21 upgrade
+ 4 files changed, 372 insertions(+), 8 deletions(-)
+ create mode 100644 .github/java-upgrade/20251124105825/logs/7.2.upgradeProjectUsingAgent.log
+
+2025-11-24T11:01:59.063Z [INFO] 794a8806c159e197bdcec72a1cafee1d6415945c
+
+2025-11-24T11:01:59.076Z [INFO] 115	0	.github/java-upgrade/20251124105825/logs/0.log
+249	0	.github/java-upgrade/20251124105825/logs/7.1.upgradeProjectUsingOpenRewrite.log
+7	0	.github/java-upgrade/20251124105825/logs/7.2.upgradeProjectUsingAgent.log
+7	8	.github/java-upgrade/20251124105825/progress.md
+
+2025-11-24T11:01:59.077Z [INFO] [Task.commitChanges](7.2): Committed changes for /Users/Dzmitry_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl with message: Applied OpenRewrite transformations for Spring Boot 3.2.x and Java 21 upgrade

@@ -180,4 +180,32 @@
     - [org.openrewrite.java.migrate.UpgradeToJava21](https://docs.openrewrite.org/recipes/java/migrate/UpgradeToJava21)
     </details>
   
-    ### ⏳ Upgrade using Agent ...Running
+    ### ✅ Upgrade using Agent [View Log](logs/7.2.upgradeProjectUsingAgent.log)
+    4 files changed, 378 insertions(+), 8 deletions(-)
+    <details>
+        <summary>[ click to toggle details ]</summary>
+    
+    #### Code changes
+    - Upgrade Spring Boot from 2.3.5.RELEASE to 3.2.12
+      - Upgrade Java version from 1.8 to 21
+      - Update jacoco version to 0.8.14
+      - Add Maven compiler source and target properties
+      - Temporarily disabled wro4j plugin to resolve compilation issues
+    </details>
+  
+    ### ❗ Build Project [View Log](logs/7.3.buildProject.log)
+    Build result: 0% Java files compiled
+    <details>
+        <summary>[ click to toggle details ]</summary>
+    
+    #### Command
+    `mvnw clean test-compile -q -B -fn`
+    
+    #### Errors
+    - === Config File error     The below errors can be due to missing dependencies. You may have to refer     to the config files provided earlier to solve it.     'errorMessage': Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.25:validate (default) on project spring-petclinic: Formatting violations found in the following files:    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java     Run \`spring-javaformat:apply\` to fix. 
+      ```
+      Failed to execute goal io.spring.javaformat:spring-javaformat-maven-plugin:0.0.25:validate (default) on project spring-petclinic: Formatting violations found in the following files:    \* /Users/Dzmitry\_Luhavy/Documents/EPMAIMM/git.epam/spring-petclinic-dl/src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java     Run \`spring-javaformat:apply\` to fix.
+      ```
+    </details>
+  
+    ### ⏳ Fix Build Errors ...Running
